@@ -24,7 +24,7 @@ fi
 # 2) Trabajo sin registrar desde el último commit
 lines=0; [ -f "$tp" ] && lines=$(wc -l < "$tp")
 head="$(git rev-parse HEAD 2>/dev/null || echo none)"
-read -r last_lines last_head < "$state" 2>/dev/null || { last_lines=$lines; last_head=$head; echo "$lines $head" > "$state"; }
+if [ -f "$state" ]; then read -r last_lines last_head < "$state"; else last_lines=$lines; last_head=$head; echo "$lines $head" > "$state"; fi
 if [ "$head" != "$last_head" ]; then echo "$lines $head" > "$state"; exit 0; fi
 if [ $((lines - last_lines)) -ge ${VAULT_LOG_THRESHOLD:-60} ]; then
   block "Antes de terminar, registra en el vault lo hecho desde el último registro, según CLAUDE.md: añade al Diario de hoy (con índice y [[proyecto]]), actualiza la nota del proyecto (estado, decisiones, próximos pasos) o crea el proyecto si es nuevo, y haz commit + push. Si en este tramo no hubo nada que valga la pena registrar, responde solo «Sin cambios que registrar»."
