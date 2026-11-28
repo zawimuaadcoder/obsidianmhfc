@@ -1,0 +1,30 @@
+---
+tipo: proyecto
+estado: activo
+actualizado: 2026-11-28
+---
+# MHFC · Marketing Health for Clinics
+
+**Marketing Health for Clinics** · mhfcleads.com · José Martínez
+Captación de pacientes para clínicas **capilares** y **dentales** en España.
+
+## Índice
+- [[Oferta y precios]]
+- [[Marca y estilo]]
+- [[Reglas de comunicación]]
+- [[Herramientas]]
+- [[Procedimientos]]
+- [[Leads]]
+
+## En una frase
+Montamos en un mes el sistema completo (anuncios, web con formulario que filtra, WhatsApp con IA, CRM e informes) y garantizamos 30 contactos cualificados en 3 meses o seguimos sin cobrar.
+
+## Estado actual (28 nov 2026)
+- Cerrando con [[Juan]]; calientes [[Angélica]] y [[Clínica March]].
+- Emails de cierre enviados a leads de calculadora y dentales frías (27 nov).
+- Caja ajustada: prioridad cerrar clientes ya.
+
+## Próximos pasos
+- Contrato y cobro de Juan.
+- Seguimiento de Angélica y Clínica March.
+- Responder al [[Lead Francia eventos]] cuando conteste.

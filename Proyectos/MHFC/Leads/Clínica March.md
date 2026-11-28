@@ -1,0 +1,18 @@
+---
+estado: caliente
+nicho: capilar
+ciudad: Marbella y Málaga
+---
+# Clínica March
+
+Volver a [[Leads]]
+
+- 18 pacientes/mes hoy, ticket 1.750 €, **objetivo 30 cirugías**.
+- Les llegan por recomendación y redes. Malas experiencias con agencias.
+- Quiere «sin compromiso y sin coste».
+- 27 nov: enviado **vídeo vertical sin precio** (2:38). Lo vio, sin respuesta.
+- Seguimiento: «¿Pudiste ver el vídeo?».
+
+## Pendiente
+- Si en 2–3 días no contesta: último WhatsApp amable.
+- No mandarle email de cierre mientras siga el WhatsApp.
