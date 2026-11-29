@@ -6,7 +6,7 @@ actualizado: 2026-11-29
 ---
 # Ecommerce MRR
 
-Volver al [[Índice de proyectos]] · Análisis completo: [[Análisis de mercado MRR]]
+Volver al [[Índice de proyectos]] · Análisis completo: [[Análisis de mercado MRR]] · Colores: [[Sistema de color]]
 
 ## Qué es
 Ecommerce de productos consumibles vendidos **por suscripción** (MRR = ingreso mensual recurrente). Se prioriza la suscripción frente a la compra única. Referente: **Resilia** (resilia.shop, con «i»).
@@ -30,6 +30,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Versión **móvil (390 px)** hecha en Figma a partir de la copia que editó José (logo «Cellia» en Instrument Serif).
 - Capturas de referencia de Resilia (página completa): `Referencias/Resilia canela - movil.jpg` y `Referencias/Resilia canela - escritorio.jpg`.
 - Pendiente: decidir nombre (**Cellia** o Ceyla) y aplicar la paleta terracota que José añadió al Figma.
+- **Sistema de color** estilo shadcn (escalas + tokens claro/oscuro) en Figma → [[Sistema de color]].
 - Siguiente: José cambia el diseño → Claude lo implementa.
 
 ## Decisiones
