@@ -58,9 +58,17 @@ Criterio: se consume a diario, problema claro, ingrediente con «historia», bue
 | **Gominolas de vinagre de manzana / verdes** | Goli, Grüns; formato muy vendible | Declaraciones de salud muy limitadas |
 | **Calostro** (hinchazón, defensas) | Tendencia fuerte en EE. UU. | Materia prima cara; margen más bajo |
 | **Aceite de orégano / ajo / canela-berberina** (estilo Resilia) | Probado por Resilia en 40+ | Sus frases de salud no valen en la UE; la berberina sin declaraciones autorizadas |
+| **Nattokinasa** (enzima del natto; circulación, 40+) | Muy de moda en EE. UU., encaja con el público de Resilia | Legal en la UE solo como «extracto de soja fermentada»: máx. 100 mg/día (≈2.000-2.800 FU), aviso obligatorio para quien toma medicación, sin declaraciones de salud. Riesgo con anticoagulantes |
 | **Shilajit** | Viral en hombres | Evitar en la UE: revisar si está autorizado como nuevo alimento |
 
 Fuera de suplementos (sin notificación sanitaria): café funcional, pastillas de dentífrico, recambios de cuchillas, ropa interior básica. Más competencia y menos margen.
+
+### Nattokinasa en detalle
+- Mercado mundial estimado: 36,6 M$ en 2026, +4,5 % al año (Future Market Insights). Nicho pequeño.
+- En Amazon EE. UU., el más vendido hace unas 10.000 ventas/mes (estimación de ASINsight).
+- UE: autorizada como nuevo alimento (Decisión 2017/115) solo para adultos, sin embarazadas ni lactantes. En EE. UU. venden hasta 10.800 FU por cápsula; aquí el tope son ~2.000-2.800 FU/día.
+- Problema: lo que la vende es «limpia la sangre, evita coágulos», y eso aquí no se puede decir. Mucho público 40+ toma anticoagulantes.
+- Conclusión: no como primer producto. Quizá como segundo, para la misma clienta 40+, con asesoría legal.
 
 ## 4. Lo legal en España (resumen)
 - Los complementos no necesitan autorización, pero sí **notificación** antes de venderlos. La hace quien comercializa (la marca). Tasa por producto en la comunidad autónoma; en Madrid, 60,03 € (verificar).
@@ -99,4 +107,5 @@ Fuera de suplementos (sin notificación sanitaria): café funcional, pastillas d
 - nutraingredients.com (TikTok Shop, junio 2026; lanzamientos enero 2026) · revuze.it · blog.charm.io
 - newsroom.tiktok.com (TikTok Shop España, mayo 2026)
 - aesan.gob.es y sede.comunidad.madrid (notificación de complementos)
+- eur-lex.europa.eu (Decisión 2017/115) · futuremarketinsights.com (nattokinasa) · asinsight.com
 - apps.shopify.com/suplify · shopify.com/es-es/precios
