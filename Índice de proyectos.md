@@ -5,5 +5,6 @@ Cada proyecto tiene su carpeta en `Proyectos/` y una nota principal con el mismo
 | Proyecto | Qué es | Estado |
 |---|---|---|
 | [[MHFC]] | Agencia de captación de pacientes para clínicas capilares y dentales | Activo |
+| [[Ecommerce MRR]] | Marca de suplementos por suscripción, orgánica y sin capital | Activo |
 
 Lo que pasa cada día está en la carpeta `Diario`.
