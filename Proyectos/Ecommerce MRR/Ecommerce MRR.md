@@ -22,7 +22,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 ## Landing (borrador)
 - Figma: https://www.figma.com/design/OSjZywENPwrMJgJloJxaA1 · «Ceyla · Landing canela (borrador)».
 - Estructura copiada de la página de canela de Resilia; textos en español con frases autorizadas por la UE.
-- Nombre «Ceyla» provisional. Precios de ejemplo: 29,90 € (1 bote), 54,90 € (2), 74,90 € (3); compra única 39,90 €/bote.
+- Nombre antiguo «Ceyla» sustituido por **Cellia**. Precios de ejemplo: 29,90 € (1 bote), 54,90 € (2), 74,90 € (3); compra única 39,90 €/bote.
 - Fotos = huecos para sustituir. Sin reseñas ni cifras de ventas (no hay todavía).
 - Estilos para buscar en Pinterest: **Modern apothecary** (botica moderna), **Warm minimalism** (minimalismo cálido) y, como tercera opción, **Heritage branding** (marca clásica de toda la vida). Alternativas: Botanical clinical, Retro 70s. Colores: terracota. Fotos: estilo mediterráneo.
 - **Decisión tipografía: Fraunces** para titulares (finalistas: Averia Serif Libre, Corben, Young Serif) + DM Sans para el texto. En la web, Fraunces con «SOFT» al máximo.
@@ -30,12 +30,14 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Versión **móvil (390 px)** hecha en Figma a partir de la copia que editó José (logo «Cellia» en Instrument Serif).
 - Capturas de referencia de Resilia (página completa): `Referencias/Resilia canela - movil.jpg` y `Referencias/Resilia canela - escritorio.jpg`.
 - Comprobación de nombres (29 nov): **cellia.es** = fabricante de papel higiénico y servilletas de Lorquí (Murcia), «Cellia – soft&clean». **cellia.shop** = tienda Shopify suspendida. **ceyla.shop** = tienda Shopify «Opening soon» de otra persona. cellia.com, ceyla.com y ceyla.es sin web. Falta mirar marcas registradas (clase 5) en TMview.
-- Pendiente: decidir nombre (**Cellia** o Ceyla) y aplicar la paleta terracota que José añadió al Figma.
+- **Decisión: la marca se llama Cellia** (29 nov), sabiendo que existe Cellia papel higiénico en Murcia. Figma actualizado: todos los textos dicen Cellia.
+- Pendiente: buscar «Cellia» en TMview (clase 5) antes de registrar la marca; elegir dominio (cellia.es está cogido).
 - **Sistema de color** estilo shadcn (escalas + tokens claro/oscuro) en Figma → [[Sistema de color]].
 - Comentario de José en Figma aplicado: miniaturas de la galería móvil con flechas a los lados (como Resilia), 5 visibles y la primera marcada.
 - Siguiente: José cambia el diseño → Claude lo implementa.
 
 ## Decisiones
+- Marca: **Cellia**.
 - Modelo a copiar de Resilia: 1 producto estrella, suscripción preseleccionada, packs 1/2/3, regalos solo para suscriptores, garantía 30 días.
 - Regalos **digitales** (coste 0 €) en lugar de físicos al principio.
 - Propuesta de nicho: **mujer 40+** con **creatina + magnesio**. Pendiente de validar con contenido.
