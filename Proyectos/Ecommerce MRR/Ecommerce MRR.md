@@ -24,9 +24,12 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Regalos **digitales** (coste 0 €) en lugar de físicos al principio.
 - Propuesta de nicho: **mujer 40+** con **creatina + magnesio**. Pendiente de validar con contenido.
 - A José le gusta el producto de canela + berberina de Resilia. Berberina descartada en la UE (riesgo de prohibición); versión legal: canela de Ceilán + cromo + zinc.
-- Idea de José: testear con TikTok Shop y preventa. Decisión: **lista de espera gratis primero**; TikTok Shop y preventa, solo con el producto notificado y la muestra en mano.
-  - TikTok Shop: los complementos son categoría restringida (hay que solicitarla con documentación). No encontré función de suscripción → la suscripción vive en Shopify.
-  - Preventa: legal con fecha de entrega clara (máx. 30 días si no se pacta otra), 14 días de desistimiento y producto notificado. Con Suplify no hace falta para comprar stock.
+- Plan de validación (idea de José): **contenido orgánico en TikTok → preventa pagada → se envía en el lanzamiento.** Aprobado con condiciones:
+  - Antes de cobrar: muestra de Suplify aprobada, etiqueta y producto notificado.
+  - Fecha de envío fija y cercana (máx. 30 días si no se pacta otra). 14 días de desistimiento. Reembolso inmediato si algo falla.
+  - Ventana de preventa corta (7 días), «lote fundador» con precio fundador.
+  - Calentar 2-3 semanas antes con contenido y lista de espera gratis.
+  - TikTok Shop, más adelante (categoría restringida y sin suscripciones).
 - Primero contenido y lista de espera; la marca se monta cuando haya demanda y ~150-250 €.
 
 ## Próximos pasos
