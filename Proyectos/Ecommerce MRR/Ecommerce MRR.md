@@ -25,6 +25,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Nombre «Ceyla» provisional. Precios de ejemplo: 29,90 € (1 bote), 54,90 € (2), 74,90 € (3); compra única 39,90 €/bote.
 - Fotos = huecos para sustituir. Sin reseñas ni cifras de ventas (no hay todavía).
 - Estilos para buscar en Pinterest: **Modern apothecary** (botica moderna), **Warm minimalism** (minimalismo cálido) y, como tercera opción, **Heritage branding** (marca clásica de toda la vida). Alternativas: Botanical clinical, Retro 70s. Colores: terracota. Fotos: estilo mediterráneo.
+- Tipografía de titulares: serif suave tipo «soft serif» / «retro serif» (Recoleta, Cooper Black). Gratis: Fraunces (versión soft), Young Serif, Gloock, Shrikhand. Solo para titulares; texto en DM Sans.
 - Siguiente: José cambia el diseño → Claude lo implementa.
 
 ## Decisiones
