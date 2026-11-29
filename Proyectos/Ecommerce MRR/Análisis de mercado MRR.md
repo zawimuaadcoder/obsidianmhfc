@@ -85,6 +85,20 @@ Fuera de suplementos (sin notificación sanitaria): café funcional, pastillas d
 - **Alternativa con aún más retención a largo plazo:** suplementos para mascotas (articulaciones de perro). Las mejores marcas retienen el 70-85 % de los suscriptores a 3 meses. Va por la normativa de piensos, no por AESAN (verificar).
 - **Dato general:** en suplementos se pierden muchos suscriptores entre el 2.º y el 3.er pedido (Skio estima un 70-80 % antes del 3.º). Churn mensual típico: 5-8 %. Colágeno: 63,8 % de recompra (Recharge).
 
+### Canela + berberina (el que le gusta a José)
+Producto de Resilia: 1.000 mg de canela de Ceilán + 500 mg de berberina, 2 cápsulas al día, 30 días. 29,99 $ con suscripción. Mensaje: «azúcar en sangre después de los 40». En TikTok a la berberina la llaman «el Ozempic natural».
+- **Problema serio en la UE con la berberina:**
+  - Borrador de la EFSA (enero 2026): **no se puede fijar una dosis segura**. La versión final se esperaba para finales de 2026. Puede acabar en dosis máxima o en **prohibición**.
+  - Según fuentes no oficiales, Suecia y Grecia ya la prohíben en complementos y Bélgica la limita a 10 mg/día.
+  - La agencia francesa (ANSES): a partir de 400 mg/día ya es un medicamento. Resilia usa 500 mg.
+  - Hoy se vende en España (Prozis, Decathlon), pero montar una suscripción sobre ella = riesgo de perderlo todo de un día para otro.
+- **Versión legal en la UE (propuesta):** canela de Ceilán + **cromo** + **zinc**, sin berberina.
+  - Cromo: «contribuye al mantenimiento de niveles normales de glucosa en sangre» (declaración autorizada).
+  - Zinc: «contribuye al metabolismo normal de los hidratos de carbono» (autorizada).
+  - La canela no tiene declaración; es la «historia» del producto (ingrediente antiguo, como Resilia).
+  - Ángulo: antojos de dulce, bajón después de comer, mujer u hombre 40+. Nunca «diabetes» ni «Ozempic».
+- Verificar con un asesor la dosis de cromo y la etiqueta antes de lanzar.
+
 ## 4. Lo legal en España (resumen)
 - Los complementos no necesitan autorización, pero sí **notificación** antes de venderlos. La hace quien comercializa (la marca). Tasa por producto en la comunidad autónoma; en Madrid, 60,03 € (verificar).
 - Declaraciones de salud: solo las autorizadas por la UE (Reglamento 1924/2006). Nada de «baja el azúcar» o «protege el corazón».
@@ -125,4 +139,5 @@ Fuera de suplementos (sin notificación sanitaria): café funcional, pastillas d
 - eur-lex.europa.eu (Decisión 2017/115) · futuremarketinsights.com (nattokinasa) · asinsight.com
 - newswire.com (artículo de Cellovit) · lumanutrition.com · asinsight.com · consumerlab.com/nattokinase · verifiedsupplementdata.com
 - glossy.co y modernretail.co (Nutrafol) · getrecharge.com · skio.com · eightx.co · bigeyeagency.com
+- nutraingredients.com (berberina, marzo y julio 2026) · efsa.europa.eu (borrador berberina) · anses.fr · ocu.org (berberina)
 - apps.shopify.com/suplify · shopify.com/es-es/precios

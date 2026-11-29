@@ -23,6 +23,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Modelo a copiar de Resilia: 1 producto estrella, suscripción preseleccionada, packs 1/2/3, regalos solo para suscriptores, garantía 30 días.
 - Regalos **digitales** (coste 0 €) en lugar de físicos al principio.
 - Propuesta de nicho: **mujer 40+** con **creatina + magnesio**. Pendiente de validar con contenido.
+- A José le gusta el producto de canela + berberina de Resilia. Berberina descartada en la UE (riesgo de prohibición); versión legal: canela de Ceilán + cromo + zinc.
 - Primero contenido y lista de espera; la marca se monta cuando haya demanda y ~150-250 €.
 
 ## Próximos pasos
