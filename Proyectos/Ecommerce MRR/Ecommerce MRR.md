@@ -24,6 +24,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Estructura copiada de la página de canela de Resilia; textos en español con frases autorizadas por la UE.
 - Nombre «Ceyla» provisional. Precios de ejemplo: 29,90 € (1 bote), 54,90 € (2), 74,90 € (3); compra única 39,90 €/bote.
 - Fotos = huecos para sustituir. Sin reseñas ni cifras de ventas (no hay todavía).
+- Estilos para buscar en Pinterest: **Modern apothecary** (botica moderna) y **Warm minimalism** (minimalismo cálido).
 - Siguiente: José cambia el diseño → Claude lo implementa.
 
 ## Decisiones
