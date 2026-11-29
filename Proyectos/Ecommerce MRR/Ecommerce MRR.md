@@ -31,6 +31,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Capturas de referencia de Resilia (página completa): `Referencias/Resilia canela - movil.jpg` y `Referencias/Resilia canela - escritorio.jpg`.
 - Pendiente: decidir nombre (**Cellia** o Ceyla) y aplicar la paleta terracota que José añadió al Figma.
 - **Sistema de color** estilo shadcn (escalas + tokens claro/oscuro) en Figma → [[Sistema de color]].
+- Comentario de José en Figma aplicado: miniaturas de la galería móvil con flechas a los lados (como Resilia), 5 visibles y la primera marcada.
 - Siguiente: José cambia el diseño → Claude lo implementa.
 
 ## Decisiones
