@@ -68,6 +68,12 @@ Fuera de suplementos (sin notificación sanitaria): café funcional, pastillas d
 - En Amazon EE. UU., el más vendido hace unas 10.000 ventas/mes (estimación de ASINsight).
 - UE: autorizada como nuevo alimento (Decisión 2017/115) solo para adultos, sin embarazadas ni lactantes. En EE. UU. venden hasta 10.800 FU por cápsula; aquí el tope son ~2.000-2.800 FU/día.
 - Problema: lo que la vende es «limpia la sangre, evita coágulos», y eso aquí no se puede decir. Mucho público 40+ toma anticoagulantes.
+- **Tiendas de EE. UU. que la venden:**
+  - Estilo Resilia (marca de un solo producto, con oferta agresiva): **Cellovit** (cellovit.com). 10.800 FU, 1 bote ~50 $, «compra 2 y llévate 1 gratis» ~100 $, «compra 3 y llévate 2 gratis» ~150 $. Reposición cada 30 días, garantía 60 días. Un artículo patrocinado detectó que anuncia ingredientes (CoQ10, B12, D3…) que no están en la etiqueta.
+  - Con suscripción: **Luma Nutrition** (hasta un 40 % de descuento, envío gratis al suscribirte, garantía 90 días) y **Life Extension** (programa AutoShip).
+  - Más vendidas en Amazon: **Doctor's Best** (n.º 1, ~4.000 uds./mes, estimación), Nutricost, NOW, Double Wood, Luma, Micro Ingredients.
+  - Gama profesional: Allergy Research Group y Source Naturals (usan NSK-SD, el mismo extracto aprobado en la UE), Orthomolecular, Pure Prescriptions.
+  - ConsumerLab (2025) analizó 8 marcas y solo 5 tenían la actividad que ponía la etiqueta.
 - Conclusión: no como primer producto. Quizá como segundo, para la misma clienta 40+, con asesoría legal.
 
 ## 4. Lo legal en España (resumen)
@@ -108,4 +114,5 @@ Fuera de suplementos (sin notificación sanitaria): café funcional, pastillas d
 - newsroom.tiktok.com (TikTok Shop España, mayo 2026)
 - aesan.gob.es y sede.comunidad.madrid (notificación de complementos)
 - eur-lex.europa.eu (Decisión 2017/115) · futuremarketinsights.com (nattokinasa) · asinsight.com
+- newswire.com (artículo de Cellovit) · lumanutrition.com · asinsight.com · consumerlab.com/nattokinase · verifiedsupplementdata.com
 - apps.shopify.com/suplify · shopify.com/es-es/precios
