@@ -19,6 +19,13 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - José tiene 0 € de caja. El primer dinero puede salir de cerrar clientes de [[MHFC]].
 - Nada lanzado todavía.
 
+## Landing (borrador)
+- Figma: https://www.figma.com/design/OSjZywENPwrMJgJloJxaA1 · «Ceyla · Landing canela (borrador)».
+- Estructura copiada de la página de canela de Resilia; textos en español con frases autorizadas por la UE.
+- Nombre «Ceyla» provisional. Precios de ejemplo: 29,90 € (1 bote), 54,90 € (2), 74,90 € (3); compra única 39,90 €/bote.
+- Fotos = huecos para sustituir. Sin reseñas ni cifras de ventas (no hay todavía).
+- Siguiente: José cambia el diseño → Claude lo implementa.
+
 ## Decisiones
 - Modelo a copiar de Resilia: 1 producto estrella, suscripción preseleccionada, packs 1/2/3, regalos solo para suscriptores, garantía 30 días.
 - Regalos **digitales** (coste 0 €) en lugar de físicos al principio.
