@@ -26,7 +26,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Primero contenido y lista de espera; la marca se monta cuando haya demanda y ~150-250 €.
 
 ## Próximos pasos
-- [ ] José elige nicho (propuesta: mujer 40+; alternativas: hinchazón/digestión o colágeno + vitamina C).
+- [ ] José elige nicho (propuesta: mujer 40+; alternativas: **suplemento capilar** con clínicas de [[MHFC]], hinchazón/digestión o colágeno + vitamina C).
 - [ ] Abrir cuenta de TikTok + Instagram del nicho y publicar 2-3 vídeos al día durante 3 semanas.
 - [ ] Lista de espera gratis (Tally o Google Forms + WhatsApp). Meta: 300 apuntados.
 - [ ] Pedir precios unitarios y envío a España a Suplify (Alemania, sin pedido mínimo).

@@ -76,6 +76,15 @@ Fuera de suplementos (sin notificación sanitaria): café funcional, pastillas d
   - ConsumerLab (2025) analizó 8 marcas y solo 5 tenían la actividad que ponía la etiqueta.
 - Conclusión: no como primer producto. Quizá como segundo, para la misma clienta 40+, con asesoría legal.
 
+### Producto que retiene: suplemento capilar (estilo Nutrafol)
+- **Por qué retiene:** los resultados tardan 3-6 meses. Si dejas de tomarlo, temes perder lo avanzado.
+- **Nutrafol:** el 85-90 % de sus clientes online son suscriptores (2022-2023). Unilever, que tiene la mayoría de la empresa, dijo que el 80 % de su venta directa viene de clientes que repiten. Facturación estimada en 2021: 150-175 M$.
+- **Cómo lo retiene:** precio mensual 79 $ (paquete de 3 meses, 224 $; de 6 meses, 422 $), app de seguimiento, consulta con naturópata, regalos que pierdes si cancelas, y «resultados en 6 meses o te devolvemos el dinero».
+- **UE:** biotina, zinc y selenio tienen declaración autorizada: «contribuyen al mantenimiento del cabello normal». No se puede prometer «hace crecer el pelo».
+- **Ventaja para José:** ya trabaja con **clínicas capilares** en [[MHFC]]. Canal a 0 €: la clínica lo recomienda o lo vende tras el injerto, con comisión. Contenido de seguimiento mes a mes.
+- **Alternativa con aún más retención a largo plazo:** suplementos para mascotas (articulaciones de perro). Las mejores marcas retienen el 70-85 % de los suscriptores a 3 meses. Va por la normativa de piensos, no por AESAN (verificar).
+- **Dato general:** en suplementos se pierden muchos suscriptores entre el 2.º y el 3.er pedido (Skio estima un 70-80 % antes del 3.º). Churn mensual típico: 5-8 %. Colágeno: 63,8 % de recompra (Recharge).
+
 ## 4. Lo legal en España (resumen)
 - Los complementos no necesitan autorización, pero sí **notificación** antes de venderlos. La hace quien comercializa (la marca). Tasa por producto en la comunidad autónoma; en Madrid, 60,03 € (verificar).
 - Declaraciones de salud: solo las autorizadas por la UE (Reglamento 1924/2006). Nada de «baja el azúcar» o «protege el corazón».
@@ -115,4 +124,5 @@ Fuera de suplementos (sin notificación sanitaria): café funcional, pastillas d
 - aesan.gob.es y sede.comunidad.madrid (notificación de complementos)
 - eur-lex.europa.eu (Decisión 2017/115) · futuremarketinsights.com (nattokinasa) · asinsight.com
 - newswire.com (artículo de Cellovit) · lumanutrition.com · asinsight.com · consumerlab.com/nattokinase · verifiedsupplementdata.com
+- glossy.co y modernretail.co (Nutrafol) · getrecharge.com · skio.com · eightx.co · bigeyeagency.com
 - apps.shopify.com/suplify · shopify.com/es-es/precios
