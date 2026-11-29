@@ -27,6 +27,9 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Estilos para buscar en Pinterest: **Modern apothecary** (botica moderna), **Warm minimalism** (minimalismo cálido) y, como tercera opción, **Heritage branding** (marca clásica de toda la vida). Alternativas: Botanical clinical, Retro 70s. Colores: terracota. Fotos: estilo mediterráneo.
 - **Decisión tipografía: Fraunces** para titulares (finalistas: Averia Serif Libre, Corben, Young Serif) + DM Sans para el texto. En la web, Fraunces con «SOFT» al máximo.
 - Tipografía de titulares: serif suave tipo «soft serif» / «retro serif» (Recoleta, Cooper Black). Gratis (Google Fonts): Fraunces (versión soft), Young Serif, Caprasimo, Corben, Shrikhand, Coustard, Bree Serif, Averia Serif Libre, Cherry Swash; y Chuck Noon 2 (Fontdation). Solo para titulares; texto en DM Sans.
+- Versión **móvil (390 px)** hecha en Figma a partir de la copia que editó José (logo «Cellia» en Instrument Serif).
+- Capturas de referencia de Resilia (página completa): `Referencias/Resilia canela - movil.jpg` y `Referencias/Resilia canela - escritorio.jpg`.
+- Pendiente: decidir nombre (**Cellia** o Ceyla) y aplicar la paleta terracota que José añadió al Figma.
 - Siguiente: José cambia el diseño → Claude lo implementa.
 
 ## Decisiones
