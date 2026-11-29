@@ -29,6 +29,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Tipografía de titulares: serif suave tipo «soft serif» / «retro serif» (Recoleta, Cooper Black). Gratis (Google Fonts): Fraunces (versión soft), Young Serif, Caprasimo, Corben, Shrikhand, Coustard, Bree Serif, Averia Serif Libre, Cherry Swash; y Chuck Noon 2 (Fontdation). Solo para titulares; texto en DM Sans.
 - Versión **móvil (390 px)** hecha en Figma a partir de la copia que editó José (logo «Cellia» en Instrument Serif).
 - Capturas de referencia de Resilia (página completa): `Referencias/Resilia canela - movil.jpg` y `Referencias/Resilia canela - escritorio.jpg`.
+- Comprobación de nombres (29 nov): **cellia.es** = fabricante de papel higiénico y servilletas de Lorquí (Murcia), «Cellia – soft&clean». **cellia.shop** = tienda Shopify suspendida. **ceyla.shop** = tienda Shopify «Opening soon» de otra persona. cellia.com, ceyla.com y ceyla.es sin web. Falta mirar marcas registradas (clase 5) en TMview.
 - Pendiente: decidir nombre (**Cellia** o Ceyla) y aplicar la paleta terracota que José añadió al Figma.
 - **Sistema de color** estilo shadcn (escalas + tokens claro/oscuro) en Figma → [[Sistema de color]].
 - Comentario de José en Figma aplicado: miniaturas de la galería móvil con flechas a los lados (como Resilia), 5 visibles y la primera marcada.
