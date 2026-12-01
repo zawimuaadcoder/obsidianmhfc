@@ -27,5 +27,10 @@ Volver a [[Cash rápido]] · Creada el 1 dic 2026 (webs revisadas con captura)
 
 Extra (solo fijo/email): White Rose (Valladolid) — su dominio muestra una web de casino online. Tel. 983 305 605.
 
+## Aprendizaje (1 dic)
+- Alfera respondió con captura: en el móvil su web se ve bien. Mis capturas eran de ordenador con 2,5 s de carga, así que algunos «fallos» pueden ser que la web tardaba en cargar.
+- Antes de mandar un mensaje tipo «Fallo», abrir la web en el móvil y confirmar que el fallo se ve.
+
 ## Estado
+- 8 Alfera: respondió (web bien en móvil). Disculpa enviada, sin insistir.
 - [ ] Enviados
