@@ -21,6 +21,15 @@ Ingresos rápidos para tener caja mientras cierra [[MHFC]]: webs de 300 € a ne
 ## Embudo diario
 40–50 DMs → ~5 respuestas → 2–3 mockups → 1 cierre cada 2–3 días.
 
+## Perfil @zawimuaad (análisis 1 dic)
+- 187 seguidores, 7 publicaciones (carruseles de lanzamientos de infoproductos), 3 destacadas. Confianza 5/10.
+- Puntos fuertes: diseño de carruseles, copy directo, CTA con palabra clave, contactos del sector (David Turu, Adrià Solà, Nimed).
+- Puntos débiles: bio vaga, sin enlace, foto sin cara, publica poco, cifras sin prueba.
+- Encaja para vender a **infoproductores y creadores**, no a negocios locales.
+
+## Decisión (1 dic)
+Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creadores pequeños: automatización de DMs por palabra clave, pack de carruseles y página de lanzamiento.
+
 ## Estado actual
 - 29 nov: plan definido. Falta empezar los DMs.
 
