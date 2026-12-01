@@ -26,4 +26,5 @@ Volver a [[Cash rápido]] · Creada el 1 dic 2026 (revisadas en ordenador y móv
 | 20 | Príncipe Fitness Center | Cáceres | principefitness.mundopilates@gmail.com | Antigua: tenéis unas instalaciones muy completas |
 
 ## Estado
-- [ ] Pendiente de OK para enviar (20/día, 3 min entre emails)
+- [x] Enviados el 2026-12-01: 20 de 20
+- Saltados: ninguno (sin hilos previos). Fallidos: ninguno.

@@ -35,6 +35,7 @@ Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creador
 
 ## Estado actual
 - 29 nov: plan definido. Falta empezar los DMs.
+- 1 dic: 20 emails de webs enviados ([[Lista email webs]]). Toca vigilar respuestas y mandar muestras a quien diga «sí».
 
 ## Próximos pasos
 - Lista de 50 negocios locales con Instagram activo y sin web (o con web mala).
