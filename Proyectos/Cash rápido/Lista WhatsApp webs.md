@@ -33,4 +33,4 @@ Extra (solo fijo/email): White Rose (Valladolid) — su dominio muestra una web 
 
 ## Estado
 - 8 Alfera: respondió (web bien en móvil). Disculpa enviada, sin insistir.
-- [ ] Enviados
+- [x] 19 enviados por WhatsApp (1 dic)
