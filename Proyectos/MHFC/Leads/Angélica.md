@@ -16,3 +16,4 @@ Volver a [[Leads]]
 - Ir a la inmediatez, sin dar opciones.
 - No usar a Claudia como referencia.
 - Siguiente paso si no abre: nota de voz de 20–30 s.
+- 1 dic: seguimiento (sin respuesta desde el viernes). Nota de voz o texto corto.
