@@ -1,0 +1,31 @@
+# Lista WhatsApp: webs de 300 €
+
+Volver a [[Cash rápido]] · Creada el 1 dic 2026 (webs revisadas con captura)
+
+| Nº | Negocio | Ciudad | WhatsApp / móvil | Problema de su web | Web |
+|---|---|---|---|---|---|
+| 1 | Cerrajeros Granada Urgencias | Granada | 652 732 705 | Muy antigua (Webnode), no se adapta al móvil | cerrajerogranadaurgencias.webnode.es |
+| 2 | Carpintero Sevilla | Sevilla | 747 611 477 | Diseño de los 2000, maquetada con tablas, no se adapta al móvil | carpinteroensevilla.es |
+| 3 | Carpintería Juanser | Alcalá de Guadaíra | 601 50 77 29 | Web suspendida («Account Suspended») | juanser.es |
+| 4 | Carpintería Juan Cabeza | Sevilla | 670 836 098 | La web da error (502) | carpinteriajuancabeza.es |
+| 5 | Tecnimoto Murcia | Murcia | 659 533 055 | Portada en inglés con «(test)», plantilla sin terminar | tecnimotomurcia.es |
+| 6 | CRM Pinturas y Reformas | Gandia | 654 075 987 | El título de portada se ve roto («Pintur / as y / reform / as») | crmpinturasyreformas.com |
+| 7 | Clínica Serrano (fisio) | Alicante | 633 528 982 | Portada casi vacía, © 2020 | serranoclinica.com |
+| 8 | Alfera Estilistas | Zaragoza | 623 379 711 | Portada vacía, solo un bloque amarillo | alferaestilistas.com |
+| 9 | Caballero e Hijos (carpintería) | Aznalcázar | 618 633 461 | Portada negra sin contenido, cookies en inglés | carpinteriaebanisteriacaballeroehijos.com |
+| 10 | Taller Cayetano García | Murcia | 619 85 94 40 | Plantilla muy básica, casi sin contenido | tallercayetanogarcia.com |
+| 11 | Tecnodiesel Murcia | Murcia | 618 84 83 24 | Portada roja sin contenido visible | tecnodieselmurcia.com |
+| 12 | Autoescuela Cuenca | Málaga | 667 927 643 | Portada gris sin contenido | autoescuelacuencamalaga.com |
+| 13 | Clínica Solaz (fisio) | Alicante | 695 85 14 78 | Diseño anticuado | solazfisioterapiadeportiva.com |
+| 14 | Asador Casa Peña | Burgos | 648 57 64 87 | Diseño anticuado tipo cartel, © 2020 | casapeñaburgos.es |
+| 15 | My English Time | Valladolid | 600 400 444 | Muy básica, poco atractiva | myenglishtime.org |
+| 16 | DP Clinic (fisio) | Alicante | 666 062 056 | Texto de portada casi ilegible | dpclinicalicante.com |
+| 17 | Madesfera (carpintería) | Espartinas | 640 662 300 | Diseño plano y anticuado | madesfera.com |
+| 18 | Pint@kas Reform | Valencia | 722 744 532 | No cargó al revisarla (comprobar) | cys-pintokasreform.com |
+| 19 | A & D Pintores | Valencia | 669 15 43 17 | No cargó al revisarla (comprobar) | adpintoresvalencia.com |
+| 20 | Eslingua Language School | Valladolid | 717 714 406 | No cargó al revisarla (comprobar) | eslingualanguageschool.com.es |
+
+Extra (solo fijo/email): White Rose (Valladolid) — su dominio muestra una web de casino online. Tel. 983 305 605.
+
+## Estado
+- [ ] Enviados
