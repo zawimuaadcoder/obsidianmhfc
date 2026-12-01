@@ -30,6 +30,9 @@ Ingresos rápidos para tener caja mientras cierra [[MHFC]]: webs de 300 € a ne
 ## Decisión (1 dic)
 Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creadores pequeños: automatización de DMs por palabra clave, pack de carruseles y página de lanzamiento.
 
+## Oferta principal
+- [[Oferta infoproductores]]: 1.200 € + 600 €/mes (historias, landing, guiones y edición).
+
 ## Estado actual
 - 29 nov: plan definido. Falta empezar los DMs.
 
