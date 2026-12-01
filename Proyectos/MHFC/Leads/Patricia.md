@@ -14,3 +14,4 @@ Volver a [[Leads]]
 ## Ojo
 - **No mencionar a la hermana.** Pendiente quitarlo de las páginas 1 y 7 del PDF.
 - No usar a Claudia como referencia.
+- 1 dic: se reunió con la agencia de Granada (conocidos; webs, redes, fotos y vídeos). Propuesta «muy interesante» económicamente y «si no funciona no pierdo». Respuesta: preguntar qué garantizan exactamente y ofrecer comparar.
