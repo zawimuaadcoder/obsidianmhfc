@@ -16,3 +16,4 @@ Volver a [[Leads]]
 ## Pendiente
 - Si en 2–3 días no contesta: último WhatsApp amable.
 - No mandarle email de cierre mientras siga el WhatsApp.
+- 1 dic: seguimiento ofreciendo precio y garantía por escrito.
