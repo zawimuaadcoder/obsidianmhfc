@@ -13,3 +13,8 @@ Rellenaron la calculadora. Emails de seguimiento el 19 y 23 nov; **email de cier
 | Jose Ramón (Sevilla) | 1 paciente más ≈ 3.750 €/mes |
 
 Si alguno responde: preparar su vídeo con [[Vídeo de propuesta]].
+
+## Jose Tulian (Palma)
+- Agendó dos veces y no se presentó.
+- 2 dic: vídeo vertical hecho (2:10, voz Marco v4). Precio: montaje 1.400 € + 500 €/mes desde el mes 2, garantía 30 contactos. Figma página «Jose Tulian · vertical».
+- Pendiente: enviárselo por WhatsApp.
