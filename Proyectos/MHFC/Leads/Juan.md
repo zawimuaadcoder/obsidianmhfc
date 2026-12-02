@@ -17,3 +17,4 @@ Volver a [[Leads]]
 - Que elija forma de pago y pase los datos de facturación.
 - Contrato en PDF, mensaje de bienvenida.
 - Decidir cobro: Stripe o transferencia.
+- 2 dic: no respondió lunes ni martes. Seguimiento: «¿pudisteis hablarlo?».
