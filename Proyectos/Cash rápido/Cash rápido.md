@@ -14,7 +14,7 @@ Ingresos rápidos para tener caja mientras cierra [[MHFC]]: webs de 300 € a ne
 3 webs × 300 € = 900 € en 7–10 días.
 
 ## Oferta
-- Web de una página en 72 h, 300 €: servicios, fotos de su Instagram, horario, botón de WhatsApp, mapa y reseñas.
+- Web de una página en 48 h, 300 €: servicios, fotos de su Instagram, horario, botón de WhatsApp, mapa y reseñas.
 - 150 € al empezar y 150 € al entregar.
 - Gancho: mockup gratis de su web antes de hablar de precio.
 
