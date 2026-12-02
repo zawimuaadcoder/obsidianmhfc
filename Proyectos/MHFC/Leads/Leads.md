@@ -23,3 +23,4 @@ Volver a [[MHFC]]
 ## ⏸️ En pausa
 - [[Carmen]]: retomar a finales de enero de 2027.
 - Miguel Ángel: «más adelante».
+- [[Clínicas frías 2026-12-02]]: 20 clínicas (7 capilares, 7 dermatología, 6 dentales), email 1 con oferta de vídeo corto.
