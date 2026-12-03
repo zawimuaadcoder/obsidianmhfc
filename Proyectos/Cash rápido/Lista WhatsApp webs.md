@@ -41,3 +41,5 @@ Extra (solo fijo/email): White Rose (Valladolid) — su dominio muestra una web 
 - En WhatsApp sale como «AUTOESCUELA CODIGO»; logo e Instagram dicen «Cuenca» (@autoescuelacuenca_av.barcelona). Preguntarle qué nombre quiere.
 - Dosier con 10 referencias: Tofu Driving, Pull Up, Wheeler's, Coastline, Kruzee, Drivisa, Let's Drive, Drive Strong, Dribo, Hoy-Voy.
 - Propuesta de muestra: estilo Pull Up + Wheeler's, rojo de su logo, precios por WhatsApp, permisos, opiniones, mapa, y mantener enlace al Aula Virtual.
+- 3 dic: a José no le gustaron las 10 referencias (salvo Kruzee, Drive Strong y Hoy-Voy). Le gustan las francesas **Ornikar, Stych y En Voiture Simone**.
+- Primera muestra hecha con ese estilo (rojo y azul de su logo, coche ilustrado con placa L, permisos AM–D con edades DGT, pasos, Aula Virtual, preguntas, contacto). Artifact: https://claude.ai/artifact/HtmgvhKHu8y9ULSRSfUd5G (privado; José tiene que compartirlo desde «Compartir»). Sin precios, opiniones ni cifras inventadas: precios por WhatsApp.
