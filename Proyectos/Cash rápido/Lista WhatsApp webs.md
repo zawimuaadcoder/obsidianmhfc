@@ -34,3 +34,10 @@ Extra (solo fijo/email): White Rose (Valladolid) — su dominio muestra una web 
 ## Estado
 - 8 Alfera: respondió (web bien en móvil). Disculpa enviada, sin insistir.
 - [x] 19 enviados por WhatsApp (1 dic)
+
+## Nº 12 · Autoescuela Cuenca (Málaga) · 3 dic
+- Respondió que se lo piensa. José le ofreció la **muestra gratis**.
+- Web hecha con la plataforma de Grupo Facilauto, casi seguro pagada con Kit Digital (logos UE). Tiene textos de plantilla sin cambiar («Autoescuela CÓDIGO», equipo de ejemplo), sin precios, fotos de stock y un formulario de matrícula enorme en portada.
+- En WhatsApp sale como «AUTOESCUELA CODIGO»; logo e Instagram dicen «Cuenca» (@autoescuelacuenca_av.barcelona). Preguntarle qué nombre quiere.
+- Dosier con 10 referencias: Tofu Driving, Pull Up, Wheeler's, Coastline, Kruzee, Drivisa, Let's Drive, Drive Strong, Dribo, Hoy-Voy.
+- Propuesta de muestra: estilo Pull Up + Wheeler's, rojo de su logo, precios por WhatsApp, permisos, opiniones, mapa, y mantener enlace al Aula Virtual.
