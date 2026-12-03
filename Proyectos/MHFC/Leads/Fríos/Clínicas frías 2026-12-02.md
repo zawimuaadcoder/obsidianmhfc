@@ -26,3 +26,33 @@ Email 1: servicio de captación + oferta de vídeo corto. Enviados los 20 el 2 d
 | 18 | Dr. Correa Implantología | Valencia | dental | valencia@drcorreaimplantologia.com | Dr. Correa | enviado |
 | 19 | Dental Asensio | Valencia | dental | sonrisa@dentalasensio.com | Dra. Asensio | enviado |
 | 20 | Clínica de Mora | Sevilla | dental | info@clinicademora.es | equipo | enviado |
+
+
+## Setting por WhatsApp · 3 dic (20)
+
+Links wa.me con mensaje ya escrito (PDF enviado a José, los manda él desde el móvil). Números: líneas de WhatsApp públicas de cada web; 3 sacados de snippets de buscador, sin verificar en web (Zafiro, Dermatólogo Palma, Dental UC).
+
+Mensaje: «Hola, buenas 🙂 [Es para Dr./Dra. X.] Soy José, de MHFC. Ayudamos a clínicas … a conseguir pacientes nuevos cada mes con anuncios en Facebook e Instagram. Cada contacto se filtra … y recibe respuesta por WhatsApp en menos de un minuto. Si queréis, os preparo un vídeo corto … ¿Os lo mando?»
+
+| nº | Clínica | Ciudad | WhatsApp | Dirigido a | Estado |
+|---|---|---|---|---|---|
+| 1 | Clínica Capilar Castellana | Madrid | +34604890900 | la Dra. Gabriela Rivero | link enviado a José |
+| 2 | Área Capilar | Madrid | +34629601258 | equipo | link enviado a José |
+| 3 | Clínica Ibiza | Madrid | +34683776317 | equipo | link enviado a José |
+| 4 | Tricap | Huelva | +34611638773 | equipo | link enviado a José |
+| 5 | Clínica de San Pío | Almería | +34639518954 | la Dra. Ana López | link enviado a José |
+| 6 | Clínica Capilar Zafiro | Sevilla | +34638102564 | equipo | link enviado a José |
+| 7 | Clínica Marta Rubio (Triconorte) | Bilbao | +34684801601 | Marta Rubio | link enviado a José |
+| 8 | Clínica Dermatológica Dra. Sara Carrasco | Bilbao | +34609014057 | la Dra. Sara Carrasco | link enviado a José |
+| 9 | Dermitek | Bilbao | +34667405959 | equipo | link enviado a José |
+| 10 | Dermatólogo Palma | Palma | +34695953235 | equipo | link enviado a José |
+| 11 | Menta Dental | Málaga | +34638587832 | equipo | link enviado a José |
+| 12 | Clínica Dental Dr. Eduardo Cuevas | Málaga | +34638377704 | el Dr. Eduardo Cuevas | link enviado a José |
+| 13 | Futuredent | Málaga / Murcia | +34635267687 | equipo | link enviado a José |
+| 14 | Avilés Clínica Dental | Murcia | +34662681407 | equipo | link enviado a José |
+| 15 | Dr. Zaragozá Clínica Dental | Valencia | +34695384814 | el Dr. Zaragozá | link enviado a José |
+| 16 | MIDSA | Valencia | +34692129485 | equipo | link enviado a José |
+| 17 | Clínica Dental La Vaguada | Pamplona | +34652586329 | equipo | link enviado a José |
+| 18 | SieroDental | Asturias | +34684644270 | equipo | link enviado a José |
+| 19 | Clínica Dental Dra. Cachero | Avilés | +34684616936 | la Dra. Cachero | link enviado a José |
+| 20 | Clínica Dental UC | Alicante | +34601453187 | equipo | link enviado a José |
