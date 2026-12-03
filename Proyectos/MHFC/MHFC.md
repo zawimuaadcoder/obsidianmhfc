@@ -27,5 +27,6 @@ Montamos en un mes el sistema completo (anuncios, web con formulario que filtra,
 ## Próximos pasos
 - Contrato y cobro de Juan.
 - Responder a las clínicas del setting por WhatsApp del 3 dic ([[Clínicas frías 2026-12-02]]).
+- Probar sectores nuevos: reformas, placas solares y fincas de bodas ([[Sectores nuevos 2026-12-03]]).
 - Seguimiento de Angélica y Clínica March.
 - Responder al [[Lead Francia eventos]] cuando conteste.
