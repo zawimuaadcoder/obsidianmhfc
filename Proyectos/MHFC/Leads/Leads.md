@@ -11,6 +11,7 @@ Volver a [[MHFC]]
 - [[Clínica March]]: capilar, Marbella y Málaga. Vídeo visto, sin respuesta.
 
 ## 🌡️ Templados
+- [[Clínica Dental Dr. Eduardo Cuevas]]: dental, Málaga. Pidió info por correo. Vídeo + presentación sin precio preparados (4 dic).
 - [[Patricia]]: dental, Granada. Reunión con otra agencia.
 - [[MCapilar]]: 3 sedes. Lo tenían que ver con el equipo.
 - [[Álvaro y Alejandro]]: vídeo para cada uno más adelante.

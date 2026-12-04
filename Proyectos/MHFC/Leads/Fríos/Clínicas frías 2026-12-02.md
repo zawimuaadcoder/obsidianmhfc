@@ -47,7 +47,7 @@ Mensaje: «Hola, buenas 🙂 [Es para Dr./Dra. X.] Soy José, de MHFC. Ayudamos 
 | 9 | Dermitek | Bilbao | +34667405959 | equipo | link enviado a José |
 | 10 | Dermatólogo Palma | Palma | +34695953235 | equipo | link enviado a José |
 | 11 | Menta Dental | Málaga | +34638587832 | equipo | link enviado a José |
-| 12 | Clínica Dental Dr. Eduardo Cuevas | Málaga | +34638377704 | el Dr. Eduardo Cuevas | link enviado a José |
+| 12 | [[Clínica Dental Dr. Eduardo Cuevas]] | Málaga | +34638377704 | el Dr. Eduardo Cuevas | respondió, pidió info por correo (ver ficha) |
 | 13 | Futuredent | Málaga / Murcia | +34635267687 | equipo | link enviado a José |
 | 14 | Avilés Clínica Dental | Murcia | +34662681407 | equipo | link enviado a José |
 | 15 | Dr. Zaragozá Clínica Dental | Valencia | +34695384814 | el Dr. Zaragozá | link enviado a José |
