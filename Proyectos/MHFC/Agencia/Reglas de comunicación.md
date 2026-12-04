@@ -23,3 +23,5 @@ Volver a [[MHFC]]
 ## Privacidad
 - No buscar números personales privados. Solo contactos profesionales públicos.
 - Nunca pedir contraseñas ni claves por chat.
+
+- **Sin dos puntos ni rayas en los textos** (suenan a IA). Solo puntos y comas normales. Siempre.
