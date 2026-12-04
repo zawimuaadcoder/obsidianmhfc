@@ -9,9 +9,10 @@ Volver a [[MHFC]]
 - [[Juan]]: capilar, Alicante. Dijo «vamos adelante». Cerrando.
 - [[Angélica]]: capilar, 3 clínicas. PDF leído, sin respuesta.
 - [[Clínica March]]: capilar, Marbella y Málaga. Vídeo visto, sin respuesta.
+- [[Clínica Dental Dr. Eduardo Cuevas]]: dental, Málaga. Vio vídeo y presentación, pidió presupuesto. Proponer llamada (4 dic).
 
 ## 🌡️ Templados
-- [[Clínica Dental Dr. Eduardo Cuevas]]: dental, Málaga. Pidió info por correo. Vídeo + presentación sin precio preparados (4 dic).
+
 - [[Patricia]]: dental, Granada. Reunión con otra agencia.
 - [[MCapilar]]: 3 sedes. Lo tenían que ver con el equipo.
 - [[Álvaro y Alejandro]]: vídeo para cada uno más adelante.

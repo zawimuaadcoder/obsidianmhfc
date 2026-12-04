@@ -1,5 +1,5 @@
 ---
-estado: templado
+estado: caliente
 nicho: dental
 ciudad: Málaga
 ---
@@ -20,3 +20,4 @@ Volver a [[Leads]] · Origen: [[Clínicas frías 2026-12-02]] (fila 12)
 ## Pendiente
 - José envía el correo con vídeo y PDF.
 - Si no contesta en 2–3 días: WhatsApp corto «¿Pudiste ver el vídeo?».
+- 4 dic: **respondió pidiendo presupuesto.** Propuesta: llamada corta (qué tratamientos quiere potenciar, cuántos pacientes nuevos busca al mes) y después presupuesto por escrito. Si insiste en precio antes, preparar precio + garantía como en [[Clínica March]].
