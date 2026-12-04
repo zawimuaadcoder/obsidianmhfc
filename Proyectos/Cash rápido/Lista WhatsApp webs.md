@@ -37,6 +37,7 @@ Extra (solo fijo/email): White Rose (Valladolid) — su dominio muestra una web 
 
 ## Nº 12 · Autoescuela Cuenca (Málaga) · 3 dic
 - Contacto: **María** (la señora de la autoescuela).
+- 4 dic: María respondió «ok, gracias» al vídeo y PDF. Respuesta: «te dejo que le eches un vistazo con calma, y si te interesa me dices». Si no contesta en 2–3 días, seguimiento corto.
 - Respondió que se lo piensa. José le ofreció la **muestra gratis**.
 - Web hecha con la plataforma de Grupo Facilauto, casi seguro pagada con Kit Digital (logos UE). Tiene textos de plantilla sin cambiar («Autoescuela CÓDIGO», equipo de ejemplo), sin precios, fotos de stock y un formulario de matrícula enorme en portada.
 - En WhatsApp sale como «AUTOESCUELA CODIGO»; logo e Instagram dicen «Cuenca» (@autoescuelacuenca_av.barcelona). Preguntarle qué nombre quiere.
