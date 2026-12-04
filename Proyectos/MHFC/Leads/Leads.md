@@ -12,7 +12,6 @@ Volver a [[MHFC]]
 - [[Clínica Dental Dr. Eduardo Cuevas]]: dental, Málaga. Vio vídeo y presentación, pidió presupuesto. Proponer llamada (4 dic).
 
 ## 🌡️ Templados
-
 - [[Patricia]]: dental, Granada. Reunión con otra agencia.
 - [[MCapilar]]: 3 sedes. Lo tenían que ver con el equipo.
 - [[Álvaro y Alejandro]]: vídeo para cada uno más adelante.
