@@ -50,3 +50,24 @@ Extra (solo fijo/email): White Rose (Valladolid) — su dominio muestra una web 
 - Arreglado en la muestra: teléfonos y email pulsables, descripción para Google. Sigue sin precios (por WhatsApp) y las fotos son de ejemplo.
 - **Vídeo** vertical de 59 s (voz de Marco) «antes y ahora» y **PDF** de 5 páginas (tabla antes/ahora + web en ordenador y móvil). Se cortó del audio la frase «fotos de alumnos de verdad» porque era falsa (son fotos de IA).
 - Al montarla: aviso de cookies pequeño, aviso legal y privacidad. Preguntar si la web actual es de Kit Digital y si tiene permanencia.
+
+## Autoescuelas con web fea · 4 dic
+- Elegidas entre ~190 autoescuelas de 35 ciudades (fichas de Trustlocal), revisadas en móvil. Móvil sacado de su propia web.
+- Oferta: web nueva por **300 € en menos de 24 h**. Mensaje por WhatsApp + PDF de propuesta (4 pantallas: tu web hoy, así quedaría con su nombre, precio y pasos).
+- Muestra hecha con el diseño de [[Lista WhatsApp webs#Nº 12 · Autoescuela Cuenca (Málaga) · 3 dic|Autoescuela Cuenca]]: nombre, logo, colores, ciudad, permisos y móvil de cada una. Fotos de ejemplo (IA).
+
+| Nº | Autoescuela | Ciudad | Móvil | Fallo principal (móvil) | Web |
+|---|---|---|---|---|---|
+| 1 | Autoescuela Pinedo | Salamanca | 679 174 536 | se ve la versión de ordenador encogida y no hay botón de WhatsApp | autoescuelapinedo.com |
+| 2 | Autocost | Badajoz | 665 271 297 | se ve la versión de ordenador encogida y cuesta leerla | autocost.es |
+| 3 | Autoescuela Lazcano | Almería | 678 602 395 | mucha información está dentro de imágenes que no se pueden leer | autoescuelalazcano.com |
+| 4 | Autoescuela 4x4 | Zaragoza | 662 504 521 | tarda en cargar y el aviso de cookies tapa parte de la pantalla | autoescuelas4x4.es |
+| 5 | Autoescuela El Pilar | Marbella | 640 062 904 | pone © 2015 al pie y no tiene botón de WhatsApp | autoescuelaelpilarmarbella.es |
+| 6 | Autoescuela General Oraá | Madrid | 691 411 789 | Chrome la marca como «No seguro» y tarda en cargar | autoescuelageneraloraa.com |
+| 7 | Autoescuela Peñagrande | Madrid | 630 716 401 | la portada está casi vacía | autoescuelapenagrande.com |
+| 8 | Autoescuela Cervantes | Zaragoza | 689 311 570 | el WhatsApp está escrito pero no se puede pulsar, y pesa mucho | autoescuelacervantes.es |
+| 9 | Autoescuela Cars | Zaragoza | 601 282 763 | el aviso de cookies se monta sobre el texto y no hay botón de WhatsApp | autoescuelaszaragoza.com |
+| 10 | Autoescuela GP | Albacete | 634 445 875 | la página se sale de la pantalla y el menú pone «Main Menu» | autoescuelagp.com |
+
+- Descartadas: Nervión (Sevilla, solo fijo), Avolante (Valladolid, sin móvil), Gran Vía 46 (Valencia, web aceptable).
+- [ ] Enviar los 10 (José, desde su WhatsApp, con el PDF de cada una).
