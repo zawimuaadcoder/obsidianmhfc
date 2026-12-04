@@ -18,3 +18,4 @@ Volver a [[Leads]]
 - Siguiente paso si no abre: nota de voz de 20–30 s.
 - 1 dic: seguimiento (sin respuesta desde el viernes). Nota de voz o texto corto.
 - 4 dic: seguimiento ofreciendo **gratis la landing y el formulario de filtrado** para que lo vea y esté segura; si le gusta, se arranca con todo.
+- 4 dic: respondió que **ya tiene landing con formulario por tratamiento**. Respuesta: su landing es la base; ofrecemos lo que falta (anuncios para las 3 clínicas + WhatsApp que responde en <1 min y filtra). Cierre: «¿Me das tu sí y arrancamos?».
