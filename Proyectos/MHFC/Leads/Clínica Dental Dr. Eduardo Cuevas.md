@@ -7,6 +7,7 @@ ciudad: Málaga
 
 Volver a [[Leads]] · Origen: [[Clínicas frías 2026-12-02]] (fila 12)
 
+- Contacto: probablemente **Estela** (José no está seguro). Decide el doctor.
 - Tel. de la clínica: +34638377704. Email que dieron por WhatsApp: edentalestetica24@gmail.com.
 - 3 dic: por WhatsApp pidieron que les mandáramos la info por correo. Se prometió un vídeo explicando el servicio.
 
