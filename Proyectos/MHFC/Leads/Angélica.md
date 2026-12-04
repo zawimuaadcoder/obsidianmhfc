@@ -17,3 +17,4 @@ Volver a [[Leads]]
 - No usar a Claudia como referencia.
 - Siguiente paso si no abre: nota de voz de 20–30 s.
 - 1 dic: seguimiento (sin respuesta desde el viernes). Nota de voz o texto corto.
+- 4 dic: seguimiento ofreciendo **gratis la landing y el formulario de filtrado** para que lo vea y esté segura; si le gusta, se arranca con todo.
