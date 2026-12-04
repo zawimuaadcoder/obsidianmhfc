@@ -9,7 +9,7 @@ Volver a [[MHFC]]
 - [[Juan]]: capilar, Alicante. Dijo «vamos adelante». Cerrando.
 - [[Angélica]]: capilar, 3 clínicas. PDF leído, sin respuesta.
 - [[Clínica March]]: capilar, Marbella y Málaga. Vídeo visto, sin respuesta.
-- [[Clínica Dental Dr. Eduardo Cuevas]]: dental, Málaga. Vio vídeo y presentación, pidió presupuesto. Proponer llamada (4 dic).
+- [[Clínica Dental Dr. Eduardo Cuevas]]: dental, Málaga, 2 clínicas. Estela (socia) quiere implantes, ortodoncia invisible y carillas. Llamada pendiente de fijar con la closer (4 dic).
 
 ## 🌡️ Templados
 - [[Patricia]]: dental, Granada. Reunión con otra agencia.

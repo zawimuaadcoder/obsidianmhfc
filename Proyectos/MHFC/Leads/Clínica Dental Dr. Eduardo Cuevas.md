@@ -7,7 +7,7 @@ ciudad: Málaga
 
 Volver a [[Leads]] · Origen: [[Clínicas frías 2026-12-02]] (fila 12)
 
-- Contacto: probablemente **Estela** (José no está seguro). Decide el doctor.
+- Contacto: **Estela Rodríguez Fernández**, socia del Dr. Cuevas. La primera reunión será solo con ella (el doctor está siempre en consulta).
 - Tel. de la clínica: +34638377704. Email que dieron por WhatsApp: edentalestetica24@gmail.com.
 - 3 dic: por WhatsApp pidieron que les mandáramos la info por correo. Se prometió un vídeo explicando el servicio.
 
@@ -22,3 +22,5 @@ Volver a [[Leads]] · Origen: [[Clínicas frías 2026-12-02]] (fila 12)
 - José envía el correo con vídeo y PDF.
 - Si no contesta en 2–3 días: WhatsApp corto «¿Pudiste ver el vídeo?».
 - 4 dic: **respondió pidiendo presupuesto.** Propuesta: llamada corta (qué tratamientos quiere potenciar, cuántos pacientes nuevos busca al mes) y después presupuesto por escrito. Si insiste en precio antes, preparar precio + garantía como en [[Clínica March]].
+- 4 dic (12:31, email de Estela): quieren potenciar **ticket alto: implantes, ortodoncia invisible y carillas**. **Dos clínicas** en Málaga: Avenida de Andalucía (3 gabinetes) y Velázquez (4 gabinetes).
+- Respuesta preparada: una campaña por clínica, reunión solo con ella sin problema, «en un rato te paso un par de huecos». Pendiente: disponibilidad de la closer para la llamada.
