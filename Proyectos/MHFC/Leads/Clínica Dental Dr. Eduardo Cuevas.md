@@ -25,3 +25,4 @@ Volver a [[Leads]] · Origen: [[Clínicas frías 2026-12-02]] (fila 12)
 - 4 dic (12:31, email de Estela): quieren potenciar **ticket alto: implantes, ortodoncia invisible y carillas**. **Dos clínicas** en Málaga: Avenida de Andalucía (3 gabinetes) y Velázquez (4 gabinetes).
 - Respuesta preparada: una campaña por clínica, reunión solo con ella sin problema, «en un rato te paso un par de huecos». Pendiente: disponibilidad de la closer para la llamada.
 - Huecos de la closer propuestos a Estela: **lunes 7 dic a las 13 h** o **martes 8 dic a las 10 h** (ojo, el 8 es festivo nacional).
+- 4 dic (12:59): Estela elige **martes 8 dic a las 10 h** (aunque sea festivo). Confirmado. Pendiente que diga si teléfono o videollamada y el número.
