@@ -18,3 +18,4 @@ Volver a [[Leads]]
 - Contrato en PDF, mensaje de bienvenida.
 - Decidir cobro: Stripe o transferencia.
 - 2 dic: no respondió lunes ni martes. Seguimiento: «¿pudisteis hablarlo?».
+- 5 dic (sábado, trabaja los sábados): seguimiento corto «¿Pudisteis verlo tu socia y tú?», pago único o en dos partes y contrato. Sugerido mandarlo como nota de voz.
