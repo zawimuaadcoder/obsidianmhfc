@@ -26,3 +26,4 @@ Volver a [[Leads]] · Origen: [[Clínicas frías 2026-12-02]] (fila 12)
 - Respuesta preparada: una campaña por clínica, reunión solo con ella sin problema, «en un rato te paso un par de huecos». Pendiente: disponibilidad de la closer para la llamada.
 - Huecos de la closer propuestos a Estela: **lunes 7 dic a las 13 h** o **martes 8 dic a las 10 h** (ojo, el 8 es festivo nacional).
 - 4 dic (12:59): Estela elige **martes 8 dic a las 10 h** (aunque sea festivo). Confirmado. Pendiente que diga si teléfono o videollamada y el número.
+- 7 dic: Estela no confirmó el martes a las 10. Email de confirmación + invitación de calendario. Si no acepta, WhatsApp a la clínica el martes a las 9.
