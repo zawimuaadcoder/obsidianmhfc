@@ -18,3 +18,4 @@ Si alguno responde: preparar su vídeo con [[Vídeo de propuesta]].
 - Agendó dos veces y no se presentó.
 - 2 dic: vídeo vertical hecho (2:10, voz Marco v4). Precio: montaje 1.400 € + 500 €/mes desde el mes 2, garantía 30 contactos. Figma página «Jose Tulian · vertical».
 - Pendiente: enviárselo por WhatsApp.
+- 7 dic: link de WhatsApp preparado para enviarle su vídeo (teléfono en HubSpot).

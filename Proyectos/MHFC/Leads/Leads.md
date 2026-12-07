@@ -8,7 +8,6 @@ Volver a [[MHFC]]
 ## 🔥 Calientes
 - [[Juan]]: capilar, Alicante. Dijo «vamos adelante». Cerrando.
 - [[Angélica]]: capilar, 3 clínicas. PDF leído, sin respuesta.
-- [[Clínica March]]: capilar, Marbella y Málaga. Vídeo visto, sin respuesta.
 - [[Clínica Dental Dr. Eduardo Cuevas]]: dental, Málaga, 2 clínicas. Estela (socia) quiere implantes, ortodoncia invisible y carillas. Llamada con Estela el **martes 8 dic a las 10 h**.
 
 ## 🌡️ Templados
@@ -20,6 +19,9 @@ Volver a [[MHFC]]
 ## ❄️ Cierre enviado (27 nov)
 - [[Leads de la calculadora]]: Bruno, Anna, Ruzena, Jose Tulian, Jose Ramón.
 - [[Dentales frías]]: 17 con cierre enviado, 3 rebotadas.
+
+## ❌ Descartados
+- [[Clínica March]]: capilar. 7 dic, no le interesa.
 
 ## ⏸️ En pausa
 - [[Carmen]]: retomar a finales de enero de 2027.

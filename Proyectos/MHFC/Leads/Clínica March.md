@@ -1,5 +1,5 @@
 ---
-estado: caliente
+estado: descartado
 nicho: capilar
 ciudad: Marbella y Málaga
 ---
@@ -20,3 +20,4 @@ Volver a [[Leads]]
 - 2 dic: respondió «Perfecto / Gracias» a «¿te paso precio y garantía por escrito?». Ojo: su WhatsApp tiene activada la IA de Meta, que genera respuestas automáticas. Se le envía precio + garantía.
 - 2 dic: PDF de propuesta (7 páginas, Figma página «Propuesta Clínica March») con precio rebajado: 1.400 € montaje por clínica (pago al empezar) + 500 €/mes por clínica desde el mes 2. Garantía 30 contactos se mantiene.
 - 3 dic: tras «gracias» al PDF, seguimiento: «¿Pudiste echarle un ojo a la propuesta? … ¿Empezamos por Marbella o por Málaga?». Si responde otra vez genérico (IA de Meta), nota de voz.
+- 7 dic: **dijo que no le interesa.** Lead cerrado.

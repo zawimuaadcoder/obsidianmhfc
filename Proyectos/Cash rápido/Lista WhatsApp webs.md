@@ -71,4 +71,4 @@ Extra (solo fijo/email): White Rose (Valladolid) — su dominio muestra una web 
 | 10 | Autoescuela GP | Albacete | 634 445 875 | la página se sale de la pantalla y el menú pone «Main Menu» | autoescuelagp.com |
 
 - Descartadas: Nervión (Sevilla, solo fijo), Avolante (Valladolid, sin móvil), Gran Vía 46 (Valencia, web aceptable).
-- [ ] Enviar los 10 (José, desde su WhatsApp, con el PDF de cada una).
+- [ ] Enviar los 10 (José, desde su WhatsApp, con el PDF de cada una). 7 dic: links rehechos sin dos puntos («desde el móvil y …»).
