@@ -24,6 +24,9 @@ Montamos en un mes el sistema completo (anuncios, web con formulario que filtra,
 - Emails de cierre enviados a leads de calculadora y dentales frías (27 nov).
 - Caja ajustada: prioridad cerrar clientes ya.
 
+## Web (7 dic)
+- mhfcleads.com pasa a ser general para negocios locales. Nombre en la web «Marketing Health for Companies». Sin VSL. Todos los botones van al WhatsApp 603 167 170 con mensaje escrito. Quitada la garantía de 30 contactos y las guías capilares del pie (las páginas siguen existiendo). Evento Contact de Meta al pulsar WhatsApp. Repo folia_3intento, rama redesign-mhfc-v3, proyecto Vercel mhfc-landing.
+
 ## Próximos pasos
 - Contrato y cobro de Juan.
 - Responder a las clínicas del setting por WhatsApp del 3 dic ([[Clínicas frías 2026-12-02]]).
