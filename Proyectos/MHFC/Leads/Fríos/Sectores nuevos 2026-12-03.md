@@ -69,3 +69,5 @@ Setting por WhatsApp a 3 sectores nuevos con el mismo sistema de captación. Lin
 ## 7 dic
 - José no llegó a enviar los mensajes del 3 dic. Regenerados los 45 enlaces con el mensaje original (sin dos puntos). Archivo `entregas/sectores/Sectores_nuevos_WhatsApp.html`.
 - Estado de los 45: pendiente de enviar.
+- Finca Doña Adela respondió. Piden el vídeo por WhatsApp, lo revisan con el equipo. Respuesta preparada.
+- Otra empresa respondió «mándalo». José pasa contexto de cada una para hacer los vídeos.
