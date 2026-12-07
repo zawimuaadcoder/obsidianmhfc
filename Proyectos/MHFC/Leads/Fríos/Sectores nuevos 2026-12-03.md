@@ -71,3 +71,5 @@ Setting por WhatsApp a 3 sectores nuevos con el mismo sistema de captación. Lin
 - Estado de los 45: pendiente de enviar.
 - Finca Doña Adela respondió. Piden el vídeo por WhatsApp, lo revisan con el equipo. Respuesta preparada.
 - Otra empresa respondió «mándalo». José pasa contexto de cada una para hacer los vídeos.
+- Services Energía 365 (San Javier, Murcia) respondió «mándalo». Presentación de 10 diapositivas en Figma, página «Services Energía 365 · horizontal». Estructura de Cuevas, branding negro, amarillo y naranja. Sin garantía de cifras, la diapo 9 es «Vuestra parte». Pendiente OK de José para grabar el vídeo.
+- Finca Doña Adela. José mandó referencia de estilo en Figma (archivo «Paula Closing»), sin acceso de edición. Pendiente acceso o capturas.
