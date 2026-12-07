@@ -31,7 +31,7 @@ Setting por WhatsApp a 3 sectores nuevos con el mismo sistema de captación. Lin
 | 1 | Evolución Solar | Valencia | +34744702013 | @evolucion_solar_es | pendiente de enviar |
 | 2 | Services Energía 365 | San Javier (Murcia) | +34632035805 | @servicesenergia | pendiente de enviar |
 | 3 | Solarmat | La Nucía (Alicante) | +34684422790 | @solarmat.es | pendiente de enviar |
-| 4 | Madrid Solar KWP | Madrid | +34696793870 | @madridsolarkwp | WA enviado 7 dic; respuesta automática: escribir a madridsolarkwp@gmail.com. Borrador de email en Gmail, pendiente de OK |
+| 4 | Madrid Solar KWP | Madrid | +34696793870 | @madridsolarkwp | WA enviado 7 dic; respuesta automática: escribir a madridsolarkwp@gmail.com. Email enviado 7 dic, esperando respuesta |
 | 5 | Fotovoltios | Fuenlabrada (Madrid) | +34611553840 | @fotovoltios | pendiente de enviar |
 | 6 | Vyra | Alcorcón (Madrid) | +34624492467 | @vyrasolar | pendiente de enviar |
 | 7 | GreenSunRise Energy | Madrid / Toledo | +34664784510 | @greensunriseenergy | pendiente de enviar |
