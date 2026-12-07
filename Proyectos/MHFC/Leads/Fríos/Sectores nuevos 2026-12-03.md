@@ -79,3 +79,7 @@ Setting por WhatsApp a 3 sectores nuevos con el mismo sistema de captación. Lin
 - Services Energía 365 pide precio tras el vídeo. Propuesta de llamada para darlo.
 - Services Energía 365 cobra la visita técnica a 40 € más IVA para filtrar. Respuesta preparada, integrarlo en anuncio, formulario y WhatsApp, y llamada para dar precio.
 - Services Energía 365 está en obra, prefiere propuesta por email. Se le pide el correo.
+- Services Energía 365 pasó su correo. Les dijimos que preparamos la propuesta con el equipo.
+- Presentación con precio para Loom hecha en Figma, página «Services Energía 365 · Propuesta Loom», 13 diapositivas. Precio montaje 2.400 € (600 € al empezar y 1.800 € al final del mes de montaje, antes de lanzar campañas). Mes 2 gratis, lanzamos campañas. Desde el mes 3, 600 € al mes. Sin permanencia. Visita técnica de 40 € más IVA integrada en web y WhatsApp. Huecos vacíos para 2 vídeos, 2 imágenes y la landing (ordenador y móvil). Pendiente que José ponga los ejemplos y pase a quien graba el Loom.
+- Opción interna, no en la presentación. Si no pueden pagar los 1.800 € de golpe, ofrecer pago en dos partes.
+- Dudas abiertas. Si los precios llevan IVA, quién paga la inversión en Meta, y no llamar «fianza» a los 600 €.
