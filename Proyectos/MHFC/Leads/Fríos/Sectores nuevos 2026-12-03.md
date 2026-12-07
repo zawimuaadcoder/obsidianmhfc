@@ -11,7 +11,7 @@ Setting por WhatsApp a 3 sectores nuevos con el mismo sistema de captación. Lin
 | 1 | Grupo Impulsa Sevilla | Sevilla | +34664637939 | — | pendiente de enviar |
 | 2 | Reformas Rocha | Valencia | +34622222808 | @reformarocha | pendiente de enviar |
 | 3 | Reformas Pazel | Valencia | +34614414267 | @reformaspazel | pendiente de enviar |
-| 4 | Irureform | Málaga | +34618864168 | @irureform_malaga | WA enviado 7 dic; piden escribir a irureform@irureformasmalaga.es. Borrador de email en Gmail, pendiente de OK |
+| 4 | Irureform | Málaga | +34618864168 | @irureform_malaga | WA enviado 7 dic; piden escribir a irureform@irureformasmalaga.es. Email enviado 7 dic, esperando respuesta |
 | 5 | Reformas Integrales Málaga | Málaga | +34744730978 | — | pendiente de enviar |
 | 6 | Espacio Reformas | Benalmádena | +34649350857 | — | pendiente de enviar |
 | 7 | Arteobras | Málaga | +34603242083 | @arte_obras_ | pendiente de enviar |
