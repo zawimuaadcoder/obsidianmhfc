@@ -77,3 +77,4 @@ Setting por WhatsApp a 3 sectores nuevos con el mismo sistema de captación. Lin
 - Vídeos hechos (1080p, voz de José en ElevenLabs v4, cursor y desenfoque de movimiento). Services Energía 365 2 min 38 s, Finca Doña Adela 2 min 39 s. Archivos en `entregas/services-energia-365/` y `entregas/finca-dona-adela/` con el mensaje de WhatsApp para acompañar. Pendiente que José los envíe.
 - Arteobras (Málaga, reformas) respondió «ok». Presentación de 10 diapositivas en Figma, página «Arteobras · horizontal». Branding azul marino y naranja, fuente Bricolage Grotesque, estructura de Cuevas. Pendiente OK de José para el vídeo.
 - Services Energía 365 pide precio tras el vídeo. Propuesta de llamada para darlo.
+- Services Energía 365 cobra la visita técnica a 40 € más IVA para filtrar. Respuesta preparada, integrarlo en anuncio, formulario y WhatsApp, y llamada para dar precio.
