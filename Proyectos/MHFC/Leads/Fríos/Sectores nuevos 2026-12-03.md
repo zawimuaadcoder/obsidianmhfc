@@ -78,3 +78,4 @@ Setting por WhatsApp a 3 sectores nuevos con el mismo sistema de captación. Lin
 - Arteobras (Málaga, reformas) respondió «ok». Presentación de 10 diapositivas en Figma, página «Arteobras · horizontal». Branding azul marino y naranja, fuente Bricolage Grotesque, estructura de Cuevas. Pendiente OK de José para el vídeo.
 - Services Energía 365 pide precio tras el vídeo. Propuesta de llamada para darlo.
 - Services Energía 365 cobra la visita técnica a 40 € más IVA para filtrar. Respuesta preparada, integrarlo en anuncio, formulario y WhatsApp, y llamada para dar precio.
+- Services Energía 365 está en obra, prefiere propuesta por email. Se le pide el correo.
