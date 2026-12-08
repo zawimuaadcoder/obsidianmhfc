@@ -157,7 +157,7 @@ Doc con casillas para marcar enviados: https://claude.ai/artifact/YJVcP2346UGCvo
 | 32 | Cortijo Galván | Fincas | Archidona, Málaga | +34606073905 | pendiente |
 | 33 | Jardines de San Telmo | Fincas | Málaga | +34681154952 | pendiente |
 | 34 | Finca El Olivar | Fincas | Toledo | +34625214680 | pendiente |
-| 35 | Olivar de Santa Teresa | Fincas | Torrijos, Toledo | +34647833640 | pendiente |
+| 35 | Olivar de Santa Teresa | Fincas | Torrijos, Toledo | +34647833640 | piden email a info@hotelelmeson.es |
 
 **Instagram**
 
@@ -199,3 +199,4 @@ Doc con casillas para marcar enviados: https://claude.ai/artifact/YJVcP2346UGCvo
 | 34 | @laherreria_fincarestaurante | La Herrería Finca Restaurante | Fincas | Toledo y Madrid | pendiente |
 | 35 | @cigarraldelangel | Cigarral del Ángel | Fincas | Toledo | pendiente |
 - 8 dic. Siner (siner.es, Gádor, Almería) responde «hola, prepara el vídeo». Placas, instalaciones aisladas y vigilancia, desde 2008, en Almería y Granada. Marca verde y azul marino. Presentación de 10 diapositivas en Figma, página «Siner · horizontal», copia de la de Services Energía 365 con sus colores. PDF y guion en `entregas/siner/`. No sabemos el nombre del contacto, el guion empieza con «Hola, soy José.». José dio el OK. Vídeo hecho, `entregas/siner/Video_Siner.mp4` (2 min 38 s). Pendiente que José lo envíe con `Mensaje_WhatsApp.txt`.
+- 8 dic. Olivar de Santa Teresa (Torrijos) responde por WhatsApp «envíen mail a info@hotelelmeson.es». Es del mismo grupo que Hotel El Mesón (desde 1959, hotel, restaurante y eventos). Email preparado, pendiente OK de José.
