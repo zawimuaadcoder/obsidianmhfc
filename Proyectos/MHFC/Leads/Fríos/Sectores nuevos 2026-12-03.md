@@ -89,7 +89,7 @@ Setting por WhatsApp a 3 sectores nuevos con el mismo sistema de captación. Lin
 - 7 dic, noche. Arteobras dice que acaba de hacer una mudanza y hablamos en otro momento. Se le dice que descanse y mire el vídeo con calma. Retomar en unos días.
 - 8 dic. Finca Doña Adela responde «ahora no es el momento». Se cierra cordial. En pausa.
 
-- 8 dic. Nayeli, de Grupo Impulsa Sevilla (sevillareforma.com), dice «mándalo» al mensaje de outreach. Presentación de 10 diapositivas en Figma, página «Grupo Impulsa · horizontal», copia de la de Arteobras con Sevilla y el Aljarafe. Guion en `entregas/grupo-impulsa/Guion_Grupo_Impulsa.txt`. Pendiente OK de José para hacer el vídeo con voz.
+- 8 dic. Nayeli, de Grupo Impulsa Sevilla (sevillareforma.com), dice «mándalo» al mensaje de outreach. Presentación de 10 diapositivas en Figma, página «Grupo Impulsa · horizontal», copia de la de Arteobras con Sevilla y el Aljarafe. Guion en `entregas/grupo-impulsa/Guion_Grupo_Impulsa.txt`. José aprobó la presentación. Vídeo con voz hecho, `entregas/grupo-impulsa/Video_Grupo_Impulsa.mp4` (2 min 40 s). Pendiente que José se lo envíe a Nayeli por WhatsApp con el mensaje de `Mensaje_WhatsApp.txt`.
 
 ## Tanda nueva 8 dic (17, WhatsApp de su web)
 WhatsApp comprobado en el botón o enlace wa.me de la web de cada empresa. Estado de todas, pendiente de enviar.
