@@ -112,3 +112,87 @@ WhatsApp comprobado en el botón o enlace wa.me de la web de cada empresa. Estad
 - [Gestaner] +34644677510, Murcia
 - [Placas Solares Murcia] +34613754370, Molina de Segura
 - [Autoconsun] +34678530839, Madrid
+
+## Tanda 8 dic tarde (35 WhatsApp y 35 Instagram)
+
+Doc con casillas para marcar enviados: https://claude.ai/artifact/YJVcP2346UGCvocrNPTCcA. José envía WhatsApp desde su número francés e Instagram desde su cuenta personal. Empresas distintas en cada canal. Todos los datos sacados de su web.
+
+**WhatsApp**
+
+| # | Empresa | Sector | Ciudad | WhatsApp | Estado |
+|---|---|---|---|---|---|
+| 1 | Solvi Sistemas | Placas | Valencia | +34614185147 | pendiente |
+| 2 | GestEnergía Sonnesol | Placas | Aldaia, Valencia | +34602352066 | pendiente |
+| 3 | Nerosolar | Placas | Náquera, Valencia | +34610438055 | pendiente |
+| 4 | Solvalen | Placas | Valencia | +34613066000 | pendiente |
+| 5 | R7 Solar | Placas | Paterna, Valencia | +34622635240 | pendiente |
+| 6 | Málaga Solar | Placas | Málaga | +34623444321 | pendiente |
+| 7 | Ingesolar | Placas | Málaga | +34646046453 | pendiente |
+| 8 | Enalsol | Placas | Málaga | +34628247339 | pendiente |
+| 9 | 2B Solar | Placas | Santa Pola, Alicante | +34624609595 | pendiente |
+| 10 | Core Energía | Placas | Alicante | +34622785672 | pendiente |
+| 11 | Silvasol | Placas | Xàbia, Alicante | +34660400691 | pendiente |
+| 12 | Auto Consumo Solar | Placas | Madrid | +34619917174 | pendiente |
+| 13 | Campeador Solutions | Placas | Madrid | +34910799017 | pendiente |
+| 14 | Santamaría Renovables | Placas | Granada | +34636210654 | pendiente |
+| 15 | Domo Electra | Placas | Granada | +34659213822 | pendiente |
+| 16 | RBCSUR | Placas | Andújar, Jaén | +34618282296 | pendiente |
+| 17 | Calor Renove | Placas | La Rambla, Córdoba | +34636544664 | pendiente |
+| 18 | Imelect | Placas | Huércal de Almería | +34637381566 | pendiente |
+| 19 | Albedo Solar | Placas | Almería | +34605955294 | pendiente |
+| 20 | SolAlmería | Placas | Aguadulce, Almería | +34673622165 | pendiente |
+| 21 | Carboneras Electricidad | Placas | Carboneras, Almería | +34679426730 | pendiente |
+| 22 | Yndalo Solar | Placas | Almería | +34664061960 | pendiente |
+| 23 | Siner | Placas | Gádor, Almería | +34620203648 | pendiente |
+| 24 | Kingsol Renovables | Placas | Sevilla | +34614505479 | pendiente |
+| 25 | Reformas Baratas Murcia | Reformas | Murcia | +34610222228 | pendiente |
+| 26 | Castillo Reformas | Reformas | Alcantarilla, Murcia | +34619861323 | pendiente |
+| 27 | RenovaMax | Reformas | Murcia | +34603021574 | pendiente |
+| 28 | Reformas Martínez | Reformas | Alcantarilla, Murcia | +34600876981 | pendiente |
+| 29 | Reformas Fernández | Reformas | Granada | +34624043964 | pendiente |
+| 30 | QB Constructora | Reformas | Granada | +34663901079 | pendiente |
+| 31 | Golden Reformas | Reformas | Córdoba | +34623128114 | pendiente |
+| 32 | Cortijo Galván | Fincas | Archidona, Málaga | +34606073905 | pendiente |
+| 33 | Jardines de San Telmo | Fincas | Málaga | +34681154952 | pendiente |
+| 34 | Finca El Olivar | Fincas | Toledo | +34625214680 | pendiente |
+| 35 | Olivar de Santa Teresa | Fincas | Torrijos, Toledo | +34647833640 | pendiente |
+
+**Instagram**
+
+| # | Cuenta | Empresa | Sector | Ciudad | Estado |
+|---|---|---|---|---|---|
+| 1 | @eris_ingenieria_solar | Eris Ingeniería Solar | Placas | Valencia | pendiente |
+| 2 | @natursolar_energia_solar | Natursolar | Placas | Málaga | pendiente |
+| 3 | @islasolartecnologica | Isla Solar | Placas | Valladolid | pendiente |
+| 4 | @baenasolar | Baena Solar | Placas | Córdoba y Málaga | pendiente |
+| 5 | @thermaccionsolar | Thermacción Solar | Placas | San Vicente del Raspeig | pendiente |
+| 6 | @iracesa | Iracesa | Placas | Madrid | pendiente |
+| 7 | @hoy_solar | Hoy Solar | Placas | Madrid | pendiente |
+| 8 | @solaroptimasolutions | Solar Optima | Placas | Madrid | pendiente |
+| 9 | @xolaryenergiasolar | Xolary | Placas | Madrid | pendiente |
+| 10 | @mgm_fotovoltaica | MGM Fotovoltaica | Placas | Santa Fe, Granada | pendiente |
+| 11 | @endef_solar | Endef | Placas | Zaragoza | pendiente |
+| 12 | @_grupojab | Grupo JAB | Placas | Zaragoza | pendiente |
+| 13 | @climaelecsolucionesenergeticas | Climaelec | Placas | Zaragoza | pendiente |
+| 14 | @solarchain_placas_solares | SolarChain | Placas | Córdoba | pendiente |
+| 15 | @afcrenovables | AFC Renovables | Placas | Córdoba | pendiente |
+| 16 | @solaricsolucionessolares | Solaric | Placas | Castellón | pendiente |
+| 17 | @elektrosol.cs | Elektrosol | Placas | Castellón | pendiente |
+| 18 | @enchufesolar | EnchufeSolar | Placas | Almassora, Castellón | pendiente |
+| 19 | @solarcosenergia | Solarcos | Placas | Arcos de la Frontera | pendiente |
+| 20 | @gfm_fotovoltaica | GFM Fotovoltaica | Placas | Villacañas, Toledo | pendiente |
+| 21 | @zerinthiabattery | Zerinthia Battery | Placas | Ciudad Real | pendiente |
+| 22 | @ecogalenergia | Ecogal Energía | Placas | Castilla-La Mancha | pendiente |
+| 23 | @concamar.sl | Concamar | Reformas | Alcantarilla, Murcia | pendiente |
+| 24 | @rostrinium | Rostrinium | Reformas | Murcia | pendiente |
+| 25 | @bastidadesign | Bastida Design | Reformas | Murcia | pendiente |
+| 26 | @hhmultiserviciostohiko | HH Multiservicios | Reformas | Granada | pendiente |
+| 27 | @emiliocallejas.sl | Emilio Callejas | Reformas | Granada | pendiente |
+| 28 | @plavifom | Plavifom | Reformas | Granada | pendiente |
+| 29 | @corealreformas | Coreal Reformas | Reformas | Granada | pendiente |
+| 30 | @construccionesjmluquero | Construcciones Luquero | Reformas | Valladolid | pendiente |
+| 31 | @zanfonaproyectos | Zanfona Proyectos | Reformas | Valladolid | pendiente |
+| 32 | @reformasalvasa | Reformas Alvasa | Reformas | Valladolid | pendiente |
+| 33 | @d.h_reforma_integral | DH Reforma Integral | Reformas | Valladolid | pendiente |
+| 34 | @laherreria_fincarestaurante | La Herrería Finca Restaurante | Fincas | Toledo y Madrid | pendiente |
+| 35 | @cigarraldelangel | Cigarral del Ángel | Fincas | Toledo | pendiente |
