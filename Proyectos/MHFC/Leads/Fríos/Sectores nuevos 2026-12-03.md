@@ -88,3 +88,27 @@ Setting por WhatsApp a 3 sectores nuevos con el mismo sistema de captación. Lin
 - Lista de DM de Instagram para los 3 sectores, 35 cuentas ordenadas por probabilidad de respuesta rápida (fincas, luego reformas, luego placas). Excluidos los que ya respondieron (Services Energía 365, Arteobras, Doña Adela, Irureform, Madrid Solar). Archivo `entregas/sectores/DM_Instagram_sectores.html`. Pendiente que José los envíe.
 - 7 dic, noche. Arteobras dice que acaba de hacer una mudanza y hablamos en otro momento. Se le dice que descanse y mire el vídeo con calma. Retomar en unos días.
 - 8 dic. Finca Doña Adela responde «ahora no es el momento». Se cierra cordial. En pausa.
+
+## Tanda nueva 8 dic (17, WhatsApp de su web)
+WhatsApp comprobado en el botón o enlace wa.me de la web de cada empresa. Estado de todas, pendiente de enviar.
+
+**Reformas**
+- [ReforKey] +34650293488, Sevilla
+- [Reformas Dodo] +34632632439, Sevilla
+- [Reformas Anjo] +34675395160, Pilas, Sevilla
+- [Reformas Lobato] +34600359438, Sevilla, Huelva, Cádiz y Córdoba
+- [SolReformas] +34696518909, Málaga y Costa del Sol
+- [Multiservicios y Reformas Fuengirola] +34627769742, Fuengirola
+- [Reformas Ruiz Domínguez] +34664713274, Granada
+- [Nazarí Reformas] +34858236135, Granada
+- [Reforcam] +34661843294, Madrid
+- [Reformas Castro] +34606324415, Madrid
+- [VIT Reformas Integrales] +34660855637, Madrid
+- [Empresa de Reformas en Madrid] +34644734050, Madrid
+- [Reformas de Valencia] +34648733313, Valencia
+- [Reformas Bellido] +34615822521, Zaragoza
+
+**Placas solares**
+- [Gestaner] +34644677510, Murcia
+- [Placas Solares Murcia] +34613754370, Molina de Segura
+- [Autoconsun] +34678530839, Madrid
