@@ -151,7 +151,7 @@ Doc con casillas para marcar enviados: https://claude.ai/artifact/YJVcP2346UGCvo
 | 26 | Castillo Reformas | Reformas | Alcantarilla, Murcia | +34619861323 | pendiente |
 | 27 | RenovaMax | Reformas | Murcia | +34603021574 | pendiente |
 | 28 | Reformas Martínez | Reformas | Alcantarilla, Murcia | +34600876981 | pendiente |
-| 29 | Reformas Fernández | Reformas | Granada | +34624043964 | preguntó cómo funciona y precio, vídeo hecho |
+| 29 | Reformas Fernández | Reformas | Granada | +34624043964 | no le interesa, se le deja el vídeo |
 | 30 | QB Constructora | Reformas | Granada | +34663901079 | pendiente |
 | 31 | Golden Reformas | Reformas | Córdoba | +34623128114 | pendiente |
 | 32 | Cortijo Galván | Fincas | Archidona, Málaga | +34606073905 | pendiente |
@@ -202,3 +202,4 @@ Doc con casillas para marcar enviados: https://claude.ai/artifact/YJVcP2346UGCvo
 - 8 dic. Olivar de Santa Teresa (Torrijos) responde por WhatsApp «envíen mail a info@hotelelmeson.es». Es del mismo grupo que Hotel El Mesón (desde 1959, hotel, restaurante y eventos). Email preparado, pendiente OK de José.
 - 8 dic, tarde. José pide que el email a Olivar lleve el vídeo. Vídeo hecho en dorado, `entregas/olivar-santa-teresa/Video_Olivar_Santa_Teresa.mp4` (2 min 38 s). No se pudo enviar desde aquí, el conector de Gmail solo admite unos 7,5 MB de adjunto. Pendiente que José elija, comprimirlo a 7 MB y enviarlo yo, o enviarlo él desde su Gmail.
 - 8 dic, noche. Reformas Fernández (Granada) contesta «Eso como funciona y cuanto cobrais». Mensaje de espera preparado para José. Página de Figma «Reformas Fernández · horizontal», copia de la de Arteobras con Granada. Sin créditos de ElevenLabs para el guion entero (quedaban 1.783 de 2.750). Se regeneraron solo el párrafo 1 (nombre) y el 4 (Granada) y el resto se reutilizó de la voz de Arteobras, con el mismo texto. Vídeo `entregas/reformas-fernandez/Video_Reformas_Fernandez.mp4` (2 min 40 s). El precio no va en el vídeo. Pendiente que José lo envíe y decida qué precio le da.
+- 8 dic, noche. Reformas Fernández dice que no le interesa. José le deja el vídeo igualmente, sin presionar. Cerrado salvo que responda.
