@@ -1,17 +1,19 @@
 ---
-tipo: cliente
-estado: cerrado
-fecha: 2026-12-08
+tipo: contacto
+estado: recontactar
 ---
-# David
+# David Marchante
 
 Volver a [[Cash rápido]]
 
-- Propuesta enviada por WhatsApp, «Creación de 15 landings + historias» (PDF `propuesta_N-117_DavidM.pdf`, 12 páginas).
-- Preguntó si llevamos el copy de las landings «a nivel alto, empatizando con el avatar». José le dijo que sí. El copy entra en el trabajo.
-- 8 dic, 20:56. **Cierra.** «Llegó el momento, queremos contar contigo». Pasa el número de José a su equipo para ahorrar intermediarios.
+Infoproductor muy conocido. Unos 5 millones de euros al año en lanzamientos y más de 1 millón de seguidores.
 
-## Pendiente
-- Que su equipo escriba a José.
-- Mensaje de arranque con lo que necesitamos (en el chat del 8 dic).
-- Confirmar precio, forma de pago y primer cobro antes de empezar. El precio de la propuesta no está en el vault.
+## Historia
+- Agosto. José le mandó la propuesta «Creación de 15 landings + historias» (`propuesta_N-117_DavidM.pdf`). David preguntó si llevamos el copy «a nivel alto, empatizando con el avatar». José dijo que sí.
+- David cerró («llegó el momento, queremos contar contigo») y pasó el número de José a su equipo.
+- José entró en su Slack como diseñador. La persona que tenía que dar las instrucciones iba muy liada y no llegaron. Marian, la responsable, le dijo que lo dejaban para otra vez.
+- Desde entonces no ha vuelto a escribirle.
+
+## Ahora (8 dic)
+- Mensaje para retomar el contacto y ofrecerse para próximos proyectos. Preparado en el chat. Pendiente OK de José.
+- No culpar a nadie del equipo en los mensajes.

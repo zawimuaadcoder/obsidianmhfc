@@ -34,7 +34,7 @@ Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creador
 - [[Oferta infoproductores]]: 1.200 € + 600 €/mes (historias, landing, guiones y edición).
 
 ## Estado actual
-- 8 dic: **[[David]] cierra** 15 landings + historias. Su equipo contactará con José.
+- 8 dic: retomar contacto con [[David]] Marchante (infoproductor, 5 M€ al año). En agosto se quedó parado su proyecto de 15 landings + historias.
 - 2026-12-02: 21 emails enviados (tarea automática), 0 respuestas nuevas. [[Lista email webs 2026-12-02]]
 - 29 nov: plan definido. Falta empezar los DMs.
 - 1 dic: 20 emails de webs enviados ([[Lista email webs]]). Toca vigilar respuestas y mandar muestras a quien diga «sí».
