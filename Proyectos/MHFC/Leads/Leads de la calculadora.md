@@ -19,3 +19,9 @@ Si alguno responde: preparar su vídeo con [[Vídeo de propuesta]].
 - 2 dic: vídeo vertical hecho (2:10, voz Marco v4). Precio: montaje 1.400 € + 500 €/mes desde el mes 2, garantía 30 contactos. Figma página «Jose Tulian · vertical».
 - Pendiente: enviárselo por WhatsApp.
 - 7 dic: link de WhatsApp preparado para enviarle su vídeo (teléfono en HubSpot).
+
+## 8 dic. WhatsApp con oferta de vídeo
+- Links wa.me con mensaje para Anna, Jose Ramón, Bruno, Ruzena, Teresa (Capilar Norte), Dr Berry (Dermatologic Institute) y Sir gher (calculadora de velocidad, nombre dudoso). Teléfonos sacados de HubSpot.
+- Archivo `entregas/calculadora/WhatsApp_HubSpot_8dic.md`. Pendiente que José los envíe.
+- Fuera de la tanda. Juan, Angélica, Patricia, Carmen, Miguel Ángel, Álvaro y Alejandro, porque ya hay conversación o están en pausa. También Clínica March, descartada. Esa y Prueba Closer parecen pruebas.
+- En HubSpot no hay llamadas registradas. Las de triaje no constan.
