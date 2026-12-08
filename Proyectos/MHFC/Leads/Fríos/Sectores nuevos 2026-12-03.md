@@ -145,7 +145,7 @@ Doc con casillas para marcar enviados: https://claude.ai/artifact/YJVcP2346UGCvo
 | 20 | SolAlmería | Placas | Aguadulce, Almería | +34673622165 | pendiente |
 | 21 | Carboneras Electricidad | Placas | Carboneras, Almería | +34679426730 | pendiente |
 | 22 | Yndalo Solar | Placas | Almería | +34664061960 | pendiente |
-| 23 | Siner | Placas | Gádor, Almería | +34620203648 | pendiente |
+| 23 | Siner | Placas | Gádor, Almería | +34620203648 | respondió «prepara el vídeo» |
 | 24 | Kingsol Renovables | Placas | Sevilla | +34614505479 | pendiente |
 | 25 | Reformas Baratas Murcia | Reformas | Murcia | +34610222228 | pendiente |
 | 26 | Castillo Reformas | Reformas | Alcantarilla, Murcia | +34619861323 | pendiente |
@@ -198,3 +198,4 @@ Doc con casillas para marcar enviados: https://claude.ai/artifact/YJVcP2346UGCvo
 | 33 | @d.h_reforma_integral | DH Reforma Integral | Reformas | Valladolid | pendiente |
 | 34 | @laherreria_fincarestaurante | La Herrería Finca Restaurante | Fincas | Toledo y Madrid | pendiente |
 | 35 | @cigarraldelangel | Cigarral del Ángel | Fincas | Toledo | pendiente |
+- 8 dic. Siner (siner.es, Gádor, Almería) responde «hola, prepara el vídeo». Placas, instalaciones aisladas y vigilancia, desde 2008, en Almería y Granada. Marca verde y azul marino. Presentación de 10 diapositivas en Figma, página «Siner · horizontal», copia de la de Services Energía 365 con sus colores. PDF y guion en `entregas/siner/`. No sabemos el nombre del contacto, el guion empieza con «Hola, soy José.». Pendiente OK de José para el vídeo con voz.
