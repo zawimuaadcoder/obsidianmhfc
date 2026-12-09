@@ -208,3 +208,25 @@ Doc con casillas para marcar enviados: https://claude.ai/artifact/YJVcP2346UGCvo
 - 9 dic. El responsable de Decoyba contesta que no nos conoce y pide la presentación para comentarla en unos días. Presentación técnica hecha como la de Bruno, con 7 etapas, embudo de medición y sin precio. Son 11 páginas, en Figma (página «Decoyba · horizontal») y en `entregas/decoyba/Presentacion_Decoyba.pdf`. Mensaje de WhatsApp preparado. Pendiente que José la envíe y hacer seguimiento en unos días.
 - 9 dic. Hacienda Faín Viejo (Arcos de la Frontera, Cádiz) respondió en Instagram al mensaje de fincas. Presentación de 10 diapositivas en Figma, página «Hacienda Faín Viejo · horizontal», copia de la de Doña Adela con su nombre, Cádiz, su logo y fotos reales de su web (fainviejo.com). Vista previa en `entregas/fain-viejo/`. Pendiente OK de José. Después, vídeo de unos 2 minutos con voz de ElevenLabs.
 - 9 dic. José da el OK a la presentación de Faín Viejo. Vídeo hecho, 1 min 39 s, 1080p, voz «Daniel» de ElevenLabs. `entregas/fain-viejo/Video_Hacienda_Fain_Viejo.mp4` y mensaje para Instagram. Pendiente que José lo envíe.
+
+## Tanda 9 dic, anunciantes de la Biblioteca de anuncios (13 WhatsApp)
+Base nueva. Todos con anuncio activo en Meta. Número de empresa sacado de su web o de su anuncio. Último día de reformas, placas y fincas. Mañana sectores nuevos.
+Fórmulas. A pregunta si atienden ellos el WhatsApp de los anuncios. B pregunta qué hacen con los presupuestos sin respuesta. C (fincas) pregunta si las parejas llegan con fecha y presupuesto. Todas piden permiso y ofrecen dejar de escribir.
+Lista de envío https://claude.ai/artifact/CWWAFXe6eXntMDwje6B4so
+
+1. **Confort Del Baño HOME** · Granada · reformas · +34697586834 · fórmula A · Anuncio activo desde el 29 may 2026, 6 anuncios. Estado, pendiente de enviar.
+2. **Rennova reformas** · Barcelona · reformas · +34625353832 · fórmula A · Anuncio activo desde el 27 may 2026. Estado, pendiente de enviar.
+3. **Renova Espacios 86** · Murcia · reformas · +34678058769 · fórmula A · Anuncio activo desde el 24 nov 2026. Estado, pendiente de enviar.
+4. **Aljarafe Reformas** · Sevilla · reformas · +34601466230 · fórmula A · Anuncio activo desde el 14 nov 2026. Estado, pendiente de enviar.
+5. **J&R Reformas Exclusivas** · Sevilla · reformas · +34633522553 · fórmula A · Anuncio activo desde el 3 dic 2026 con botón de WhatsApp. Estado, pendiente de enviar.
+6. **SgpHöme Sigueplac** · Alcorcón, Madrid · reformas · +34633104408 · fórmula B · 3 anuncios activos desde el 18 may 2025. Estado, pendiente de enviar.
+7. **Renoveduch** · Málaga · reformas · +34618974842 · fórmula B · Anuncio activo desde el 26 feb 2025. Estado, pendiente de enviar.
+8. **North Solar** · Galicia y León · placas solares · +34639057537 · fórmula B · 3 anuncios activos desde el 17 nov 2026 con botón de WhatsApp. Estado, pendiente de enviar.
+9. **Incalfont Renovables** · Galicia · placas solares · +34698148339 · fórmula B · Anuncio activo desde el 17 mar 2026. Estado, pendiente de enviar.
+10. **Electro Benhur** · Toledo · placas solares · +34600253699 · fórmula B · Anuncio activo desde el 29 may 2026. Estado, pendiente de enviar.
+11. **Hacienda Suerte de Ariza** · La Carlota, Córdoba · fincas · +34692056133 · fórmula C · Anuncio activo desde el 10 nov 2026. Estado, pendiente de enviar.
+12. **Hacienda Saltillo Lasso** · sin ciudad en el anuncio · fincas · +34608018071 · fórmula C · Anuncio activo desde el 3 dic 2026, el teléfono sale en el anuncio. Estado, pendiente de enviar.
+13. **Castillo de Gorraiz** · Pamplona · fincas · +34613232465 · fórmula C · Anuncio activo desde el 24 oct 2026. Estado, pendiente de enviar.
+
+Descartados. INSTOP (vende aparatos Leica), Nova Brión (promotora de pisos), Bodas RV (directorio). Sin WhatsApp publicado, ProReformas, VIP Reformas, Reparlan, Atehome, Vivim Solar, Isla Solar, Arriaza Solar y otros.
+

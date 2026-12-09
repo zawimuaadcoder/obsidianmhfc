@@ -53,3 +53,5 @@ Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creador
 ## Presentaciones por Instagram (9 dic)
 - Se retoma el DM del año pasado (trabajos de 100 a 150 €, 180 € por unas 150 diapositivas). Prompt para Claude del navegador en [[Prompt prospección presentaciones]]. José arregla el perfil hoy y empieza.
 - 9 dic. Prueba de buscar WhatsApp de infoproductores en sus webs de masterclass (12 páginas). Ninguna publica un WhatsApp, solo formularios o widgets. Conclusión. Para infoproductores, Instagram. El único WhatsApp útil sería el de anuncios con botón de WhatsApp en la Biblioteca de anuncios, que necesita el conector de Meta Ads conectado o Claude del navegador.
+- 9 dic. Lista de envío de 28 DM con 6 fórmulas (cambian cada 5 perfiles) https://claude.ai/artifact/DPdaTYPigvzLGnsyDnHywj. Pendiente que José los envíe y apuntar qué fórmula responde más.
+- 9 dic. La Biblioteca de anuncios se puede leer con navegador sin el conector. Los anuncios con botón de WhatsApp no enseñan el número. El número sale de la web del anunciante.
