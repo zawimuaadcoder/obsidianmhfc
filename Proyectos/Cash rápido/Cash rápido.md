@@ -44,6 +44,7 @@ Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creador
 - Contratistas hispanos (roofing, remodeling, pintura, landscaping, limpieza) en Houston, Miami, Dallas, Phoenix y Los Ángeles, sin web o con web mala.
 - Canal WhatsApp al móvil de Google Maps, a mano y uno a uno, a su mañana (15 a 18 h en España para Houston). El email a Houston dio 0 respuestas.
 - Gancho, mockup gratis de su página antes de hablar de precio. Falta precio en USD.
+- 9 dic. Prompt de Instagram para Claude del navegador (15 perfiles, 3 variantes) en [[Prompt prospección presentaciones]]. 15 WhatsApp a negocios de Dallas, Fort Worth, San Antonio, Phoenix y Los Ángeles sin web en [[Lista WhatsApp EEUU 2026-12-09]]. Pendiente que José los envíe a su mañana.
 
 ## Próximos pasos
 - 9 dic. **Cerratek** (cerramientos, Dalías, Almería, info@cerratek.es) pide la muestra de web. Web actual antigua y sin https. Muestra hecha con sus fotos y textos. Precio ofrecido 300 €. Pendiente enviar y cerrar. Web v2 rehecha (más pro, estilo de la web de inmobiliaria de José) y presentación PDF de 8 slides hecha en Figma. Pendiente hosting del enlace (Vercel con repo de José o Netlify Drop).
