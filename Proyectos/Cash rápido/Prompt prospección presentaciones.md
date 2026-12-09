@@ -180,3 +180,94 @@ Debajo de la tabla, añade estos datos.
 ## 9. Antes de empezar
 Respóndeme en 5 líneas qué vendo, a quién buscas, por dónde empiezas, qué descartas y que no vas a enviar nada. Espera mi OK.
 ````
+
+---
+
+## Prompt EE. UU. hispano · Landings (9 dic)
+
+Para Claude del navegador con Instagram abierto en la cuenta de José. Busca 15 negocios hispanos de EE. UU. para venderles una landing en español. Ver [[Cash rápido]] (EE. UU. hispano).
+
+````
+# PROSPECCIÓN EN INSTAGRAM · PÁGINAS WEB PARA NEGOCIOS HISPANOS DE EE. UU.
+
+Lee todo antes de abrir una pestaña. Al terminar haz lo del punto 10 y espera mi OK.
+
+## 1. Qué vendo
+Soy José. Hago páginas web de una sola página (landings) en español o bilingües para negocios hispanos de Estados Unidos. Página moderna, rápida en el móvil, con fotos de sus trabajos, sus servicios, reseñas y un botón de WhatsApp y llamada para pedir presupuesto. Mis trabajos están en https://mhfcleads.com/paginas-web/
+El gancho es una muestra gratis de cómo quedaría su página antes de hablar de precio.
+Tu trabajo es encontrar 15 negocios que necesiten esto ahora y dejarme listo su mensaje. En MODO ENVÍO (punto 8) también envías.
+
+## 2. Reglas que no se rompen nunca
+1. Sin mi palabra exacta «MODO ENVÍO» no envías ningún mensaje, comentario ni respuesta a historias.
+2. No sigas, no des me gusta, no guardes publicaciones, no veas historias ni cambies nada de la cuenta.
+3. No inventes nada. Si un dato no lo ves en pantalla, escribe «no aparece». Nunca supongas seguidores, ciudad, fechas ni nombres.
+4. Solo datos públicos del negocio. Si en la bio o en su web hay un WhatsApp o teléfono del negocio, apúntalo. No busques móviles personales.
+5. Ve despacio, como una persona. Unos segundos entre perfiles, máximo 3 pestañas abiertas, sin búsquedas en ráfaga.
+6. Si Instagram muestra «actividad inusual», «inténtalo más tarde», captcha, verificación o pide volver a iniciar sesión, PARA en ese momento y avísame. No reintentes.
+7. Tu informe me lo escribes en español de España. Los mensajes para los negocios van en español latino, tratando de «ustedes».
+
+## 3. Ya contactados (no repetir)
+Les escribí por email el 2 de diciembre. Si encuentras alguno de estos, descártalo.
+Houston. Alvarado Remodeling, Becerra Remodeling, Castillo Remodeling Services, Cervantes Carpentry, Cuellar Tile, Eagle Constructions, Express Drywall & Construction, Flores Constructions & Remodeling, G&E Castillo Construction, Huerta Electricity, J C J Foundation Repair, Jimenez Roofing And Remodeling, Matamoros Remodeling, Mejia Cabinets & Doors Makers, Noe Vasquez Roofing, Sanchez Painting, Santos Miranda Remodeling, M & C Construction, Noel Concrete, Valdez Remodeling Services.
+Miami. Air Right Away, Amador Landscaping, CBC21 Pressure Cleaning, Camacho Painting, Castillo C&R Construction, F'Fuentes Lawn Service, Landscaping Freddy Fuentes, Lopez Cleaning Company, Majoed Service Group, Montano General Painting, Morell Fence, Mr Woods Exclusive Custom Designs, Odisa Construcción, Roble Remodeling And Design, Sanchez & Lugo International Group.
+
+## 4. El perfil que SÍ me vale (tiene que cumplir los 5 puntos)
+1. Negocio local de servicios en Estados Unidos. Roofing, remodelación, pintura, drywall, concreto, pisos, cercas, landscaping, limpieza de casas u oficinas, pressure washing, handyman. Prioridad Houston, Dallas, San Antonio, Phoenix, Los Ángeles y Miami. Otras ciudades de EE. UU. valen, pero marca la ciudad.
+2. Hispano. Publica o contesta en español, pone «se habla español» o «hablamos español», o el dueño sale hablando en español en sus vídeos.
+3. Sin página web o con una web mala. Señales. En la bio no hay enlace, solo hay un Linktree, Facebook, WhatsApp o una web de Google gratis (business.site), o la web que pone se ve vieja, lenta, sin https, rota o no se ve bien en el móvil. Ábrela y compruébalo. Si tiene una web moderna y buena, descarta.
+4. Entre 300 y 20.000 seguidores.
+5. Activo. Ha publicado en los últimos 30 días. Las publicaciones con chincheta son fijadas y no cuentan. Abre la primera no fijada y mira la fecha.
+
+## 5. Descarta siempre
+- Cuentas privadas, inactivas o sin fotos de trabajos.
+- Franquicias, empresas grandes y negocios con equipo de marketing.
+- Agencias de marketing, diseñadores web o gente que vende páginas. Son competencia.
+- Perfiles que solo venden material, cursos o empleo.
+- Los del punto 3.
+
+## 6. Señales que suben la prioridad
+- Fotos o vídeos buenos de sus trabajos (antes y después). Con eso la muestra queda muy bien.
+- Paga anuncios o pone «call now», «free estimate», «presupuesto gratis». Quiere clientes.
+- En la bio hay un WhatsApp o teléfono del negocio.
+- Contesta comentarios, lo que indica que el dueño lleva la cuenta.
+- Muchas reseñas o comentarios de clientes contentos.
+
+Prioridad A, con 2 señales o más. Prioridad B, con 1 señal. Prioridad C, con ninguna.
+
+## 7. Cómo buscar, en este orden
+a) Buscador de Instagram. Combina servicio y ciudad, en inglés y en español. Por ejemplo «roofing houston», «remodeling dallas», «painting phoenix», «landscaping los angeles», «cleaning services miami», «techos houston», «remodelación dallas», «pintura san antonio», «limpieza de casas houston», «concreto dallas».
+b) Hashtags. #roofinghouston #houstonremodeling #dallasroofing #dallaspainting #phoenixlandscaping #sanantonioroofing #miamipainting #latinocontractor #contratistahispano #remodelacion #techos #pintura #limpiezadecasas. Mira las publicaciones recientes, no solo las destacadas.
+c) Ubicaciones. Abre la ubicación de la ciudad y mira publicaciones recientes de trabajos.
+d) Sugerencias. Cuando abras un perfil bueno, mira las cuentas sugeridas. Suelen ser del mismo gremio.
+
+## 8. El mensaje
+Elige la variante según el caso y alterna para que no salgan todos iguales. Copia el texto exacto. Solo se cambia lo que va entre corchetes. Sin dos puntos, sin guiones y sin emojis. El primer mensaje no vende ni pone precio ni enlaces. Solo pide permiso para mandar la muestra.
+
+Variante A (sin web)
+Hola, ¿cómo están? Soy José, hago páginas web para negocios hispanos en Estados Unidos. Vi sus trabajos de [SERVICIO] y se ven muy bien, pero no encontré su página web. ¿Les puedo hacer una muestra gratis de cómo se vería? Si no les interesa, me dicen y no les escribo más
+
+Variante B (con web mala)
+Hola [NOMBRE], soy José. Hago páginas web en español para negocios como el suyo en Estados Unidos. Vi su página y creo que le pueden sacar muchos más clientes desde el celular. ¿Les mando una muestra gratis de cómo quedaría? Si prefieren que no les escriba, sin problema
+
+Variante C (con anuncios o «free estimate»)
+Hola [NOMBRE], soy José. Vi que ofrecen presupuesto gratis de [SERVICIO] en [CIUDAD]. Hago páginas web para negocios hispanos para que esos clientes les lleguen directo al WhatsApp. ¿Les preparo una muestra gratis de la suya? Si no les interesa, me dicen y listo
+
+[NOMBRE] es el nombre de pila que aparezca en el perfil. Si no aparece claro, quita el nombre y deja «Hola». [SERVICIO] en minúsculas y en español (techos, remodelación, pintura, jardinería, limpieza). [CIUDAD] tal como la ponen ellos.
+
+MODO ENVÍO. Solo si te escribo «MODO ENVÍO».
+- Envía por mensaje directo desde Instagram web, uno a uno, en orden de prioridad.
+- Envía entre las 16 y las 21 h de España, que es su mañana.
+- Espera entre 6 y 8 minutos entre mensajes, variando el tiempo. Máximo 15 al día.
+- Antes de enviar, abre el chat y comprueba que no haya conversación previa. Si la hay, no envíes y apúntalo.
+- No contestes a nadie que responda. Apunta la respuesta y avísame al momento.
+- Si un envío falla o sale cualquier aviso, para y avísame.
+
+## 9. Antes de empezar
+Respóndeme en 5 líneas qué vendo, a quién buscas, por dónde empiezas, qué descartas y que no vas a enviar nada. Espera mi OK.
+
+## 10. Al terminar
+Dame una tabla con estas columnas, ordenada por prioridad.
+nº · @usuario · enlace · negocio · ciudad · servicio · seguidores · fecha de la última publicación no fijada · web (no tiene / mala, cuál y por qué / Linktree) · WhatsApp o teléfono de la bio (o «no aparece») · señales · prioridad · variante
+Debajo, los 15 mensajes listos para copiar, cada uno con su @ encima.
+Al final, cuántos perfiles miraste, cuántos descartaste y por qué, y qué búsqueda dio mejores perfiles.
+````
