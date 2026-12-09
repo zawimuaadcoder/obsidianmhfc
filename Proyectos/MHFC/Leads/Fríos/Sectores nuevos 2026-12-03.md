@@ -17,7 +17,7 @@ Setting por WhatsApp a 3 sectores nuevos con el mismo sistema de captación. Lin
 | 7 | Arteobras | Málaga | +34603242083 | @arte_obras_ | pendiente de enviar |
 | 8 | Antonio Cobos Reformas | Málaga | +34649695697 | — | pendiente de enviar |
 | 9 | Marvi Cocinas y Baños | Zaragoza | +34690240851 | @marvi_cocinas | pendiente de enviar |
-| 10 | Decoyba | Barbastro / Zaragoza | +34607855873 | @decoybabarbastro | pendiente de enviar |
+| 10 | Decoyba | Barbastro / Zaragoza | +34607855873 | @decoybabarbastro | pasan contacto del responsable |
 | 11 | Reformas Melchor | Sevilla | +34637548140 (móvil, WA sin confirmar) | — | pendiente de enviar |
 | 12 | Reformas Luna | Sevilla | +34646867697 (móvil, WA sin confirmar) | — | pendiente de enviar |
 | 13 | Decobath | Málaga | +34692179998 (móvil, WA sin confirmar) | — | pendiente de enviar |
@@ -203,3 +203,4 @@ Doc con casillas para marcar enviados: https://claude.ai/artifact/YJVcP2346UGCvo
 - 8 dic, tarde. José pide que el email a Olivar lleve el vídeo. Vídeo hecho en dorado, `entregas/olivar-santa-teresa/Video_Olivar_Santa_Teresa.mp4` (2 min 38 s). No se pudo enviar desde aquí, el conector de Gmail solo admite unos 7,5 MB de adjunto. Pendiente que José elija, comprimirlo a 7 MB y enviarlo yo, o enviarlo él desde su Gmail.
 - 8 dic, noche. Reformas Fernández (Granada) contesta «Eso como funciona y cuanto cobrais». Mensaje de espera preparado para José. Página de Figma «Reformas Fernández · horizontal», copia de la de Arteobras con Granada. Sin créditos de ElevenLabs para el guion entero (quedaban 1.783 de 2.750). Se regeneraron solo el párrafo 1 (nombre) y el 4 (Granada) y el resto se reutilizó de la voz de Arteobras, con el mismo texto. Vídeo `entregas/reformas-fernandez/Video_Reformas_Fernandez.mp4` (2 min 40 s). El precio no va en el vídeo. Pendiente que José lo envíe y decida qué precio le da.
 - 8 dic, noche. Reformas Fernández dice que no le interesa. José le deja el vídeo igualmente, sin presionar. Cerrado salvo que responda.
+- 9 dic. Decoyba (Barbastro) responde al outreach con el contacto de la persona que lleva el tema. Mensaje para esa persona preparado, sin vídeo (sin créditos de ElevenLabs). Se ofrece presentación en PDF o llamada. Pendiente que José lo envíe.
