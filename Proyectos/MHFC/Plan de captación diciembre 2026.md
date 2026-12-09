@@ -75,13 +75,15 @@ Captación solo en España. El público hispano de EE. UU. va a landings y dise�
 - **Día 7.** Revisión y ajuste de mensajes.
 - **Días 11 a 14.** Doblar lo que funcione y cortar lo que no.
 
-## Estilo de mensaje que funcionó con José (9 dic)
-Un diseñador de presentaciones escribió a José por Instagram y consiguió respuesta, precio y paso a WhatsApp en pocos mensajes. Por qué funcionó.
+## Estilo de mensaje que funcionó (9 dic)
+Es el DM que usaba José el año pasado para vender presentaciones (webinars, ventas). Le sacaba trabajos de 100 a 150 €, y de 180 € por unas 150 diapositivas. En la conversación de ejemplo el cliente respondió, pidió precio y pasó a WhatsApp en pocos mensajes. Por qué funcionó.
 - **Sin pedir nada.** «Solo quería avisarte… guarda mi contacto por si acaso». No hay venta, no hay pregunta que obligue.
 - **Una línea de lo que hace** y «puedes ver mi trabajo en mi perfil». La prueba está en el perfil, no en el mensaje.
-- **Prueba social de colegas.** Nombró a gente del mismo círculo de José con la que ya había trabajado. Es lo que más pesó.
+- **Prueba social de colegas.** El cliente vio en el perfil trabajos para gente de su círculo (Khalid, Javier Lucena, Amin, José Gómez). Es lo que más pesó.
 - **Precio claro al momento.** «150 diapositivas, 180 €». Sin llamada previa para dar precio.
 - **Paso rápido a WhatsApp** para los detalles.
+
+Funciona mejor con precios bajos (100 a 180 €), que se deciden en el chat. Para la captación (2.400 € o más) sirve como primer mensaje, pero el cierre necesita vídeo o llamada.
 
 Plantillas para MHFC (sin dos puntos ni guiones, cortas).
 - Primer DM (sector placas, cambiar el sector): «Hola, solo quería avisarte de que monto la captación de clientes para instaladoras de placas. Anuncios, web con formulario y un WhatsApp que contesta en menos de un minuto. Te lo comento para que guardes mi contacto por si algún día lo necesitas. Puedes ver cómo trabajamos en mhfcleads.com»
