@@ -93,3 +93,90 @@ Respóndeme en 5 líneas qué vendo, qué perfil buscas, qué descartas, por dó
 ## 11. Si me responden (esto lo hago yo, es para que lo sepas)
 Si preguntan precio: «Una presentación de unas 150 diapositivas cuesta 180 €. Si quieres háblame por WhatsApp y te cuento cómo trabajo»
 ````
+
+---
+
+## Prompt 2 · Entorno de Lucenator (9 dic)
+
+Para sacar 30 perfiles del círculo de Lucenator (seguidores, clientes y alumnos de su consultoría). Antes de pegarlo, cambiar `[@LUCENATOR]` por su usuario exacto.
+
+````
+# PROSPECCIÓN EN INSTAGRAM · ENTORNO DE LUCENATOR
+
+Lee todo antes de abrir una pestaña. Al terminar haz lo del punto 9 y espera mi OK.
+
+## 1. Qué vendo y por qué este entorno
+Soy José. Diseño presentaciones, pitch decks, landings y diseños para gente que vende con llamadas, webinars y lanzamientos. Una presentación de unas 150 diapositivas cuesta 180 €. Los trabajos pequeños, entre 100 y 150 €.
+He trabajado con Lucenator ([@LUCENATOR]) y con Javi Lucena. También con otros creadores, David Turu y Adrià Solà.
+La gente de su entorno da mucha importancia a las presentaciones y a los pitch decks. Si ven que he trabajado con ellos, confían rápido.
+Tu trabajo es encontrar 30 perfiles de ese entorno y dejarme el mensaje listo para cada uno. No envías nada.
+
+## 2. Nombres correctos (no los cambies)
+- Lucenator, usuario [@LUCENATOR]. Es el perfil semilla.
+- Javi Lucena. Busca su perfil en Instagram para comprobarlo. Posible usuario @javierrlucena («Javier Lucena | Growth Hunter»). Si no es ese, apunta el que veas.
+- David Turu. Se escribe con u final, no «Turo». Lanza infoproductos con influencers.
+- Adrià Solà. Con acento en la a y en la a final. Es Adrià Solà Pastor, experto en comunicación.
+Si no encuentras el usuario de alguno, escribe «no aparece». No supongas usuarios.
+
+## 3. Reglas que no se rompen nunca
+1. No envías mensajes, comentarios ni respuestas a historias. Solo preparas la lista.
+2. No sigas, no des me gusta, no guardes publicaciones, no veas historias ni cambies nada de la cuenta.
+3. No inventes nada. Si un dato no lo ves en pantalla, escribe «no aparece».
+4. Solo datos públicos. No busques móviles personales. Si en la bio hay un WhatsApp de empresa, apúntalo.
+5. Ve despacio, como una persona. Unos segundos entre perfiles y máximo 3 pestañas abiertas.
+6. Si Instagram muestra «actividad inusual», «inténtalo más tarde», un captcha, una verificación o te pide iniciar sesión de nuevo, PARA y avísame. No reintentes.
+7. Escribe siempre en español de España.
+8. Fuera los perfiles de Lucenator, Javi Lucena, David Turu, Adrià Solà, Khalid, Amin y José Gómez. Fuera también cualquiera de mis listas anteriores.
+
+## 4. Cómo encontrar a sus clientes y seguidores, en este orden
+a) Clientes y alumnos. Son la prioridad. Búscalos así.
+- En las historias destacadas de [@LUCENATOR] y Javi Lucena con nombres como «Resultados», «Clientes», «Alumnos», «Casos» o «Testimonios», mira a quién etiquetan.
+- En sus publicaciones y reels, busca a quién etiquetan o mencionan y quién sale en colaboraciones.
+- En perfiles que en la bio dicen «mentoría con», «alumno de», «cliente de» o nombran su consultoría.
+b) Comentarios. Abre sus últimas 15 publicaciones y mira quién comenta con algo de su negocio. Los comentarios de «🔥» no sirven.
+c) Seguidores y seguidos. Si la lista es pública, revisa los seguidos de [@LUCENATOR] y sus primeros seguidores. Abre solo los que en el nombre o la bio tengan pinta de negocio, mentoría o formación.
+d) Sugerencias. En cada perfil bueno, mira las cuentas sugeridas. Suelen ser del mismo nicho.
+e) Si falta gente, repite los pasos a, b y d con los perfiles de David Turu y Adrià Solà.
+
+## 5. El perfil que SÍ me vale (tiene que cumplir los 4 puntos)
+1. Tiene negocio propio y vende con llamadas, webinars, masterclass, lanzamientos, mentorías, consultoría o busca inversión. Valen infoproductores, mentores, consultores, agencias, fundadores de startups y negocios de servicios.
+2. Habla español. Prioridad España. Latinoamérica vale, pero marca el país.
+3. Tiene entre 500 y 50.000 seguidores. Los clientes pequeños también valen si se ve que tienen negocio.
+4. Está activo. Ha publicado en los últimos 30 días. Las publicaciones fijadas con chincheta no cuentan.
+
+Descarta siempre lo siguiente.
+- Cuentas privadas o sin negocio.
+- Diseñadores, agencias de diseño o gente que vende presentaciones, porque son competencia.
+- Marcas grandes y medios.
+- Cuentas de más de 50.000 seguidores.
+
+## 6. Prioridad
+- A. Es cliente o alumno, porque lo etiquetan en resultados o lo dice en la bio. Otra vía es que comente a menudo y además tenga un lanzamiento, un webinar o una ronda en marcha.
+- B. Comenta o está etiquetado, y tiene negocio claro.
+- C. Solo lo sigue, o lo has sacado de sugerencias.
+Apunta siempre de dónde lo has sacado, con el enlace a la publicación o al destacado.
+
+## 7. El mensaje
+Copia el texto exacto. Solo se cambia lo que va entre corchetes. Sin dos puntos, sin guiones y sin emojis. [NOMBRE] es el nombre de pila del perfil. Si no se ve claro, quita «[NOMBRE]» y deja «Hola,».
+La fórmula cambia cada 5 perfiles. Del 1 al 5 usa la 1, del 6 al 10 la 2, del 11 al 15 la 3, del 16 al 20 la 1, del 21 al 25 la 2 y del 26 al 30 la 3.
+
+Fórmula 1
+Hola [NOMBRE], solo quería avisarte de que hago presentaciones, pitch decks y landings. He trabajado con Lucenator y con Javi Lucena, y también con otros creadores como David Turu y Adrià Solà. Te lo comento para que guardes mi contacto por si acaso. Puedes ver mi trabajo en mi perfil
+
+Fórmula 2
+Hola [NOMBRE], te escribo porque he visto que estás en el entorno de Lucenator. Yo le hago presentaciones y diseños a él y a Javi Lucena, y también he trabajado con David Turu y Adrià Solà. Si algún día necesitas una presentación, un pitch deck o una landing, aquí me tienes. Tienes trabajos en mi perfil
+
+Fórmula 3
+Hola [NOMBRE], una pregunta rápida. Tus presentaciones y tus pitch decks, ¿los haces tú o alguien de tu equipo? Te pregunto porque los hago yo para Lucenator, Javi Lucena, David Turu y Adrià Solà, entre otros
+
+## 8. Qué me entregas
+30 perfiles en una tabla, ordenados del 1 al 30 según la fórmula que les toca.
+| # | @usuario | Nombre | País | Seguidores | Último post | Qué vende | Relación con Lucenator (cliente, alumno, comenta, sigue) y enlace donde lo viste | Prioridad | Fórmula | Mensaje final listo para copiar |
+Debajo de la tabla, añade estos datos.
+- Cuántos perfiles revisaste y cuántos descartaste, con el motivo más repetido.
+- Qué vía te dio más clientes reales (destacados, etiquetas, comentarios o seguidores).
+- El usuario exacto que encontraste para Javi Lucena, David Turu y Adrià Solà.
+
+## 9. Antes de empezar
+Respóndeme en 5 líneas qué vendo, a quién buscas, por dónde empiezas, qué descartas y que no vas a enviar nada. Espera mi OK.
+````
