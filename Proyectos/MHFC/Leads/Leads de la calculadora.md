@@ -25,3 +25,13 @@ Si alguno responde: preparar su vídeo con [[Vídeo de propuesta]].
 - Archivo `entregas/calculadora/WhatsApp_HubSpot_8dic.md`. Pendiente que José los envíe.
 - Fuera de la tanda. Juan, Angélica, Patricia, Carmen, Miguel Ángel, Álvaro y Alejandro, porque ya hay conversación o están en pausa. También Clínica March, descartada. Esa y Prueba Closer parecen pruebas.
 - En HubSpot no hay llamadas registradas. Las de triaje no constan.
+
+## Bruno J. (Barcelona, capilar)
+- Datos de la calculadora en HubSpot. Barcelona, con equipo, ticket 3.750 €, 26 pacientes al mes hoy, objetivo 33 (+26.250 €/mes). Objetivo marcado «coste».
+- 9 dic. Respondió «hola, sí» al WhatsApp del 8 dic con la oferta de vídeo. José confirma que es clínica capilar.
+- Presentación más técnica, de 12 diapositivas y sin precio. Está en Figma, página «Bruno · Clínica capilar Barcelona · horizontal», hecha sobre la de Cuevas y en azul capilar.
+  - Diapositiva con sus números y tabla de 7 etapas con su métrica.
+  - Ejemplos de vídeo y diseño de la propuesta de Angélica.
+  - Campañas con captación y retargeting, pruebas A/B y API de Conversiones.
+  - Embudo de medición y garantía.
+- PDF en `entregas/bruno-capilar/Presentacion_Bruno.pdf`. Pendiente el OK de José para hacer el vídeo.
