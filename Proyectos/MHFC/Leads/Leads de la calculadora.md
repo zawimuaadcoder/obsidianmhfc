@@ -34,4 +34,5 @@ Si alguno responde: preparar su vídeo con [[Vídeo de propuesta]].
   - Ejemplos de vídeo y diseño de la propuesta de Angélica.
   - Campañas con captación y retargeting, pruebas A/B y API de Conversiones.
   - Embudo de medición y garantía.
-- PDF en `entregas/bruno-capilar/Presentacion_Bruno.pdf`. Pendiente el OK de José para hacer el vídeo.
+- PDF en `entregas/bruno-capilar/Presentacion_Bruno.pdf`. José dio el OK y pidió un vídeo corto.
+- Vídeo de 1 minuto, una frase por diapositiva, `entregas/bruno-capilar/Video_Bruno.mp4`. Pendiente que José lo envíe con `Mensaje_WhatsApp.txt`.
