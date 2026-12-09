@@ -49,3 +49,6 @@ Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creador
 - Lista de 50 negocios locales con Instagram activo y sin web (o con web mala).
 - Enviar los primeros 40 DMs.
 - Mockups para los que digan «sí».
+
+## Presentaciones por Instagram (9 dic)
+- Se retoma el DM del año pasado (trabajos de 100 a 150 €, 180 € por unas 150 diapositivas). Prompt para Claude del navegador en [[Prompt prospección presentaciones]]. José arregla el perfil hoy y empieza.
