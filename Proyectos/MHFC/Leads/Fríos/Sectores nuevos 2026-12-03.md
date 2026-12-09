@@ -223,7 +223,7 @@ Lista de envío https://claude.ai/artifact/CWWAFXe6eXntMDwje6B4so
 7. **Renoveduch** · Málaga · reformas · +34618974842 · fórmula B · Anuncio activo desde el 26 feb 2025. Estado, pendiente de enviar.
 8. **North Solar** · Galicia y León · placas solares · +34639057537 · fórmula B · 3 anuncios activos desde el 17 nov 2026 con botón de WhatsApp. Estado, pendiente de enviar.
 9. **Incalfont Renovables** · Galicia · placas solares · +34698148339 · fórmula B · Anuncio activo desde el 17 mar 2026. Estado, pendiente de enviar.
-10. **Electro Benhur** · Toledo · placas solares · +34600253699 · fórmula B · Anuncio activo desde el 29 may 2026. Estado, pendiente de enviar.
+10. **Electro Benhur** · Toledo · placas solares · +34600253699 · fórmula B · Anuncio activo desde el 29 may 2026. Enviado 9 dic 15:23. Respondió 15:26 «Escríbeme y hablamos si». Toca explicar la reactivación sin dar precio y pedir volumen de presupuestos.
 11. **Hacienda Suerte de Ariza** · La Carlota, Córdoba · fincas · +34692056133 · fórmula C · Anuncio activo desde el 10 nov 2026. Estado, pendiente de enviar.
 12. **Hacienda Saltillo Lasso** · sin ciudad en el anuncio · fincas · +34608018071 · fórmula C · Anuncio activo desde el 3 dic 2026, el teléfono sale en el anuncio. Estado, pendiente de enviar.
 13. **Castillo de Gorraiz** · Pamplona · fincas · +34613232465 · fórmula C · Anuncio activo desde el 24 oct 2026. Estado, pendiente de enviar.
