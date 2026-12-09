@@ -185,6 +185,8 @@ Respóndeme en 5 líneas qué vendo, a quién buscas, por dónde empiezas, qué 
 
 ## Prompt EE. UU. hispano · Landings (9 dic)
 
+v2 (9 dic). La v1 dio 1 perfil válido de 45. Corregido. Mínimo 100 seguidores, 60 días, web mediocre vale, empieza por la lista de reserva de USdirectory, cuentas similares y ubicaciones. Hashtags al final.
+
 Para Claude del navegador con Instagram abierto en la cuenta de José. Busca 15 negocios hispanos de EE. UU. para venderles una landing en español. Ver [[Cash rápido]] (EE. UU. hispano).
 
 ````
@@ -214,9 +216,9 @@ Miami. Air Right Away, Amador Landscaping, CBC21 Pressure Cleaning, Camacho Pain
 ## 4. El perfil que SÍ me vale (tiene que cumplir los 5 puntos)
 1. Negocio local de servicios en Estados Unidos. Roofing, remodelación, pintura, drywall, concreto, pisos, cercas, landscaping, limpieza de casas u oficinas, pressure washing, handyman. Prioridad Houston, Dallas, San Antonio, Phoenix, Los Ángeles y Miami. Otras ciudades de EE. UU. valen, pero marca la ciudad.
 2. Hispano. Publica o contesta en español, pone «se habla español» o «hablamos español», o el dueño sale hablando en español en sus vídeos.
-3. Sin página web o con una web mala. Señales. En la bio no hay enlace, solo hay un Linktree, Facebook, WhatsApp o una web de Google gratis (business.site), o la web que pone se ve vieja, lenta, sin https, rota o no se ve bien en el móvil. Ábrela y compruébalo. Si tiene una web moderna y buena, descarta.
-4. Entre 300 y 20.000 seguidores.
-5. Activo. Ha publicado en los últimos 30 días. Las publicaciones con chincheta son fijadas y no cuentan. Abre la primera no fijada y mira la fecha.
+3. Sin página web o con una web mala. Señales. En la bio no hay enlace, solo hay un Linktree, Facebook, WhatsApp o una web de Google gratis (business.site), o la web que pone se ve vieja, lenta, sin https, rota, sin botón de WhatsApp o no se ve bien en el móvil. Ábrela y compruébalo. Una web mediocre vale. Solo descarta si es moderna, rápida y con WhatsApp.
+4. Entre 100 y 20.000 seguidores. Los negocios pequeños sin web suelen tener pocos, y son justo los que busco.
+5. Activo. Ha publicado en los últimos 60 días. Las publicaciones con chincheta son fijadas y no cuentan. Abre la primera no fijada y mira la fecha.
 
 ## 5. Descarta siempre
 - Cuentas privadas, inactivas o sin fotos de trabajos.
@@ -235,10 +237,11 @@ Miami. Air Right Away, Amador Landscaping, CBC21 Pressure Cleaning, Camacho Pain
 Prioridad A, con 2 señales o más. Prioridad B, con 1 señal. Prioridad C, con ninguna.
 
 ## 7. Cómo buscar, en este orden
-a) Buscador de Instagram. Combina servicio y ciudad, en inglés y en español. Por ejemplo «roofing houston», «remodeling dallas», «painting phoenix», «landscaping los angeles», «cleaning services miami», «techos houston», «remodelación dallas», «pintura san antonio», «limpieza de casas houston», «concreto dallas».
-b) Hashtags. #roofinghouston #houstonremodeling #dallasroofing #dallaspainting #phoenixlandscaping #sanantonioroofing #miamipainting #latinocontractor #contratistahispano #remodelacion #techos #pintura #limpiezadecasas. Mira las publicaciones recientes, no solo las destacadas.
-c) Ubicaciones. Abre la ubicación de la ciudad y mira publicaciones recientes de trabajos.
-d) Sugerencias. Cuando abras un perfil bueno, mira las cuentas sugeridas. Suelen ser del mismo gremio.
+a) Mi lista de reserva. Busca cada negocio por su nombre en el buscador de Instagram y apunta los que tengan cuenta y cumplan el punto 4. Lista. Aguilar Landscaping (Fort Worth), Alvarado concrete (San Antonio), Alvarez Painting (Dallas), Carlos general construction (Los Ángeles), Carpet Cleaning Ramirez (Austin), Concrete Alvarado (Fort Worth), Cruz Landscaping (Phoenix), Duran Remodeling Services (Austin), Flores Construction RR and Cleaning By Meymar (Austin), Flores Pavers Remodeling & Landscaping (Phoenix), Francisco Junk Removel Services (Los Ángeles), Gonzalez Carpet Cleaning (Dallas), Guzman Painting Services (Dallas), Hernandez Concrete Service (Fort Worth), Hernandez Painting (Phoenix), Hernandez Remodeling (Dallas), Jesus Torres Landscaping (Los Ángeles), Jimenez Concrete (Dallas), Jimenez Roofing Services (Austin), Landscaping Services By José Sanchez (Phoenix), Maldonado Remodeling (Austin), Martinez Construction (Fort Worth), Martinez House Cleaning (San Antonio), Multiservicios Lopez (San Antonio), Nlg Construction (Fort Worth), Ortiz Construction (San Antonio), Ortiz Custom (Dallas), Ortiz Lawn Services (Fort Worth), Portillo Remodeling And Cleaning Services (Dallas), Romero Concrete And Contruccion (San Antonio), Sanchez Cleaning Services (Austin), Sanchez Remolding Painting & Drywall (Dallas), Sandoval Drywall Stucco & Painting (Dallas), VASQUEZ LANDSCAPING (San Antonio), Vazquez Remodeling (Dallas), Vivas Remodeling Services (Austin).
+b) Cuentas similares. De cada perfil bueno, abre las sugeridas y sus seguidos. Es lo que mejor funciona.
+c) Ubicaciones. Abre la ubicación de la ciudad (Houston, Dallas, San Antonio, Phoenix, Miami) y mira publicaciones recientes de trabajos.
+d) Buscador de Instagram. Combina servicio y ciudad, en inglés y en español. Usa nombres de negocio en español, no solo servicio y ciudad. Por ejemplo «remodelaciones houston», «construcción dallas», «multiservicios», «techos y remodelaciones», «roofing houston», «remodeling dallas», «painting phoenix», «landscaping los angeles», «cleaning services miami», «techos houston», «remodelación dallas», «pintura san antonio», «limpieza de casas houston», «concreto dallas».
+e) Hashtags, solo al final. #roofinghouston #houstonremodeling #dallasroofing #dallaspainting #phoenixlandscaping #sanantonioroofing #miamipainting #latinocontractor #contratistahispano #remodelacion #techos #pintura #limpiezadecasas. Mira las publicaciones recientes, no solo las destacadas.
 
 ## 8. El mensaje
 Elige la variante según el caso y alterna para que no salgan todos iguales. Copia el texto exacto. Solo se cambia lo que va entre corchetes. Sin dos puntos, sin guiones y sin emojis. El primer mensaje no vende ni pone precio ni enlaces. Solo pide permiso para mandar la muestra.
