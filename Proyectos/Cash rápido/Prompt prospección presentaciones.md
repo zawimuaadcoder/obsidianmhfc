@@ -93,5 +93,3 @@ Respóndeme en 5 líneas qué vendo, qué perfil buscas, qué descartas, por dó
 ## 11. Si me responden (esto lo hago yo, es para que lo sepas)
 Si preguntan precio: «Una presentación de unas 150 diapositivas cuesta 180 €. Si quieres háblame por WhatsApp y te cuento cómo trabajo»
 ````
-</content>
-</invoke>
