@@ -34,7 +34,7 @@ Montamos en un mes el sistema completo (anuncios, web con formulario que filtra,
 - Mensaje. Corto, personalizado con un detalle real y una pregunta fácil, no una oferta. Secuencia de 3 toques (día 0, 2 y 5).
 - Conversión. Tras el «mándalo», audio o Loom de José de 60 a 90 s y llamada de 15 min en 24 h. Precio en la llamada.
 - Instagram. Calentar antes del DM (historia o comentario) y usarlo sobre todo para sacar el WhatsApp.
-- EE. UU. hispano. Contratistas en Houston, Miami, Dallas, Phoenix y Los Ángeles, por WhatsApp al móvil de Google Maps, a su mañana. Falta precio en USD.
+- Captación solo en España. El público hispano de EE. UU. va a landings y diseño, ver [[Cash rápido]].
 
 ## Próximos pasos
 - Contrato y cobro de Juan.

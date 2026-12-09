@@ -39,6 +39,12 @@ Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creador
 - 29 nov: plan definido. Falta empezar los DMs.
 - 1 dic: 20 emails de webs enviados ([[Lista email webs]]). Toca vigilar respuestas y mandar muestras a quien diga «sí».
 
+## EE. UU. hispano (decisión 9 dic)
+- José quiere este público para landings y servicios de diseño, no para captación.
+- Contratistas hispanos (roofing, remodeling, pintura, landscaping, limpieza) en Houston, Miami, Dallas, Phoenix y Los Ángeles, sin web o con web mala.
+- Canal WhatsApp al móvil de Google Maps, a mano y uno a uno, a su mañana (15 a 18 h en España para Houston). El email a Houston dio 0 respuestas.
+- Gancho, mockup gratis de su página antes de hablar de precio. Falta precio en USD.
+
 ## Próximos pasos
 - Lista de 50 negocios locales con Instagram activo y sin web (o con web mala).
 - Enviar los primeros 40 DMs.
