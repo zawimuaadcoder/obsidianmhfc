@@ -75,6 +75,20 @@ Captación solo en España. El público hispano de EE. UU. va a landings y dise�
 - **Día 7.** Revisión y ajuste de mensajes.
 - **Días 11 a 14.** Doblar lo que funcione y cortar lo que no.
 
+## Estilo de mensaje que funcionó con José (9 dic)
+Un diseñador de presentaciones escribió a José por Instagram y consiguió respuesta, precio y paso a WhatsApp en pocos mensajes. Por qué funcionó.
+- **Sin pedir nada.** «Solo quería avisarte… guarda mi contacto por si acaso». No hay venta, no hay pregunta que obligue.
+- **Una línea de lo que hace** y «puedes ver mi trabajo en mi perfil». La prueba está en el perfil, no en el mensaje.
+- **Prueba social de colegas.** Nombró a gente del mismo círculo de José con la que ya había trabajado. Es lo que más pesó.
+- **Precio claro al momento.** «150 diapositivas, 180 €». Sin llamada previa para dar precio.
+- **Paso rápido a WhatsApp** para los detalles.
+
+Plantillas para MHFC (sin dos puntos ni guiones, cortas).
+- Primer DM (sector placas, cambiar el sector): «Hola, solo quería avisarte de que monto la captación de clientes para instaladoras de placas. Anuncios, web con formulario y un WhatsApp que contesta en menos de un minuto. Te lo comento para que guardes mi contacto por si algún día lo necesitas. Puedes ver cómo trabajamos en mhfcleads.com»
+- Prueba social, solo con clientes reales y su permiso: «He trabajado con [CLIENTE REAL DEL SECTOR], igual os conocéis».
+- Si piden precio: dar la cifra del sector en el mismo mensaje y ofrecer WhatsApp. «El montaje completo son [PRECIO] y luego [CUOTA] al mes, sin permanencia. Si quieres te escribo por WhatsApp y te cuento cómo trabajamos.»
+- Pendiente de José. Lista de clientes reales que se pueden nombrar y precio fijo por sector.
+
 ## Decisiones pendientes de José
 - Precio y modelo de la reactivación.
 - Número aparte para outreach.
