@@ -27,3 +27,4 @@ Volver a [[Leads]] · Origen: [[Clínicas frías 2026-12-02]] (fila 12)
 - Huecos de la closer propuestos a Estela: **lunes 7 dic a las 13 h** o **martes 8 dic a las 10 h** (ojo, el 8 es festivo nacional).
 - 4 dic (12:59): Estela elige **martes 8 dic a las 10 h** (aunque sea festivo). Confirmado. Pendiente que diga si teléfono o videollamada y el número.
 - 7 dic: Estela no confirmó el martes a las 10. Email de confirmación + invitación de calendario. Si no acepta, WhatsApp a la clínica el martes a las 9.
+- 9 dic: Estela no respondió ni al email del 7 ni a la llamada del martes. Seguimiento enviado en el hilo principal pidiendo día y hora para la llamada. Si no contesta en 1 o 2 días, WhatsApp a la clínica.
