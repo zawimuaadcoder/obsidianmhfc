@@ -74,7 +74,7 @@ Lista de envío https://claude.ai/artifact/LWZoas1mHGz6ZrNjraAyZp · Negocios pe
 | 14 | Sonora Construction | Phoenix, AZ | construcción | +1 (480) 453-9378 | pendiente |
 | 15 | Erik's Carpet & Flooring | Lynwood, CA | pisos | +1 (310) 944-1148 | pendiente |
 | 16 | Roselia's Maid Services | Los Ángeles, CA | limpieza | +1 (818) 652-4479 | pendiente |
-| 17 | Rudy Landscaping | Austin, TX | jardinería | +1 (737) 310-5374 | contestó 11 dic 00:08 «como que tipo de anuncios». Respuesta enviada |
+| 17 | Rudy Landscaping | Austin, TX | jardinería | +1 (737) 310-5374 | contestó 11 dic 00:08 «como que tipo de anuncios». Aclarado 00:11. 00:12 dice «dame una, la checaré» = **sí a la muestra**. Pedidas fotos y zonas |
 | 18 | Salamanca Gardening Service | Los Ángeles, CA | jardinería | +1 (661) 579-9265 | pendiente |
 | 19 | JunkTowing & Removal | Phoenix, AZ | retiro de basura | +1 (602) 654-9765 | pendiente |
 | 20 | Santos Landscaping | San Antonio, TX | jardinería | +1 (210) 993-8024 | pendiente |
