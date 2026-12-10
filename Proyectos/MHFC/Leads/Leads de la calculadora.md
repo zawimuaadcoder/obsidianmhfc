@@ -36,3 +36,4 @@ Si alguno responde: preparar su vídeo con [[Vídeo de propuesta]].
   - Embudo de medición y garantía.
 - PDF en `entregas/bruno-capilar/Presentacion_Bruno.pdf`. José dio el OK y pidió un vídeo corto.
 - Vídeo de 1 minuto, una frase por diapositiva, `entregas/bruno-capilar/Video_Bruno.mp4`. Pendiente que José lo envíe con `Mensaje_WhatsApp.txt`.
+- 10 dic. Seguimiento por WhatsApp preparado (¿pudo ver el vídeo?).
