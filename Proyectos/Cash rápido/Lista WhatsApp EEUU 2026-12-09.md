@@ -52,3 +52,31 @@ Lista de envío https://claude.ai/artifact/JZ2s2geLtegMqg6hqDSoFm · Misma fuent
 | 23 | Nlg Construction | Fort Worth, TX | construcción | +1 (817) 350-9799 | A | pendiente |
 | 24 | Ortiz Construction | San Antonio, TX | construcción | +1 (210) 559-2852 | C | pendiente |
 | 25 | Ortiz Custom | Dallas, TX | cercas | +1 (214) 394-2966 | A | pendiente |
+
+## Tanda 3 · 10 dic · anuncios de Craigslist (22)
+Lista de envío https://claude.ai/artifact/LWZoas1mHGz6ZrNjraAyZp · Negocios pequeños hispanos que anunciaron servicios en Craigslist del 11 nov al 10 dic, teléfono en el anuncio y sin web. Craigslist no da fecha de creación de la empresa; la señal es que buscan clientes ahora. Fuera los que dicen llevar 14 años o más.
+
+| nº | Negocio | Ciudad | Servicio | Teléfono | Estado |
+|---|---|---|---|---|---|
+| 1 | Lazo's Cleaning | Dallas, TX | limpieza | +1 (214) 281-7421 | pendiente |
+| 2 | Lanai Screen | Orlando, FL | mallas y aluminio | +1 (321) 315-2244 | pendiente |
+| 3 | Crown Cap Roofing | Los Ángeles, CA | techos | +1 (424) 248-0778 | pendiente |
+| 4 | Yari's Cleaning Services | Sacramento, CA | limpieza | +1 (279) 265-4854 | pendiente |
+| 5 | V&G Tree Service | Orlando, FL | árboles | +1 (689) 350-0518 | pendiente |
+| 6 | Elevate Premier Cleaning | Los Ángeles, CA | limpieza | +1 (323) 208-9949 | pendiente |
+| 7 | Hercules Local Movers | Miami, FL | mudanzas | +1 (305) 842-2078 | pendiente |
+| 8 | Lyya's Cleaning Services | Denver, CO | limpieza | +1 (720) 371-0126 | pendiente |
+| 9 | Yeti Flooring & Epoxy | Miami, FL | pisos | +1 (305) 972-9419 | pendiente |
+| 10 | Randy Remodeling | Orlando, FL | remodelación | +1 (786) 213-7024 | pendiente |
+| 11 | Jara's Cleaning | Sacramento, CA | limpieza | +1 (916) 512-0560 | pendiente |
+| 12 | Esmeralda Cleaning | Mesa, AZ | limpieza de casas | +1 (480) 743-6692 | pendiente |
+| 13 | BR Moving & Property Services | Miami, FL | mudanzas | +1 (786) 943-3138 | pendiente |
+| 14 | Sonora Construction | Phoenix, AZ | construcción | +1 (480) 453-9378 | pendiente |
+| 15 | Erik's Carpet & Flooring | Lynwood, CA | pisos | +1 (310) 944-1148 | pendiente |
+| 16 | Roselia's Maid Services | Los Ángeles, CA | limpieza | +1 (818) 652-4479 | pendiente |
+| 17 | Rudy Landscaping | Austin, TX | jardinería | +1 (737) 310-5374 | pendiente |
+| 18 | Salamanca Gardening Service | Los Ángeles, CA | jardinería | +1 (661) 579-9265 | pendiente |
+| 19 | JunkTowing & Removal | Phoenix, AZ | retiro de basura | +1 (602) 654-9765 | pendiente |
+| 20 | Santos Landscaping | San Antonio, TX | jardinería | +1 (210) 993-8024 | pendiente |
+| 21 | Creativo Hardscape | Austin, TX | paisajismo | +1 (512) 825-4698 | pendiente |
+| 22 | Doctor Buffer | Houston, TX | detallado de autos | +1 (832) 897-0057 | pendiente |

@@ -46,6 +46,8 @@ Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creador
 - Gancho, mockup gratis de su página antes de hablar de precio. Falta precio en USD.
 - 9 dic. Prompt de Instagram para Claude del navegador (15 perfiles, 3 variantes) en [[Prompt prospección presentaciones]]. 15 WhatsApp a negocios de Dallas, Fort Worth, San Antonio, Phoenix y Los Ángeles sin web en [[Lista WhatsApp EEUU 2026-12-09]]. Pendiente que José los envíe a su mañana.
 
+- 10 dic. Decisión de José. Los leads de directorios son viejos (muchos se jubilan o no les interesa). Buscar negocios recientes, del último año, sin web. Mensajes naturales tipo WhatsApp, nada formal: un mensaje serio da sensación de compromiso y lo dejan en visto (pasó con Arechar).
+
 ## Próximos pasos
 - 9 dic. **Cerratek** (cerramientos, Dalías, Almería, info@cerratek.es) pide la muestra de web. Web actual antigua y sin https. Muestra hecha con sus fotos y textos. Precio ofrecido 300 €. Pendiente enviar y cerrar. Web v2 rehecha (más pro, estilo de la web de inmobiliaria de José) y presentación PDF de 8 slides hecha en Figma. Pendiente hosting del enlace (Vercel con repo de José o Netlify Drop).
 - Lista de 50 negocios locales con Instagram activo y sin web (o con web mala).
