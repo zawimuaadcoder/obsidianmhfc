@@ -21,3 +21,34 @@ Fuente: fichas de USdirectory (Dallas, Fort Worth, San Antonio, Phoenix, Los Án
 | 13 | Jose Concrete Services | Phoenix, AZ | concreto | +1 (602) 503-5346 | B | pendiente de enviar |
 | 14 | Reyes Landscaping | Phoenix, AZ | jardinería | +1 (623) 518-7839 | A | pendiente de enviar |
 | 15 | Lopez Roofing | Los Ángeles, CA | techos | +1 (213) 550-6148 | C | pendiente de enviar |
+
+## Tanda 2 · 10 dic (25)
+Lista de envío https://claude.ai/artifact/JZ2s2geLtegMqg6hqDSoFm · Misma fuente, la reserva con descripción en español. Fórmulas A pregunta y C Google y WhatsApp (la que contestó Arechar).
+
+| nº | Negocio | Ciudad | Servicio | Teléfono | Fórmula | Estado |
+|---|---|---|---|---|---|---|
+| 1 | Aguilar Landscaping | Fort Worth, TX | jardinería | +1 (817) 968-8963 | A | pendiente |
+| 2 | Alvarado Concrete | San Antonio, TX | concreto | +1 (210) 762-1626 | C | pendiente |
+| 3 | Alvarez Painting | Dallas, TX | pintura | +1 (214) 621-4861 | A | pendiente |
+| 4 | Carlos General Construction | Los Ángeles, CA | construcción | +1 (323) 671-9759 | C | pendiente |
+| 5 | Carpet Cleaning Ramirez | Austin, TX | limpieza de alfombras | +1 (512) 803-5639 | A | pendiente |
+| 6 | Concrete Alvarado | Fort Worth, TX | concreto | +1 (817) 881-1258 | C | pendiente |
+| 7 | Cruz Landscaping | Phoenix, AZ | jardinería | +1 (602) 599-3888 | A | pendiente |
+| 8 | Duran Remodeling Services | Austin, TX | remodelación | +1 (512) 774-0100 | C | pendiente |
+| 9 | Flores Construction | Austin, TX | limpieza | +1 (512) 906-8584 | A | pendiente |
+| 10 | Flores Pavers Remodeling & Landscaping | Phoenix, AZ | jardinería | +1 (239) 333-8314 | C | pendiente |
+| 11 | Gonzalez Carpet Cleaning | Dallas, TX | limpieza de alfombras | +1 (214) 732-7572 | A | pendiente |
+| 12 | Guzman Painting Services | Dallas, TX | pintura | +1 (972) 741-6350 | C | pendiente |
+| 13 | Hernandez Painting | Phoenix, AZ | pintura | +1 (602) 721-5627 | A | pendiente |
+| 14 | Hernandez Remodeling | Dallas, TX | remodelación | +1 (214) 622-2863 | C | pendiente |
+| 15 | Jesus Torres Landscaping | Los Ángeles, CA | jardinería | +1 (323) 483-0323 | A | pendiente |
+| 16 | Jimenez Concrete | Dallas, TX | concreto | +1 (469) 347-1982 | C | pendiente |
+| 17 | Jimenez Roofing Services | Austin, TX | techos | +1 (512) 982-8458 | A | pendiente |
+| 18 | Landscaping Services By José Sanchez | Phoenix, AZ | jardinería | +1 (480) 387-4077 | C | pendiente |
+| 19 | Maldonado Remodeling | Austin, TX | remodelación | +1 (737) 708-3371 | A | pendiente |
+| 20 | Martinez Construction | Fort Worth, TX | construcción | +1 (817) 501-8260 | C | pendiente |
+| 21 | Martinez House Cleaning | San Antonio, TX | limpieza | +1 (210) 810-2489 | A | pendiente |
+| 22 | Multiservicios Lopez | San Antonio, TX | remodelación | +1 (210) 551-4739 | C | pendiente |
+| 23 | Nlg Construction | Fort Worth, TX | construcción | +1 (817) 350-9799 | A | pendiente |
+| 24 | Ortiz Construction | San Antonio, TX | construcción | +1 (210) 559-2852 | C | pendiente |
+| 25 | Ortiz Custom | Dallas, TX | cercas | +1 (214) 394-2966 | A | pendiente |

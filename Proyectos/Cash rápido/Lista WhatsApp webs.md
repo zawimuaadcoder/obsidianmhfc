@@ -73,3 +73,30 @@ Extra (solo fijo/email): White Rose (Valladolid) — su dominio muestra una web 
 - Descartadas: Nervión (Sevilla, solo fijo), Avolante (Valladolid, sin móvil), Gran Vía 46 (Valencia, web aceptable).
 - [x] Enviados los 10 (José, desde su WhatsApp, con el PDF de cada una).
 - 7 dic: seguimiento a los 10 «¿Pudisteis ver la propuesta para la web de …? Si os encaja, os la dejo montada en menos de 24 horas».
+
+## Tanda 10 dic · 20 webs que se ven mal en el móvil
+Lista de envío https://claude.ai/artifact/5kis58nGN58HWEWwyfRq99
+Fuente: fichas de Trustlocal (carpinteros, cristaleros, pintores, electricistas, fontaneros, climatización y mudanzas de 30 ciudades, 1.098 webs). Filtro automático (sin adaptar al móvil, sin https, © viejo, HTML antiguo) y captura de móvil de 93. Elegidas 20 con el fallo visible. Móvil sacado de su web, WhatsApp sin confirmar. Fórmulas A muestra gratis, B nueva en 48 h.
+
+| nº | Negocio | Ciudad | Móvil | Fallo en móvil | Web | Estado |
+|---|---|---|---|---|---|---|
+| 1 | Carpintería Fepar | León | 607 427 204 | Sin adaptar al móvil, © 2013, sin https | carpinteriafepar.com | pendiente |
+| 2 | Sistemas Eléctricos del Mediterráneo | Valencia | 696 721 319 | Sin adaptar al móvil, sin https | sistemaselectricosdelmediterraneo.com | pendiente |
+| 3 | Carpintería Angar | Albacete | 651 107 793 | Sin adaptar al móvil, sin https | carpinteriaangar.com | pendiente |
+| 4 | Andaluza Técnica de Pintores | Málaga | 617 451 325 | Sin adaptar al móvil, sin https | cooperativadepinturas.com | pendiente |
+| 5 | Pinturas Bragado | Salamanca | 609 806 829 | Sin adaptar al móvil, sin https | pinturasbragado.com | pendiente |
+| 6 | Fontaneros en Badajoz | Badajoz | 634 249 472 | Texto cortado en móvil, sin https | fontanerobadajoz.es | pendiente |
+| 7 | Pintura y Decoración Juan Carlos Ortega | Burgos | 618 152 997 | Texto cortado en móvil, sin https | pintorburgos.com | pendiente |
+| 8 | Climatizaciones Málaga 2000 | Málaga | 610 456 927 | Texto cortado en móvil, © 2017 | climatizacionesmalaga.com | pendiente |
+| 9 | Fontanero José | Málaga | 657 860 674 | Portada descolocada en móvil, © 2019 | fontanerojose.es | pendiente |
+| 10 | Incaleón | León | 672 186 951 | Imágenes rotas, ancha en móvil, sin https | incaleon.es | pendiente |
+| 11 | Cristal & Arte | Madrid | 649 609 493 | Imagen rota, © 2014, Wix | subironcristalyarte.com | pendiente |
+| 12 | Cristalería Quiroga | Madrid | 627 559 020 | Wix gratis con banner, © 2020 | aalvarocortes.wixsite.com/cristaleriaquiroga | pendiente |
+| 13 | Artesa Carpintería | Cáceres | 666 832 183 | Ancha en móvil, © 2016 | artesacarpinteria.es | pendiente |
+| 14 | Fugastraza | Dos Hermanas | 656 826 278 | Web en una IP, sin https, sin dominio | 82.223.71.201 | pendiente |
+| 15 | Climaf | Almería | 617 165 772 | IONOS sin https, diseño viejo | climaf.com | pendiente |
+| 16 | MG Instalaciones Eléctricas | Albacete | 651 588 429 | IONOS sin https, diseño viejo | mginstalaciones.net | pendiente |
+| 17 | Reformas y Multiservicios Moraga | Madrid | 659 902 275 | Diseño viejo, mucho texto | reformasymultiservicios.es | pendiente |
+| 18 | Mudanzas Domínguez | Salamanca | 619 301 916 | Portada de solo texto | mudanzasdominguez.com | pendiente |
+| 19 | Auto Frío Genil | Granada | 656 514 052 | Diseño viejo, sin https | autofriogenil.com | pendiente |
+| 20 | Tocra Olivares | Zaragoza | 609 053 854 | Diseño viejo, sin https | tocraolivares.com | pendiente |
