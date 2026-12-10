@@ -27,3 +27,10 @@ Trabaja en la rama `main` (es la que sincroniza Obsidian).
 
 ## Si te piden un resumen
 Para «resúmeme el proyecto X» o «ponme al día» (p. ej., para alguien nuevo en la empresa): lee la nota principal del proyecto, sus enlaces y las entradas del Diario que lo mencionan, y resume estado, decisiones y pendientes.
+
+## Cómo escribir mensajes de WhatsApp e Instagram (regla de José, 10 dic)
+- Tiene que sonar a persona escribiendo en el móvil, no a IA.
+- Si ya hemos hablado con esa persona, nada de «Buenas, soy José, de MHFC» ni «¿qué tal?» cada vez. Ve al grano: «Buenas, ¿habéis podido ver…?», «¿os llegó…?».
+- Puntuación de WhatsApp. Pocas comas, sin punto final, el «¿» de apertura se puede quitar, abreviaturas normales (min, q no). Sin faltas, pero sin frases perfectas de redacción.
+- Corto. Una o dos frases. Sin cortesías de relleno ni «sin compromiso» repetido.
+- El primer mensaje a un desconocido sí se presenta, pero igual de natural.
