@@ -7,7 +7,7 @@ Fuente: fichas de USdirectory (Dallas, Fort Worth, San Antonio, Phoenix, Los Án
 | nº | Negocio | Ciudad | Servicio | Teléfono | Fórmula | Estado |
 |---|---|---|---|---|---|---|
 | 1 | Brayan Painting Services | Dallas, TX | pintura | +1 (469) 612-1741 | B | pendiente de enviar |
-| 2 | Arechar Roofing | Dallas, TX | techos | +1 (214) 854-1825 | C | enviado 9 dic 18:40, contesta «si» a las 22:18. Pedidas fotos para la muestra |
+| 2 | Arechar Roofing | Dallas, TX | techos | +1 (214) 854-1825 | C | enviado 9 dic 18:40, contesta «si» a las 22:18. Pedidas fotos para la muestra, no contesta. 11 dic muestra hecha sin sus fotos (fotos de Figma), web en español de usted, entregas/arechar. Pendiente mandar |
 | 3 | Marcos Painting | Dallas, TX | pintura | +1 (214) 721-5236 | A | pendiente de enviar |
 | 4 | Sosa Remodeling | Dallas, TX | remodelación | +1 (214) 762-9019 | A | pendiente de enviar |
 | 5 | Marías Cleaning Services | Dallas, TX | limpieza | +1 (214) 931-1965 | A | pendiente de enviar |
