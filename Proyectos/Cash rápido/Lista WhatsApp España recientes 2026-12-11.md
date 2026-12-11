@@ -46,3 +46,24 @@ Con web reciente. Fórmulas CA (pregunta cómo les llegan los clientes) y CB (of
 | 13 | VallaReforma | Valladolid | reformas | 642 47 63 16 | Ficha de Google reciente (dominio .es sin fecha pública) | CA | pendiente |
 | 14 | TermProtect | Málaga | ventanas de PVC | 641 09 06 91 | Ficha de Google reciente (dominio .es sin fecha pública) | CB | pendiente |
 | 15 | Alternativa Solar | Madrid | placas solares | 644 01 27 89 | Ficha de Google reciente (dominio .es sin fecha pública) | CA | pendiente |
+
+## Tanda 2 · muestras (15), viernes 11 dic tarde
+Misma búsqueda en Maps, 36 búsquedas en 12 ciudades nuevas (Zaragoza, Sevilla, Salamanca, Málaga, Almería, Cádiz, Toledo, Alicante, Valencia, Murcia, Madrid, Jaén). 42 sin web, se quitan los que tienen reseñas de hace años, nombres genéricos de urgencias y cerrajeros. Muestras de móvil en `/home/user/entregas/muestras_espana_2`. Mensaje como José pidió, «tengo la muestra lista, os la paso y le echáis un ojo». Lista de envío https://claude.ai/artifact/BJXu7DS9qsrWUoKNKXvch9
+
+| nº | Negocio | Ciudad | Sector | Móvil | Fórmula | Estado |
+|---|---|---|---|---|---|---|
+| 1 | Jardín Express Zaragoza | Zaragoza | jardinería | 614 61 71 84 | LA | pendiente |
+| 2 | Ventra | Sevilla | ventanas | 640 98 37 60 | LB | pendiente |
+| 3 | Instalaciones Eléctricas Moneo | Salamanca | electricista | 684 38 78 87 | LA | pendiente |
+| 4 | Portes y Mudanzas Carlitos | Sevilla | mudanzas y portes | 621 32 81 32 | LB | pendiente |
+| 5 | MG Reformas Sevilla | Sevilla | reformas | 634 34 26 89 | LA | pendiente |
+| 6 | Misango Pinturas | Sevilla | pintura | 644 02 44 96 | LB | pendiente |
+| 7 | Instalaciones Eléctricas Gómez | Zaragoza | electricista | 655 15 73 90 | LA | pendiente |
+| 8 | ArteArmario | El Ejido | carpintería | 633 67 54 04 | LB | pendiente |
+| 9 | Carpintería Lignum | Málaga | carpintería | 614 55 64 69 | LA | pendiente |
+| 10 | Fontanería Adrián | Cádiz | fontanería | 687 11 60 15 | LB | pendiente |
+| 11 | Sergio Moreno Instalaciones de Fontanería | Cádiz | fontanería | 601 64 55 06 | LA | pendiente |
+| 12 | Dadai Electricidad y Aire Acondicionado | Toledo | electricista | 630 81 53 56 | LB | pendiente |
+| 13 | Pinturas BarGom | Salamanca | pintura | 626 28 54 66 | LA | pendiente |
+| 14 | Reformas Fernando Lozano | Alicante | reformas | 648 86 70 87 | LB | pendiente |
+| 15 | Mudanzas Salamanca CyL | Salamanca | mudanzas y portes | 642 23 65 59 | LA | pendiente |
