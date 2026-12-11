@@ -32,6 +32,7 @@ Montamos en un mes el sistema completo (anuncios, web con formulario que filtra,
 - [[Plan de captación diciembre 2026]] (9 dic, propuesto, pendiente de decisiones de José).
 
 ## Próximos pasos
+- Formulario de empleo: página de evidencias del lanzamiento de The Muslim CEO (11 dic, https://claude.ai/artifact/WeZxER5GLzi2amP4Vff5WC). Pendiente compartirla y rellenar los 3 trabajos.
 - Contrato y cobro de Juan.
 - Responder a las clínicas del setting por WhatsApp del 3 dic ([[Clínicas frías 2026-12-02]]).
 - Probar sectores nuevos: reformas, placas solares y fincas de bodas ([[Sectores nuevos 2026-12-03]]).
