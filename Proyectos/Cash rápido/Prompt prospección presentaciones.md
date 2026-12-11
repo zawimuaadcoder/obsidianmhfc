@@ -274,3 +274,175 @@ nº · @usuario · enlace · negocio · ciudad · servicio · seguidores · fech
 Debajo, los 15 mensajes listos para copiar, cada uno con su @ encima.
 Al final, cuántos perfiles miraste, cuántos descartaste y por qué, y qué búsqueda dio mejores perfiles.
 ````
+
+---
+
+## Condiciones de los perfiles (11 dic)
+Decididas con José. 100 DM al día, 50 por cuenta, en tres tandas (mañana, mediodía, noche). Cuentas viejas y validadas.
+- **Las dos cuentas.** Habla español, España primero y Latinoamérica si el perfil es bueno. Al menos 3 publicaciones en 30 días. Engagement real. Cuentas de menos de 3 años primero; fuera las de más de 3 años con engagement muerto. Sin límite fijo de seguidores. Se nombra a David Turu, Lucenator y Adrià Solà. Nunca precio en el primer mensaje.
+- **Personal (@zawimuaad), lanzamientos.** Mitad creadores que aún no venden (grupo A) y mitad infoproductores que ya venden (grupo B). Cualquier nicho, los de dinero primero. Gancho, vídeo de 3 min (Loom sin cara, voz de ElevenLabs) solo a quien diga que sí. El DM dice «te grabo», no «te he preparado», porque el vídeo se hace después del sí.
+- **MHFC, oferta directa.** Entorno de Lucenator, Javi Lucena, David Turu y Adrià Solà. Vende algo o está a punto. Presentaciones, landing o diseño de contenido según el perfil.
+- **Email y WhatsApp públicos.** Se apuntan aparte. Al terminar los DM, email a todos los que tengan email.
+- Excluidos 124 @ ya contactados o clientes (listas del 1 y 9 dic).
+
+## Prompt 3 · Cuenta personal, lanzamientos (11 dic)
+````
+# PROSPECCIÓN EN INSTAGRAM · LANZAMIENTOS (CUENTA PERSONAL)
+Lee todo antes de abrir una pestaña. Al terminar haz lo del punto 11 y espera mi OK.
+
+## 1. Qué vendo
+Soy José, tengo 21 años. Monto lanzamientos y sistemas de venta para creadores e infoproductores (landing, historias de venta, contenido, captación). He trabajado con David Turu, Lucenator y Adrià Solà, entre otros.
+El primer mensaje no vende. Dice que he visto su perfil, que veo potencial para un lanzamiento o para sacarle más a su cuenta, y ofrece grabarle un vídeo de 3 minutos con un par de ideas. A quien diga que sí, le grabo el vídeo.
+Tu trabajo es encontrar 50 perfiles al día que encajen y dejarme el mensaje listo para cada uno. No envías nada.
+
+## 2. Reglas que no se rompen nunca
+1. No envías mensajes, comentarios ni respuestas a historias. Solo preparas la lista.
+2. No sigas, no des me gusta, no guardes publicaciones, no veas historias ni cambies nada de la cuenta.
+3. No inventes nada. Si un dato no lo ves en pantalla, escribe «no aparece». Nunca supongas seguidores, país, fechas, visualizaciones ni nombres.
+4. Solo datos públicos. Apunta el email o el WhatsApp solo si están en la bio, en el botón de contacto o en su Linktree. No los busques fuera.
+5. Ve despacio, como una persona. Unos segundos entre perfiles y máximo 3 pestañas abiertas.
+6. Si Instagram muestra «actividad inusual», «inténtalo más tarde», un captcha, una verificación o te pide iniciar sesión de nuevo, PARA y avísame. No reintentes.
+7. Escribe siempre en español de España.
+
+## 3. Ya contactados, clientes y referentes (no repetir nunca)
+@_verovelasquez, @academia_meraki_marta_miller, @adiosdermatitis, @adriasolapastor, @albabenitto, @albadiaz___, @albaladejo_fernando, @aleditofinanzas, @alejandrorubio.ceo, @ana_santonja, @anadegroot, @anazarce, @andrearojasnet, @andres.ia.pasosalexito, @anna_atencia, @araceli_micropigmentacion, @arantxa_coach, @autoconocimientopractico, @capacitaciones_mgeduca, @carloshoppe_, @carlosjimeneznet, @carlossalinaspy, @cashqueen.joy, @christoferlopezr, @claramentemarketing.ok, @clogamez, @communicatelws, @crece30x, @crisagfisio, @danger_fernandez, @danielarojas.invest, @danila.mentora, @davidmarchante, @davituru, @deconstruccionfinanciera, @divinacostura, @eduardo_zaiatz, @elfaroproductions, @eliilupu, @elisalorda.lalmolda, @elisblack, @elluspermanentmakeup, @emmergyx, @emoconciencia, @espaimares_matrona, @fina.claus, @francisco.moreno.franco, @gaceviviendo, @gemmagaldeano, @gussaenz, @hackea.tu.carrera, @inigoaguirreee, @institutonahui, @iremartineez, @javierrlucena, @jenriquepomedio, @jessicalima.es, @jorgegarciamentor, @jrgezz, @juanvxquez, @karipezzimkt, @katycasilva, @keepmoving_id, @kikomartinezgym, @kitexitofiscal, @laia_aguilar_comadrona, @learningwithsheila, @leo_opazo, @leonelsaldivarok, @lester.chala, @leticiaramosnutricion, @liza.moran.business, @lorenzo.frran, @lucenathor, @lucianagomesbrowss, @luisrondon.ads, @maitemaraverfit, @marceloandres.oficial, @marianatosi_ventasdigitales, @marioptft, @marynuska.fit, @matronasalud, @maushof.sales, @mentoriasinfiltros, @metodofukuda, @miramiscejas, @nadiasulimann, @natali.nails_madrid, @nelabeach, @nerziartnails, @nissrin.esber, @nurialuri, @nutricion.juliaga, @odonthia.ai, @origenkinesis, @patriciabelex, @patriciagilcastera, @patriciasemirphotography, @paularc.nutri, @rachmontaneroh, @ricardbusoms_pro, @ricardocabrerovaras, @rociomaganoficial, @sandro_melendez, @serabogadohoy, @she_glows_official, @somosigcia, @soyalejarestrepo, @soyfranklinads, @soykatiacastelo, @soyleoalvarez_, @soymartintrader, @soymelidasideregts, @soyrachelregina, @soysaidtorres, @teducas, @tomiecomm, @tumatronaencasa, @tuoposicionencasa, @vickybecci, @vicpode, @yeniffervillasmil, @yojosuepena, @yolandamktdigital
+Antes de apuntar a alguien, comprueba que no esté en esta lista ni en tus tandas anteriores.
+
+## 4. El perfil que SÍ me vale
+Busca dos grupos y entrégalos mezclados, unos 25 de cada uno al día.
+Grupo A. Creadores con audiencia que aún no venden nada propio, o solo algo pequeño (ebook, plantilla, afiliados, un curso barato). Tienen potencial de lanzar su primer infoproducto.
+Grupo B. Infoproductores que ya venden un curso, mentoría, comunidad o servicio, y pueden vender bastante más con un lanzamiento mejor hecho.
+
+Tienen que cumplir los 4 puntos.
+1. Habla español. Prioridad España. Latinoamérica vale si el perfil es bueno. Marca el país si aparece.
+2. Está vivo. Ha publicado al menos 3 veces en los últimos 30 días. Las publicaciones con chincheta son fijadas y no cuentan.
+3. Tiene engagement de verdad. Mira los últimos 6 reels no fijados. La media de visualizaciones tiene que ser al menos el 10 % de sus seguidores, o tiene comentarios reales (preguntas, no solo emojis) y los contesta.
+4. Cualquier nicho vale. Los de dinero (negocios, ecommerce, inversión, marketing, ventas, finanzas personales, inmobiliario, IA) van primero porque son los que mejor pagan. Después fitness, nutrición, belleza, desarrollo personal, maternidad, idiomas, cocina y cualquier otro con audiencia que pregunta.
+
+Seguidores. No hay mínimo ni máximo fijo. Lo normal será de 3.000 a 300.000. Por debajo de 3.000 solo si ya vende algo caro o crece muy rápido. Por encima de 300.000 solo si la cuenta es reciente y él mismo contesta comentarios.
+
+## 5. Cuentas recientes primero
+Las cuentas nuevas que están creciendo son las que mejor responden. Mira la fecha de registro en «Información sobre esta cuenta» (en el menú de tres puntos del perfil, o tocando el nombre). Si en la web no aparece, escribe «no aparece».
+- Fresca. Registrada hace menos de 3 años. Es lo que buscamos.
+- Vieja y muerta. Más de 3 años y visualizaciones por debajo del 5 % de los seguidores. Descártala.
+- Vieja pero viva. Más de 3 años con buen engagement. Vale, con menos prioridad.
+
+## 6. Descarta siempre
+- Cuentas privadas o sin publicar en los últimos 30 días.
+- Cuentas de memes, frases o contenido repostado sin persona detrás.
+- Marcas grandes, medios, universidades y empresas con departamento de marketing.
+- Gente que vende lanzamientos, landings, presentaciones o diseño. Son competencia.
+- Trading de señales, apuestas y cripto de pelotazo.
+
+## 7. Prioridad
+- A. Cuenta fresca y además una de estas dos. Un reel de los últimos 30 días con el triple de visualizaciones de su media, o media de visualizaciones del 30 % de sus seguidores o más.
+- B. Cuenta fresca con engagement normal, o cuenta vieja con un reel de los últimos 30 días con el triple de su media.
+- C. El resto que cumpla el punto 4.
+Suben un nivel si en los comentarios la gente pide «curso», «mentoría», «cómo empiezo», «precio», o si anuncia que va a lanzar algo.
+
+## 8. Cómo buscar, en este orden
+a) Cuentas similares. En cada perfil bueno, abre las sugeridas. Es lo que mejor funciona.
+b) Reels virales del nicho. En la pestaña de reels y en el buscador, busca temas de dinero y de cada nicho («cómo ganar dinero», «ecommerce», «emprender a los 20», «finanzas personales», «inversión inmobiliaria», «marca personal», «IA para negocios», «nutrición», «entreno en casa»). Abre las cuentas de reels recientes con muchas visualizaciones y pocos seguidores.
+c) El entorno de David Turu (@davituru), Lucenator (@lucenathor) y Adrià Solà (@adriasolapastor). Quién comenta en sus últimas publicaciones, a quién etiquetan y quién sale en sus reels.
+d) Hashtags, al final. #emprendimientodigital #marcapersonal #infoproductos #ecommerce #finanzaspersonales #negociosonline #creadordecontenido. Mira las publicaciones recientes, no las destacadas.
+
+## 9. El mensaje
+Elige la variante según el caso y alterna. Copia el texto exacto y cambia solo lo que va entre corchetes. Sin dos puntos, sin guiones y sin emojis. [NOMBRE] es el nombre de pila del perfil. Si no se ve claro, quita «[NOMBRE]».
+
+Variante 1 (grupo A, aún no vende)
+Hola [NOMBRE], he estado viendo tu perfil y creo que tienes bastante potencial para lanzar algo tuyo y sacarle mucho más a la cuenta. Tengo un par de ideas, si quieres te grabo un vídeo de 3 min y te las explico. Por si te sirve de contexto he trabajado con David Turu, Lucenator y Adrià Solà
+
+Variante 2 (grupo B, ya vende)
+Buenas [NOMBRE], me he mirado tu cuenta y lo que vendes y veo un par de cosas que te harían sacar bastante más en tu próximo lanzamiento. Si te apetece te grabo un vídeo de 3 min contándotelo. He trabajado con David Turu, Lucenator y Adrià Solà entre otros
+
+Variante 3 (prioridad A, crece rápido)
+Hola [NOMBRE], he visto que tu cuenta está creciendo un montón estos meses y creo que es buen momento para monetizarla con un lanzamiento. Te grabo un vídeo de 3 min con cómo lo haría yo? He trabajado con David Turu, Lucenator y Adrià Solà
+
+## 10. Qué me entregas
+Tandas de 25 perfiles, dos al día. Una tabla con estas columnas, ordenada por prioridad.
+nº · @usuario · enlace · nombre · país · seguidores · fecha de registro · último post no fijado · media de visualizaciones de los últimos 6 reels · mejor reel de los últimos 30 días (visualizaciones y enlace) · grupo (A o B) · qué vende o de qué habla · señales · prioridad · variante · email (o «no aparece») · WhatsApp (o «no aparece») · mensaje final listo para copiar
+
+Debajo de la tabla, aparte, una lista solo con los que tienen email o WhatsApp público. @usuario, nombre, email, WhatsApp.
+Al final, cuántos perfiles miraste, cuántos descartaste y por qué, y qué vía de búsqueda dio mejores perfiles.
+
+## 11. Antes de empezar
+Respóndeme en 5 líneas qué vendo, a quién buscas, cómo miras si una cuenta es reciente, qué descartas y que no vas a enviar nada. Espera mi OK.
+````
+
+## Prompt 4 · Cuenta MHFC, oferta directa (11 dic)
+````
+# PROSPECCIÓN EN INSTAGRAM · OFERTA DIRECTA (CUENTA MHFC)
+Lee todo antes de abrir una pestaña. Al terminar haz lo del punto 10 y espera mi OK.
+
+## 1. Qué vendo
+Soy José. Hago presentaciones para webinars y ventas, landings, y diseño de carruseles e historias de venta para infoproductores y creadores. He trabajado con David Turu, Lucenator, Adrià Solà y Javi Lucena, entre otros.
+El mensaje es directo. Dice qué hago, con quién he trabajado y deja el contacto. Nunca pone precio.
+Tu trabajo es encontrar 50 perfiles al día del entorno de esos creadores y dejarme el mensaje listo para cada uno. No envías nada.
+
+## 2. Reglas que no se rompen nunca
+1. No envías mensajes, comentarios ni respuestas a historias. Solo preparas la lista.
+2. No sigas, no des me gusta, no guardes publicaciones, no veas historias ni cambies nada de la cuenta.
+3. No inventes nada. Si un dato no lo ves en pantalla, escribe «no aparece». Nunca supongas seguidores, país, fechas ni nombres.
+4. Solo datos públicos. Apunta el email o el WhatsApp solo si están en la bio, en el botón de contacto o en su Linktree. No los busques fuera.
+5. Ve despacio, como una persona. Unos segundos entre perfiles y máximo 3 pestañas abiertas.
+6. Si Instagram muestra «actividad inusual», «inténtalo más tarde», un captcha, una verificación o te pide iniciar sesión de nuevo, PARA y avísame. No reintentes.
+7. Escribe siempre en español de España.
+
+## 3. Ya contactados, clientes y referentes (no repetir nunca)
+@_verovelasquez, @academia_meraki_marta_miller, @adiosdermatitis, @adriasolapastor, @albabenitto, @albadiaz___, @albaladejo_fernando, @aleditofinanzas, @alejandrorubio.ceo, @ana_santonja, @anadegroot, @anazarce, @andrearojasnet, @andres.ia.pasosalexito, @anna_atencia, @araceli_micropigmentacion, @arantxa_coach, @autoconocimientopractico, @capacitaciones_mgeduca, @carloshoppe_, @carlosjimeneznet, @carlossalinaspy, @cashqueen.joy, @christoferlopezr, @claramentemarketing.ok, @clogamez, @communicatelws, @crece30x, @crisagfisio, @danger_fernandez, @danielarojas.invest, @danila.mentora, @davidmarchante, @davituru, @deconstruccionfinanciera, @divinacostura, @eduardo_zaiatz, @elfaroproductions, @eliilupu, @elisalorda.lalmolda, @elisblack, @elluspermanentmakeup, @emmergyx, @emoconciencia, @espaimares_matrona, @fina.claus, @francisco.moreno.franco, @gaceviviendo, @gemmagaldeano, @gussaenz, @hackea.tu.carrera, @inigoaguirreee, @institutonahui, @iremartineez, @javierrlucena, @jenriquepomedio, @jessicalima.es, @jorgegarciamentor, @jrgezz, @juanvxquez, @karipezzimkt, @katycasilva, @keepmoving_id, @kikomartinezgym, @kitexitofiscal, @laia_aguilar_comadrona, @learningwithsheila, @leo_opazo, @leonelsaldivarok, @lester.chala, @leticiaramosnutricion, @liza.moran.business, @lorenzo.frran, @lucenathor, @lucianagomesbrowss, @luisrondon.ads, @maitemaraverfit, @marceloandres.oficial, @marianatosi_ventasdigitales, @marioptft, @marynuska.fit, @matronasalud, @maushof.sales, @mentoriasinfiltros, @metodofukuda, @miramiscejas, @nadiasulimann, @natali.nails_madrid, @nelabeach, @nerziartnails, @nissrin.esber, @nurialuri, @nutricion.juliaga, @odonthia.ai, @origenkinesis, @patriciabelex, @patriciagilcastera, @patriciasemirphotography, @paularc.nutri, @rachmontaneroh, @ricardbusoms_pro, @ricardocabrerovaras, @rociomaganoficial, @sandro_melendez, @serabogadohoy, @she_glows_official, @somosigcia, @soyalejarestrepo, @soyfranklinads, @soykatiacastelo, @soyleoalvarez_, @soymartintrader, @soymelidasideregts, @soyrachelregina, @soysaidtorres, @teducas, @tomiecomm, @tumatronaencasa, @tuoposicionencasa, @vickybecci, @vicpode, @yeniffervillasmil, @yojosuepena, @yolandamktdigital
+Antes de apuntar a alguien, comprueba que no esté en esta lista ni en tus tandas anteriores.
+
+## 4. Dónde buscar, en este orden
+a) El entorno de los referentes. Perfiles semilla @lucenathor, @javierrlucena, @davituru y @adriasolapastor. En cada uno mira quién comenta en sus últimas 15 publicaciones (comentarios con algo de su negocio, no solo emojis), a quién etiquetan o mencionan, quién sale en sus reels y quién aparece en destacadas de resultados, clientes o alumnos.
+b) Sus seguidores y seguidos, si la lista es pública. Abre solo los que en el nombre o la bio tengan pinta de negocio, formación, mentoría o servicio.
+c) Cuentas sugeridas de cada perfil bueno. Suelen ser del mismo nicho.
+d) Otros infoproductores medianos del mismo estilo que te salgan por el camino (de 20.000 a 150.000 seguidores, que enseñan a vender cursos, mentorías o servicios). Úsalos como semilla nueva igual que en a) y apunta cuáles usaste.
+
+## 5. El perfil que SÍ me vale (tiene que cumplir los 4 puntos)
+1. Vende algo o está a punto. Curso, mentoría, comunidad, servicio, consultoría o agencia. Señales, enlace a Hotmart, Skool, Kajabi, Stan, Systeme, Calendly, «plazas abiertas», «mentoría», «clase gratuita», «masterclass», «lista de espera».
+2. Habla español. Prioridad España. Latinoamérica vale si el perfil es bueno. Marca el país si aparece.
+3. Está vivo. Ha publicado al menos 3 veces en los últimos 30 días. Las publicaciones con chincheta no cuentan.
+4. Parece serio. Publica con constancia, tiene engagement real (comentarios con preguntas, visualizaciones de reels de al menos el 5 % de sus seguidores) y una oferta clara en la bio.
+
+Seguidores. Sin límite fijo. Lo normal será de 1.000 a 50.000. Por debajo de 1.000 solo si vende algo caro (mentoría o servicio de 1.000 € o más). Por encima de 50.000 vale si lo lleva él en persona.
+
+## 6. Descarta siempre
+- Cuentas privadas o sin publicar en los últimos 30 días.
+- Cuentas de más de 3 años con engagement muerto (visualizaciones por debajo del 3 % de los seguidores).
+- Diseñadores, agencias de diseño o gente que vende presentaciones o landings. Son competencia.
+- Marcas grandes, medios y universidades.
+- Perfiles sin oferta propia.
+
+## 7. Qué ofrecerle y prioridad
+Según lo que veas en su perfil, marca qué le encaja.
+- Presentaciones. Hace webinars, masterclass, directos de venta, eventos o llamadas.
+- Landing. En la bio lleva a un Linktree, a una página de Hotmart por defecto o a una web floja, o no tiene página para su producto.
+- Diseño de contenido. Sus carruseles o historias se ven pobres (Canva por defecto, mucho texto, sin marca).
+Prioridad A. Es cliente, alumno o lo etiquetan los referentes, o tiene un webinar o lanzamiento en las próximas semanas. Prioridad B. Comenta o sale con los referentes y tiene negocio claro. Prioridad C. Solo lo sigue o viene de sugerencias. Dentro de cada nivel, primero las cuentas registradas hace menos de 3 años («Información sobre esta cuenta»).
+Apunta siempre de dónde lo has sacado, con el enlace a la publicación o al destacado.
+
+## 8. El mensaje
+Elige la variante según lo que le encaja y alterna. Copia el texto exacto y cambia solo lo que va entre corchetes. Sin dos puntos, sin guiones y sin emojis. [NOMBRE] es el nombre de pila del perfil. Si no se ve claro, quita «[NOMBRE]».
+
+Variante 1 (presentaciones, hace clases o webinars)
+Hola [NOMBRE], he visto que haces [clases en directo / masterclass / webinars]. Yo hago las presentaciones y landings para eso, he trabajado con David Turu, Lucenator y Adrià Solà. Te lo comento para que guardes mi contacto por si algún día lo necesitas, tienes trabajos en el perfil
+
+Variante 2 (pregunta corta, la que mejor ha respondido)
+Hola [NOMBRE], una pregunta rápida. Las landings y las presentaciones de tus lanzamientos las haces tú o alguien de tu equipo? Te pregunto porque es a lo que me dedico, he trabajado con David Turu, Lucenator y Adrià Solà
+
+Variante 3 (diseño de contenido o landing)
+Hola [NOMBRE], solo quería avisarte de que diseño landings, carruseles e historias de venta para creadores. He trabajado con David Turu, Lucenator y Adrià Solà entre otros. Guarda mi contacto por si te hace falta, tienes trabajos en mi perfil
+
+En la variante 1 deja solo una de las tres opciones entre corchetes, la que veas en su perfil.
+
+## 9. Qué me entregas
+Tandas de 25 perfiles, dos al día. Una tabla con estas columnas, ordenada por prioridad.
+nº · @usuario · enlace · nombre · país · seguidores · fecha de registro · último post no fijado · qué vende · de dónde lo sacaste (con enlace) · qué le encaja (presentaciones, landing o diseño) · prioridad · variante · email (o «no aparece») · WhatsApp (o «no aparece») · mensaje final listo para copiar
+
+Debajo de la tabla, aparte, una lista solo con los que tienen email o WhatsApp público. @usuario, nombre, email, WhatsApp.
+Al final, cuántos perfiles miraste, cuántos descartaste y por qué, y qué semilla dio mejores perfiles.
+
+## 10. Antes de empezar
+Respóndeme en 5 líneas qué vendo, a quién buscas, por dónde empiezas, qué descartas y que no vas a enviar nada. Espera mi OK.
+````
+

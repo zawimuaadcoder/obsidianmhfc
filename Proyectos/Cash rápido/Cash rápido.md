@@ -50,6 +50,8 @@ Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creador
 
 - 11 dic. España con el mismo método de negocios recientes. 30 WhatsApp en [[Lista WhatsApp España recientes 2026-12-11]]. 15 sin web con muestra hecha y 15 con web para captación. Pendiente que José los envíe.
 
+- 11 dic. Instagram, 100 DM al día (50 personal con gancho de vídeo de lanzamiento, 50 MHFC con oferta directa). Condiciones y prompts en [[Prompt prospección presentaciones]]. De los DM del 9 dic contestaron 4 o 5, uno pasó a WhatsApp.
+
 ## Próximos pasos
 - 9 dic. **Cerratek** (cerramientos, Dalías, Almería, info@cerratek.es) pide la muestra de web. Web actual antigua y sin https. Muestra hecha con sus fotos y textos. Precio ofrecido 300 €. Pendiente enviar y cerrar. Web v2 rehecha (más pro, estilo de la web de inmobiliaria de José) y presentación PDF de 8 slides hecha en Figma. Pendiente hosting del enlace (Vercel con repo de José o Netlify Drop).
 - Lista de 50 negocios locales con Instagram activo y sin web (o con web mala).
