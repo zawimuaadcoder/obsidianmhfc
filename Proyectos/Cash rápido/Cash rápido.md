@@ -48,6 +48,8 @@ Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creador
 
 - 10 dic. Decisión de José. Los leads de directorios son viejos (muchos se jubilan o no les interesa). Buscar negocios recientes, del último año, sin web. Mensajes naturales tipo WhatsApp, nada formal: un mensaje serio da sensación de compromiso y lo dejan en visto (pasó con Arechar).
 
+- 11 dic. España con el mismo método de negocios recientes. 30 WhatsApp en [[Lista WhatsApp España recientes 2026-12-11]]. 15 sin web con muestra hecha y 15 con web para captación. Pendiente que José los envíe.
+
 ## Próximos pasos
 - 9 dic. **Cerratek** (cerramientos, Dalías, Almería, info@cerratek.es) pide la muestra de web. Web actual antigua y sin https. Muestra hecha con sus fotos y textos. Precio ofrecido 300 €. Pendiente enviar y cerrar. Web v2 rehecha (más pro, estilo de la web de inmobiliaria de José) y presentación PDF de 8 slides hecha en Figma. Pendiente hosting del enlace (Vercel con repo de José o Netlify Drop).
 - Lista de 50 negocios locales con Instagram activo y sin web (o con web mala).

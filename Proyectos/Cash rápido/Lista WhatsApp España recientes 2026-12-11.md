@@ -1,0 +1,48 @@
+# Lista WhatsApp España recientes 2026-12-11 (30)
+
+Volver a [[Cash rápido]] · Ver [[Plan de captación diciembre 2026]] · Lista de envío https://claude.ai/artifact/3sheV6hBJyMbUSZTjSBBFY
+
+Mismo método que la [[Lista WhatsApp EEUU 2026-12-09]] (negocios recientes), pero en España. Fuente Google Maps, 40 búsquedas en 12 ciudades. Milanuncios bloquea a los robots, no se usa.
+Señal de reciente. Ficha de Maps nueva (id /g/11y, /g/11z o /g/12). En los de web .com también la fecha de registro del dominio. Solo móviles, sin repetir teléfonos del vault.
+
+## Muestra de web ya hecha (15)
+Sin web en Google. Muestra de móvil con su nombre, teléfono y ciudad en `/home/user/entregas/muestras_espana`. Fotos de ejemplo (5 generadas en Figma, 3 de la muestra de Randy). Fórmulas LA y LB.
+
+| nº | Negocio | Ciudad | Sector | Móvil | Fórmula | Estado |
+|---|---|---|---|---|---|---|
+| 1 | Eduard Zúñiga Reformas y Construcción | Granada | reformas | 643 11 60 59 | LA | pendiente |
+| 2 | Innova Design Reformas y Acabados | Córdoba | reformas | 603 31 68 83 | LB | pendiente |
+| 3 | Reformas Ramayka | Córdoba | reformas | 662 40 40 82 | LA | pendiente |
+| 4 | Construcciones y Reformas Antonio Trocoli | Priego de Córdoba | reformas | 615 99 02 94 | LB | pendiente |
+| 5 | Aquí tu Reforma | Bilbao | reformas | 663 44 91 93 | LA | pendiente |
+| 6 | Depavimentos y Pinturas | Granada | pintura | 624 13 09 69 | LB | pendiente |
+| 7 | Perfect Pinturas Oliver | Palma | pintura | 628 42 75 20 | LA | pendiente |
+| 8 | Karim Electricista | Córdoba | electricista | 607 39 40 29 | LB | pendiente |
+| 9 | Instamacor | Córdoba | electricista | 641 48 13 41 | LA | pendiente |
+| 10 | Portes y Mudanzas Gómez | Córdoba | mudanzas y portes | 682 63 53 85 | LB | pendiente |
+| 11 | Transporte y Mudanzas Arias | Granada | mudanzas y portes | 623 79 36 19 | LA | pendiente |
+| 12 | Maxbe Jardinería | Bilbao | jardinería | 669 81 30 65 | LB | pendiente |
+| 13 | Carpintería Hermanos Salado | Sevilla | carpintería | 615 75 56 85 | LA | pendiente |
+| 14 | Carpintería Gregorio Rodríguez | Valencia | carpintería | 667 25 77 84 | LB | pendiente |
+| 15 | Galiot Ventanas y Cerramientos | Málaga | ventanas y cerramientos | 623 00 45 36 | LA | pendiente |
+
+## Captación de clientes (15)
+Con web reciente. Fórmulas CA (pregunta cómo les llegan los clientes) y CB (ofrece contar en 2 min cómo lo haría).
+
+| nº | Negocio | Ciudad | Sector | Móvil | Reciente | Fórmula | Estado |
+|---|---|---|---|---|---|---|---|
+| 1 | USFARPOWER | Madrid | placas solares | 722 71 30 57 | Dominio registrado en marzo de 2026 | CA | pendiente |
+| 2 | Reformas Integrales Saad | Valladolid | reformas | 631 64 87 23 | Dominio registrado en octubre de 2026 | CB | pendiente |
+| 3 | Red Volt | Granada | entrenamiento personal | 639 08 17 05 | Dominio registrado en julio de 2026 | CA | pendiente |
+| 4 | Núcleo Fit 360 | Granada | entrenamiento personal | 639 15 40 67 | Dominio registrado en diciembre de 2025 | CB | pendiente |
+| 5 | Altum Reformas | Valladolid | reformas | 680 23 05 28 | Dominio registrado en octubre de 2025 | CA | pendiente |
+| 6 | JM Cifre Piscinas | Palma | piscinas | 620 31 49 37 | Dominio registrado en octubre de 2025 | CB | pendiente |
+| 7 | Prolavim | Alicante | aerotermia | 642 35 64 08 | Dominio registrado en febrero de 2025 | CA | pendiente |
+| 8 | Granacon Reformas | Granada | reformas | 606 30 69 72 | Dominio registrado en septiembre de 2024 | CB | pendiente |
+| 9 | Rubén Luna Proyectos y Reformas | Granada | reformas | 656 56 34 84 | Dominio registrado en octubre de 2024 | CA | pendiente |
+| 10 | Terrazas & Projects | Palma | cerramientos de terrazas | 666 98 15 50 | Dominio registrado en diciembre de 2024 | CB | pendiente |
+| 11 | Todo Instalado | Alicante | aerotermia | 627 51 79 80 | Dominio registrado en marzo de 2024 | CA | pendiente |
+| 12 | Vital Centro de Entrenamiento | Granada | entrenamiento personal | 644 08 14 01 | Dominio registrado en marzo de 2024 | CB | pendiente |
+| 13 | VallaReforma | Valladolid | reformas | 642 47 63 16 | Ficha de Google reciente (dominio .es sin fecha pública) | CA | pendiente |
+| 14 | TermProtect | Málaga | ventanas de PVC | 641 09 06 91 | Ficha de Google reciente (dominio .es sin fecha pública) | CB | pendiente |
+| 15 | Alternativa Solar | Madrid | placas solares | 644 01 27 89 | Ficha de Google reciente (dominio .es sin fecha pública) | CA | pendiente |
