@@ -12,8 +12,8 @@ Sin web en Google. Muestra de móvil con su nombre, teléfono y ciudad en `/home
 |---|---|---|---|---|---|---|
 | 1 | Eduard Zúñiga Reformas y Construcción | Granada | reformas | 643 11 60 59 | LA | pendiente |
 | 2 | Innova Design Reformas y Acabados | Córdoba | reformas | 603 31 68 83 | LB | pendiente |
-| 3 | Reformas Ramayka | Córdoba | reformas | 662 40 40 82 | LA | pendiente |
-| 4 | Construcciones y Reformas Antonio Trocoli | Priego de Córdoba | reformas | 615 99 02 94 | LB | pendiente |
+| 3 | Reformas Ramayka | Córdoba | reformas | 662 40 40 82 | LA | le interesa, pide precio. Web de muestra hecha (/home/user/entregas/ramayka) |
+| 4 | Construcciones y Reformas Antonio Trocoli | Priego de Córdoba | reformas | 615 99 02 94 | LB | «le echo un ojo». Web de muestra hecha (/home/user/entregas/trocoli) |
 | 5 | Aquí tu Reforma | Bilbao | reformas | 663 44 91 93 | LA | pendiente |
 | 6 | Depavimentos y Pinturas | Granada | pintura | 624 13 09 69 | LB | pendiente |
 | 7 | Perfect Pinturas Oliver | Palma | pintura | 628 42 75 20 | LA | pendiente |
