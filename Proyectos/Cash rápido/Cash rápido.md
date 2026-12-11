@@ -16,6 +16,7 @@ Ingresos rápidos para tener caja mientras cierra [[MHFC]]: webs de 300 € a ne
 ## Oferta
 - Web de una página en 48 h, 300 €: servicios, fotos de su Instagram, horario, botón de WhatsApp, mapa y reseñas.
 - 150 € al empezar y 150 € al entregar.
+- 11 dic. Mantenimiento y optimización opcional, 40 €/mes. Argumento de precio de José: landings de este nivel rondan los 1.200 €, pago único.
 - Gancho: mockup gratis de su web antes de hablar de precio.
 
 ## Embudo diario
