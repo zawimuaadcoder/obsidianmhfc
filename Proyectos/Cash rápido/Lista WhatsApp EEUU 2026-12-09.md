@@ -67,7 +67,7 @@ Lista de envío https://claude.ai/artifact/LWZoas1mHGz6ZrNjraAyZp · Negocios pe
 | 7 | Hercules Local Movers | Miami, FL | mudanzas | +1 (305) 842-2078 | pendiente |
 | 8 | Lyya's Cleaning Services | Denver, CO | limpieza | +1 (720) 371-0126 | pendiente |
 | 9 | Yeti Flooring & Epoxy | Miami, FL | pisos | +1 (305) 972-9419 | pendiente |
-| 10 | Randy Remodeling | Orlando, FL | remodelación | +1 (786) 213-7024 | enviado 11 dic 00:06. 01:56 contesta «Si». Anuncio: pintura, aislamiento, drywall, bloques, concreto, pisos, losetas, estimados gratis. Una sola foto en el anuncio (su tarjeta). Muestra hecha 11 dic (web ES/EN + presentación Figma de 8 slides, fotos generadas). Muestra enviada 11 dic 00:59, seguimiento 18:43. 12 dic 01:01 llama, «quiero… dos días» (la quiere en 48 h) y pide precio. Precio 400 $ pago único (José), mitad al empezar y mitad al entregar. Pendiente respuesta |
+| 10 | Randy Remodeling | Orlando, FL | remodelación | +1 (786) 213-7024 | enviado 11 dic 00:06. 01:56 contesta «Si». Anuncio: pintura, aislamiento, drywall, bloques, concreto, pisos, losetas, estimados gratis. Una sola foto en el anuncio (su tarjeta). Muestra hecha 11 dic (web ES/EN + presentación Figma de 8 slides, fotos generadas). Pendiente enviar |
 | 11 | Jara's Cleaning | Sacramento, CA | limpieza | +1 (916) 512-0560 | pendiente |
 | 12 | Esmeralda Cleaning | Mesa, AZ | limpieza de casas | +1 (480) 743-6692 | pendiente |
 | 13 | BR Moving & Property Services | Miami, FL | mudanzas | +1 (786) 943-3138 | pendiente |
