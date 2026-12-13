@@ -55,8 +55,10 @@ Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creador
 - 11 dic. Listas de Claude del navegador organizadas por cuenta, día y bloque: https://claude.ai/artifact/LqHoQmCTcxHDC6wejGs6jK (29 personal, 57 MHFC, 8 emails). Pendiente enviar y completar tandas.
 - 11 dic, 18:55. Enviados los 8 emails públicos (4 personal, oferta vídeo de 3 min; 4 MHFC, pregunta de landings y presentaciones).
 - 11 dic. @ramosjaumeroig (Jaume) contesta «claro cuéntame tío». Presentación vertical de 10 páginas y vídeo 9:16 con la voz de José: necesita un producto y hay tres formas de venderlo (lanzamiento, social funnel, evergreen), José le ayuda a montarlo. En /home/user/entregas/jaume. Pendiente mandar.
+- 13 dic. Preguntas del formulario para Jaume cerradas (18, cortas, texto u opciones) en [[Formulario Jaume]]. Incluye cuánto invertiría en el servicio de José. Pendiente herramienta (Tally recomendada), ajustar rangos de inversión y mandárselo.
 
 ## Próximos pasos
+- Jaume. Montar el [[Formulario Jaume]] y mandárselo.
 - 9 dic. **Cerratek** (cerramientos, Dalías, Almería, info@cerratek.es) pide la muestra de web. Web actual antigua y sin https. Muestra hecha con sus fotos y textos. Precio ofrecido 300 €. Pendiente enviar y cerrar. Web v2 rehecha (más pro, estilo de la web de inmobiliaria de José) y presentación PDF de 8 slides hecha en Figma. Pendiente hosting del enlace (Vercel con repo de José o Netlify Drop).
 - Lista de 50 negocios locales con Instagram activo y sin web (o con web mala).
 - Enviar los primeros 40 DMs.

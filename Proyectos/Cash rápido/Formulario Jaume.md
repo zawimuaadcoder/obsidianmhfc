@@ -1,0 +1,51 @@
+---
+tipo: nota
+creado: 2026-12-13
+---
+# Formulario Jaume
+
+Volver a [[Cash rápido]]
+
+Formulario para @ramosjaumeroig (Jaume). Sirve para decidir qué embudo (lanzamiento, social funnel o evergreen), qué producto y qué oferta le encajan. Jaume no tiene producto propio.
+
+## Reglas (José, 13 dic)
+- Preguntas cortas, claras y directas, una por pantalla. Que no se agobie.
+- Mezcla de texto corto y de 3 o 4 opciones para elegir.
+- No preguntar nombre ni WhatsApp (José ya los tiene). Tampoco reels ni seguidores, eso José lo ve en Instagram.
+- Textos para Jaume de tú, sin dos puntos ni guiones.
+- Herramienta recomendada, Tally (gratis, bien en el móvil). Pendiente que José confirme.
+
+## Entrada
+«Buenas bro, son unas preguntas rápidas para conocerte un poco mejor y ver qué te encaja. Contesta tal cual te salga»
+
+## Preguntas (18, unos 6 min)
+
+### Sobre él
+1. «Cuántos años tienes» · texto corto · su momento y conexión con su público.
+2. «A qué te dedicas ahora» · texto corto · tiempo y prisas.
+3. «Por qué empezaste la cuenta» · texto corto · su historia para contenido y venta.
+
+### Su cuenta
+4. «Cuánta gente ve tus historias» · Menos de 300 / De 300 a 1.000 / De 1.000 a 3.000 / Más de 3.000 · si el lanzamiento tiene sentido.
+5. «Cuántas historias subes al día» · Casi ninguna / De 1 a 3 / De 4 a 10 / Más de 10 · si sabe calentar por historias.
+6. «Te escriben por privado» · Casi nunca / Alguna vez a la semana / Cada día · demanda.
+7. «Qué es lo que más te preguntan» · texto corto · base del producto.
+
+### El producto
+8. «Alguien te ha preguntado si tienes una formación o algo de pago» · Nunca / Alguna vez / Bastantes veces · si ya hay gente dispuesta a pagar o hay que validar con encuesta.
+9. «Por qué no has sacado nada tuyo todavía» · No sé qué vender / No sé por dónde empezar / Me falta tiempo / Creo que tengo poca audiencia · su freno principal.
+10. «Qué es lo que más te gusta enseñar» · texto corto · promesa.
+11. «A quién te gustaría ayudar» · texto corto · público del producto.
+12. «Has ayudado ya a alguien con esto» · Sí y tengo resultados / Sí pero sin pruebas / Todavía no · testimonios.
+13. «Has vendido algo alguna vez por internet» · Nunca / Colaboraciones o afiliados / Algo mío · punto de partida.
+
+### Tiempo, objetivo e inversión
+14. «Cuántas horas a la semana le puedes meter» · Menos de 5 / De 5 a 10 / Más de 10 · lanzamiento o algo más automático.
+15. «Cuánto te gustaría ganar al mes con esto» · Menos de 1.000 € / De 1.000 a 3.000 € / Más de 3.000 € · precio y tamaño de la oferta.
+16. «Qué te ves haciendo» (varias) · Directos / Llamadas con gente interesada / Grabar una clase y ya / Que todo vaya por mensajes · elige el embudo.
+17. «Cuánto estarías dispuesto a invertir ahora mismo para tenerlo montado» · Menos de 300 € / De 300 a 700 € / De 700 a 1.500 € / Más de 1.500 € · cifra para el servicio de José. Rangos provisionales, ajustar al precio que decida José.
+18. «Algo más que quieras contarme» · texto corto, opcional.
+
+## Pendiente
+- Confirmar herramienta y rangos de inversión.
+- Montar el formulario y mandárselo a Jaume.
