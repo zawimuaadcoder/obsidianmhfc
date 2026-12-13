@@ -54,9 +54,10 @@ Formulario para @ramosjaumeroig (Jaume). Sirve para decidir qué embudo (lanzami
 - Arriba el logo de la web (solo el icono, logo-mark.svg de mhfcleads.com, sin texto).
 - El bocadillo del asistente sale con tres puntos de «escribiendo» y luego el texto letra a letra.
 - 4 pantallas. Bienvenida, pregunta con opciones (A B C D), pregunta de texto y final.
-- Destino. La web de José en una ruta tipo mhfcleads/form-jaume.
+- Publicado en https://mhfcleads.com/form-jaume/ (repo folia_3intento, rama redesign-mhfc-v3, Vercel mhfc-landing). Sin indexar.
+- Las respuestas llegan a HubSpot como contacto «Jaume» con cargo «Formulario Jaume», asignado a José, como las candidaturas de closer.
+- Guarda el progreso en el móvil de Jaume si cierra a medias.
 
 ## Pendiente
-- José revisa el diseño. Luego montarlo en la web.
-- Confirmar herramienta y rangos de inversión.
-- Montar el formulario y mandárselo a Jaume.
+- Confirmar rangos de inversión (provisionales).
+- Mandar el enlace a Jaume.
