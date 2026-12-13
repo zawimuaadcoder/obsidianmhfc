@@ -89,3 +89,25 @@ Sectores con dinero para invertir. Ficha de Google de hace 1 o 2 años (según e
 | 13 | Talleres RC | Elche | taller mecánico | +34695135149 | pendiente enviar |
 | 14 | Centro Veterinario Los Molinos | Cartagena | veterinario | +34607531117 | pendiente enviar |
 | 15 | Aluminios Vaillo | Elche | carpintería de aluminio | +34637146271 | pendiente enviar |
+
+
+## Tanda 4 · WhatsApp en 3 pasos (13 dic)
+Negocios de 1 a 2 años sin web. Método nuevo de José: 1) solo preguntar si es el dueño, 2) si responde, ofrecer la muestra ya hecha, 3) precio 300 € pago único y lista en 48 h. Muestras de móvil en /home/user/entregas/muestras_espana_3 (4 fotos nuevas generadas en Figma: taller, fisio, dental, climatización). Página https://claude.ai/artifact/9QHVkdiNXBu78zi3rMj4sx
+
+| # | Negocio | Ciudad | Sector | Teléfono | Estado |
+|---|---|---|---|---|---|
+| 1 | Talleres RS | Málaga | taller | +34635279213 | pendiente enviar |
+| 2 | JS Automoción | Albacete | taller | +34610406042 | pendiente enviar |
+| 3 | Aleks Motors | Oviedo | taller | +34613873296 | pendiente enviar |
+| 4 | Aluminios Ortiz | Badajoz | aluminio | +34619881478 | pendiente enviar |
+| 5 | Aluminios y PVC Ferradá | Jerez de la Frontera | aluminio | +34653903136 | pendiente enviar |
+| 6 | Segual | Elche | aluminio | +34636860400 | pendiente enviar |
+| 7 | Curvados del Mediterráneo | Elche | aluminio | +34639576394 | pendiente enviar |
+| 8 | Hermanos Moreno Torres | Jaén | carpinteria | +34648075269 | pendiente enviar |
+| 9 | Clínica Carlos Losada | Huelva | fisio | +34620211388 | pendiente enviar |
+| 10 | Antonio Martínez Franco | Murcia | fisio | +34609416864 | pendiente enviar |
+| 11 | Sanar Piscinas | Valencia | piscinas | +34652268865 | pendiente enviar |
+| 12 | Greda Fisioterapia y Pilates | Murcia | fisio | +34622587445 | pendiente enviar |
+| 13 | Andalucía de Climatización | Sevilla | clima | +34630219580 | pendiente enviar |
+| 14 | Clínica Dental Gallego | Murcia | dental | +34609315903 | pendiente enviar |
+| 15 | Thunder Clima | Jerez de la Frontera | clima | +34644200002 | pendiente enviar |
