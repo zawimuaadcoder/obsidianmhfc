@@ -46,6 +46,14 @@ Formulario para @ramosjaumeroig (Jaume). Sirve para decidir qué embudo (lanzami
 17. «Cuánto estarías dispuesto a invertir ahora mismo para tenerlo montado» · Menos de 300 € / De 300 a 700 € / De 700 a 1.500 € / Más de 1.500 € · cifra para el servicio de José. Rangos provisionales, ajustar al precio que decida José.
 18. «Algo más que quieras contarme» · texto corto, opcional.
 
+## Diseño (13 dic)
+- Lienzo en Claude Design: https://claude.ai/artifact/RfKTju6YtgsAamjbhdQhoi
+- Estilo Tally, una pregunta por pantalla, fondo claro, botón negro redondo, letra Inter.
+- Mascota asistente propia, un blob naranja con dos ojos, que habla en un bocadillo en cada pregunta. Otros blobs de colores de adorno en la bienvenida y el final.
+- 4 pantallas. Bienvenida, pregunta con opciones (A B C D), pregunta de texto y final.
+- Destino. La web de José en una ruta tipo mhfcleads/form-jaume.
+
 ## Pendiente
+- José revisa el diseño. Luego montarlo en la web.
 - Confirmar herramienta y rangos de inversión.
 - Montar el formulario y mandárselo a Jaume.
