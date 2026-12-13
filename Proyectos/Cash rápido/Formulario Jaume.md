@@ -49,7 +49,9 @@ Formulario para @ramosjaumeroig (Jaume). Sirve para decidir qué embudo (lanzami
 ## Diseño (13 dic)
 - Lienzo en Claude Design: https://claude.ai/artifact/RfKTju6YtgsAamjbhdQhoi
 - Estilo Tally, una pregunta por pantalla, fondo claro, botón negro redondo, letra Inter.
-- Mascota asistente propia, un blob naranja con dos ojos, que habla en un bocadillo en cada pregunta. Otros blobs de colores de adorno en la bienvenida y el final.
+- Mascota asistente propia, una sola, azul (#2563EB), con la etiqueta «Asistente de Zawi». Habla en un bocadillo en cada pregunta.
+- Colores grises azulados de shadcn (slate). Fondo #F8FAFC, texto #0F172A, texto secundario #475569, bordes #E2E8F0.
+- Arriba va el logo de José sacado de Figma. Falta el enlace del archivo de Figma.
 - 4 pantallas. Bienvenida, pregunta con opciones (A B C D), pregunta de texto y final.
 - Destino. La web de José en una ruta tipo mhfcleads/form-jaume.
 
