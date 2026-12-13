@@ -67,3 +67,25 @@ Misma búsqueda en Maps, 36 búsquedas en 12 ciudades nuevas (Zaragoza, Sevilla,
 | 13 | Pinturas BarGom | Salamanca | pintura | 626 28 54 66 | LA | pendiente |
 | 14 | Reformas Fernando Lozano | Alicante | reformas | 648 86 70 87 | LB | pendiente |
 | 15 | Mudanzas Salamanca CyL | Salamanca | mudanzas y portes | 642 23 65 59 | LA | pendiente |
+
+
+## Tanda 3 · negocios de 1 a 2 años (13 dic)
+Sectores con dinero para invertir. Ficha de Google de hace 1 o 2 años (según el id de la ficha), móvil, sin web en la ficha. Se ofrece muestra gratis, aún sin hacer. Página de envío https://claude.ai/artifact/3tYw32HRX1SfMTXBMwPeyt
+
+| # | Negocio | Ciudad | Sector | Teléfono | Estado |
+|---|---|---|---|---|---|
+| 1 | Talleres Molina | Málaga | taller mecánico | +34622266932 | pendiente enviar |
+| 2 | Talleres AR | Málaga | taller mecánico | +34604914772 | pendiente enviar |
+| 3 | Astur-Olid Multiservicios | Valladolid | fontanería y climatización | +34603338745 | pendiente enviar |
+| 4 | Aquanorton Piscinas | Sevilla | piscinas | +34605872220 | pendiente enviar |
+| 5 | Talleres Gallcar | Valladolid | taller mecánico | +34614100717 | pendiente enviar |
+| 6 | Climatización Cruz | Murcia | climatización | +34616592797 | pendiente enviar |
+| 7 | Irémise Fisioterapia | Granada | fisioterapia | +34634470095 | pendiente enviar |
+| 8 | RM Climatización | Barcelona | climatización y aerotermia | +34630248941 | pendiente enviar |
+| 9 | Talleres Davauto | Santander | taller mecánico | +34636159013 | pendiente enviar |
+| 10 | Estética Cartagena | Cartagena | centro de estética | +34673384987 | pendiente enviar |
+| 11 | Talleres Cardyauto | Albacete | chapa y pintura | +34666347503 | pendiente enviar |
+| 12 | Cocinas y Armarios Delgado García | Badajoz | cocinas y armarios a medida | +34659210970 | pendiente enviar |
+| 13 | Talleres RC | Elche | taller mecánico | +34695135149 | pendiente enviar |
+| 14 | Centro Veterinario Los Molinos | Cartagena | veterinario | +34607531117 | pendiente enviar |
+| 15 | Aluminios Vaillo | Elche | carpintería de aluminio | +34637146271 | pendiente enviar |
