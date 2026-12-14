@@ -111,3 +111,25 @@ Negocios de 1 a 2 años sin web. Método nuevo de José: 1) solo preguntar si es
 | 13 | Andalucía de Climatización | Sevilla | clima | +34630219580 | pendiente enviar |
 | 14 | Clínica Dental Gallego | Murcia | dental | +34609315903 | pendiente enviar |
 | 15 | Thunder Clima | Jerez de la Frontera | clima | +34644200002 | pendiente enviar |
+
+
+## Tanda 5 (14 dic)
+Mismo método de 3 pasos. Sacados de Google Maps con categoría exacta, sin web, sin cadenas, móvil, ciudades nuevas. Página: https://claude.ai/artifact/42A3hpfExnUntY8J9Ct3Qr
+
+| # | Negocio | Ciudad | Sector | Teléfono | Estado |
+|---|---|---|---|---|---|
+| 1 | Fontanería Álvarez | Granada | fontanería | +34615971908 | Pendiente |
+| 2 | Instalaciones eléctricas R&M | Cáceres | electricista | +34633070621 | Pendiente |
+| 3 | Taller GSR Electromecánica | Alicante | taller mecánico | +34624105363 | Pendiente |
+| 4 | CargoExpress Mudanzas | Tarragona | mudanzas | +34698719707 | Pendiente |
+| 5 | Instalaciones León | Tarragona | electricista | +34687502262 | Pendiente |
+| 6 | Fontanería Iturri | Pamplona | fontanería | +34624691747 | Pendiente |
+| 7 | Fontanería Rafael Molina | Toledo | fontanería | +34632456722 | Pendiente |
+| 8 | P2 Palacios y Plata Soluciones | Valladolid | fontanería | +34655263901 | Pendiente |
+| 9 | Lóstrego Electricidad | Vigo | electricista | +34611247850 | Pendiente |
+| 10 | Automoción Ciudad Real | Ciudad Real | taller mecánico | +34621209569 | Pendiente |
+| 11 | Reformas Integrales Las Tablas | Ciudad Real | reformas | +34659254106 | Pendiente |
+| 12 | Clima&corriente | Córdoba | climatización | +34646629119 | Pendiente |
+| 13 | GA Instalaciones y Mantenimientos | Lleida | climatización | +34634361708 | Pendiente |
+| 14 | Tejados y Reformas Mendoza | Pamplona | reformas | +34671392557 | Pendiente |
+| 15 | Jumicor Construcción y Reformas | Córdoba | reformas | +34653621469 | Pendiente |
