@@ -59,7 +59,7 @@ Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creador
 
 ## Próximos pasos
 - Jaume. Montar el [[Formulario Jaume]] y mandárselo.
-- 9 dic. **Cerratek** (cerramientos, Dalías, Almería, info@cerratek.es) pide la muestra de web. Web actual antigua y sin https. Muestra hecha con sus fotos y textos. Precio ofrecido 300 €. Pendiente enviar y cerrar. Web v2 rehecha (más pro, estilo de la web de inmobiliaria de José) y presentación PDF de 8 slides hecha en Figma. Pendiente hosting del enlace (Vercel con repo de José o Netlify Drop).
+- 9 dic. **Cerratek** (cerramientos, Dalías, Almería, info@cerratek.es) pide la muestra de web. Web actual antigua y sin https. Muestra hecha con sus fotos y textos. Precio ofrecido 300 €. Pendiente enviar y cerrar. Web v2 rehecha (más pro, estilo de la web de inmobiliaria de José) y presentación PDF de 8 slides hecha en Figma. Pendiente hosting del enlace (Vercel con repo de José o Netlify Drop). 11 y 12 dic, seguimientos sin respuesta. 14 dic, nuevo email en otro hilo («La web de Cerratek») con enlace y precio.
 - Lista de 50 negocios locales con Instagram activo y sin web (o con web mala).
 - Enviar los primeros 40 DMs.
 - Mockups para los que digan «sí».
