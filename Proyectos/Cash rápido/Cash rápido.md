@@ -56,6 +56,7 @@ Prioridad: setting para infoproductores (contactos) + ofertas cerradas a creador
 - 11 dic, 18:55. Enviados los 8 emails públicos (4 personal, oferta vídeo de 3 min; 4 MHFC, pregunta de landings y presentaciones).
 - 11 dic. @ramosjaumeroig (Jaume) contesta «claro cuéntame tío». Presentación vertical de 10 páginas y vídeo 9:16 con la voz de José: necesita un producto y hay tres formas de venderlo (lanzamiento, social funnel, evergreen), José le ayuda a montarlo. En /home/user/entregas/jaume. Pendiente mandar.
 - 13 dic. Preguntas del formulario para Jaume cerradas (18, cortas, texto u opciones) en [[Formulario Jaume]]. Incluye cuánto invertiría en el servicio de José. Pendiente herramienta (Tally recomendada), ajustar rangos de inversión y mandárselo.
+- 14 dic. Prompt 5 (creadores, método del curso de Skool) y lista de 10 entrenadoras y entrenadores online con apertura en [[Prompt prospección presentaciones]]. Pendiente comprobar perfiles y enviar.
 
 ## Próximos pasos
 - Jaume. Montar el [[Formulario Jaume]] y mandárselo.

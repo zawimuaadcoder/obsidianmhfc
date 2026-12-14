@@ -446,3 +446,121 @@ Al final, cuántos perfiles miraste, cuántos descartaste y por qué, y qué sem
 Respóndeme en 5 líneas qué vendo, a quién buscas, por dónde empiezas, qué descartas y que no vas a enviar nada. Espera mi OK.
 ````
 
+
+---
+
+## Prompt 5 · Creadores según el curso de Skool (14 dic)
+
+Método de [[Curso Skool prospección Instagram]]. Un nicho por tanda (marco PDH). Mensaje de apertura estilo goat, que solo busca respuesta. Sin vender, sin vídeo y sin nombrar clientes en el primer mensaje. Para la cuenta personal (@zawimuaad). Antes de pegarlo, cambia el nicho del punto 3 si quieres otro.
+
+
+# PROSPECCIÓN EN INSTAGRAM · CREADORES (MÉTODO GOAT)
+Lee todo antes de abrir una pestaña. Al terminar haz lo del punto 12 y espera mi OK.
+
+## 1. Qué hago y cómo prospecto
+Soy José. Ayudo a creadores y coaches a convertir su cuenta en ingresos con un producto propio y una forma de venderlo (lanzamiento, embudo por historias o evergreen).
+No vendo en el primer mensaje. El chat va en 5 pasos. Apertura, conexión, redirección, vídeo y llamada. Tú solo preparas la apertura. Los siguientes pasos los hago yo.
+La apertura tiene un único objetivo, que me contesten. Tiene que salir de algo concreto que hayan subido y sonar como si se lo dijera en un café.
+
+## 2. Reglas que no se rompen nunca
+1. Sin mi palabra exacta «MODO ENVÍO» no envías ningún mensaje, comentario ni respuesta a historias.
+2. No sigas, no des me gusta, no guardes publicaciones ni cambies nada de la cuenta. Ver historias sí puedes.
+3. No inventes nada. Si un dato no lo ves en pantalla, escribe «no aparece». Nunca supongas seguidores, país, fechas ni nombres.
+4. Solo datos públicos. Apunta email o WhatsApp solo si están en la bio, el botón de contacto o su Linktree.
+5. Ve despacio, como una persona. Máximo 3 pestañas abiertas.
+6. Si Instagram muestra «actividad inusual», «inténtalo más tarde», un captcha, una verificación o pide iniciar sesión de nuevo, PARA y avísame. No reintentes.
+7. Español de España. Tutea.
+
+## 3. Nicho de esta tanda
+Entrenadoras y entrenadores online que trabajan con mujeres, en España.
+Todos en la misma tanda tienen que ser de este nicho. No mezcles.
+
+## 4. El perfil que SÍ me vale
+Dos tipos. Apunta cuál es cada uno.
+Tipo 1. Coach que empieza. Vende 1 a 1, asesoría o un ebook, pero no tiene un producto que se venda solo.
+Tipo 2. Infoproductor. Ya vende un programa, app, comunidad o mentoría y hace lanzamientos, pero no le es estable.
+Además tiene que cumplir esto.
+- Habla español. España primero.
+- Ha publicado al menos 3 veces en los últimos 30 días. Las fijadas con chincheta no cuentan.
+- Hay una persona detrás que contesta (no una marca ni un gimnasio con equipo de marketing).
+No descartes a nadie porque ya venda o ya tenga curso. Es mejor, ya sabe que su conocimiento vale dinero.
+Descarta cuentas privadas, de memes o reposts, marcas grandes y a gente que vende lanzamientos, embudos o diseño (competencia).
+Cuentas con más de 100.000 seguidores, apúntalas aparte y no les prepares mensaje.
+
+## 5. Ya contactados o clientes (no repetir nunca)
+@_verovelasquez, @academia_meraki_marta_miller, @adiosdermatitis, @adriasolapastor, @albabenitto, @albadiaz___, @albaladejo_fernando, @aleditofinanzas, @alejandrorubio.ceo, @ana_santonja, @anadegroot, @anazarce, @andrearojasnet, @andres.ia.pasosalexito, @anna_atencia, @araceli_micropigmentacion, @arantxa_coach, @autoconocimientopractico, @capacitaciones_mgeduca, @carloshoppe_, @carlosjimeneznet, @carlossalinaspy, @cashqueen.joy, @christoferlopezr, @claramentemarketing.ok, @clogamez, @communicatelws, @crece30x, @crisagfisio, @danger_fernandez, @danielarojas.invest, @danila.mentora, @davidmarchante, @davituru, @deconstruccionfinanciera, @divinacostura, @eduardo_zaiatz, @elfaroproductions, @eliilupu, @elisalorda.lalmolda, @elisblack, @elluspermanentmakeup, @emmergyx, @emoconciencia, @espaimares_matrona, @fina.claus, @francisco.moreno.franco, @gaceviviendo, @gemmagaldeano, @gussaenz, @hackea.tu.carrera, @inigoaguirreee, @institutonahui, @iremartineez, @javierrlucena, @jenriquepomedio, @jessicalima.es, @jorgegarciamentor, @jrgezz, @juanvxquez, @karipezzimkt, @katycasilva, @keepmoving_id, @kikomartinezgym, @kitexitofiscal, @laia_aguilar_comadrona, @learningwithsheila, @leo_opazo, @leonelsaldivarok, @lester.chala, @leticiaramosnutricion, @liza.moran.business, @lorenzo.frran, @lucenathor, @lucianagomesbrowss, @luisrondon.ads, @maitemaraverfit, @marceloandres.oficial, @marianatosi_ventasdigitales, @marioptft, @marynuska.fit, @matronasalud, @maushof.sales, @mentoriasinfiltros, @metodofukuda, @miramiscejas, @nadiasulimann, @natali.nails_madrid, @nelabeach, @nerziartnails, @nissrin.esber, @nurialuri, @nutricion.juliaga, @odonthia.ai, @origenkinesis, @patriciabelex, @patriciagilcastera, @patriciasemirphotography, @paularc.nutri, @rachmontaneroh, @ricardbusoms_pro, @ricardocabrerovaras, @rociomaganoficial, @sandro_melendez, @serabogadohoy, @she_glows_official, @somosigcia, @soyalejarestrepo, @soyfranklinads, @soykatiacastelo, @soyleoalvarez_, @soymartintrader, @soymelidasideregts, @soyrachelregina, @soysaidtorres, @teducas, @tomiecomm, @tumatronaencasa, @tuoposicionencasa, @vickybecci, @vicpode, @yeniffervillasmil, @yojosuepena, @yolandamktdigital, @nere.nereita, @soraya.fitness, @keyman_mc, @listraining, @fitclub_fuerzafemenina, @mivida_enforma, @laraibarra_, @milamlopez, @amaya_fitness, @pau_inspirafit
+Antes de apuntar a alguien, comprueba que no esté en esta lista ni en tus tandas anteriores. Abre el chat y mira que no haya conversación previa.
+
+## 6. Cómo buscar
+a) Cuentas sugeridas de cada perfil bueno. Es la vía que más da.
+b) Buscador y reels recientes con «entrenadora online», «entrenamiento mujer», «fuerza mujeres», «perder grasa mujer», «posparto entrenamiento», «menopausia entrenamiento», «asesoría online fitness».
+c) Hashtags al final. #entrenadoraonline #entrenamientofemenino #fuerzafemenina #asesoriaonline #entrenadorapersonal. Mira lo reciente, no lo destacado.
+
+## 7. Cómo mirar cada perfil (3 minutos, ni más ni menos)
+Minuto 1. Historias de hoy (qué hace, cómo está, si vende algo) y la bio con su enlace (qué vende, si tiene landing, app o agenda). No abras todos los enlaces.
+Minuto 2. El último reel o post no fijado (de qué habla y en qué tono). No mires reels antiguos.
+Minuto 3. Escribe el mensaje.
+No busques el perfil perfecto. Si cumple el punto 4, vale.
+
+## 8. El mensaje de apertura
+Una o dos frases cortas, como escritas en el móvil. Sin dos puntos, sin guiones y sin emojis. Puedes quitar el «¿» de apertura. Sin punto final.
+Tiene que hacer una pregunta concreta sobre algo que ha subido hoy o en su último reel, algo que le apetezca contestar.
+Prohibido en la apertura.
+- Hablar de mí, de mis servicios, de clientes o de vídeos.
+- «Solo quería conectar», «vengo a aportarte valor», «tienes algún curso», «hace cuánto entrenas».
+- Halagos vacíos («me encanta tu contenido»).
+- Copiar la misma frase a dos personas.
+Buenos ejemplos de forma (no los copies, cámbialos según el perfil).
+- Hola Marta, lo que contaste hoy de entrenar con la regla me ha parecido muy top. Lo de bajar el volumen esos días lo haces con todas tus chicas o depende?
+- Buenas Lucía, vi el reel de los 3 errores con la sentadilla. El de la espalda es el que más ves en las chicas que empiezan contigo?
+Si no hay historias de hoy, usa el último reel. Si tampoco hay nada que se pueda comentar, usa algo concreto de la bio.
+
+## 9. MODO ENVÍO
+Solo si te escribo «MODO ENVÍO».
+- Envía uno a uno desde Instagram web, en el orden de la tabla.
+- Entre 6 y 8 minutos entre mensajes, variando. Máximo 20 al día.
+- Si hay conversación previa, no envíes y apúntalo.
+- No contestes a nadie que responda. Apunta la respuesta y avísame al momento.
+- Si un envío falla o sale un aviso, para y avísame.
+
+## 10. Qué me entregas
+Tanda de 20 perfiles, en una tabla.
+nº · @usuario · enlace · nombre · país · seguidores · tipo (1 o 2) · qué vende · qué subió hoy o en su último reel (con enlace) · email (o «no aparece») · YouTube (o «no aparece») · mensaje listo para copiar · minutos que tardaste
+Debajo de la tabla, una lista aparte con los de más de 100.000 seguidores.
+
+## 11. Al terminar
+- Mensajes preparados, minutos totales y media por perfil (lo bueno es unos 3 min).
+- Perfiles mirados, descartados y el motivo más repetido.
+- Qué vía de búsqueda dio mejores perfiles.
+
+## 12. Antes de empezar
+Respóndeme en 5 líneas qué hago, qué nicho buscas, cómo miras cada perfil, qué no puede llevar la apertura y en qué modo estás. Espera mi OK.
+
+
+### Si contestan (lo hace José, según el curso)
+- **Conexión.** Sigue su respuesta con 1 o 2 preguntas que de verdad quieras saber. Demuestra que has leído lo que te dijo.
+- **Redirección.** Una sola pregunta desde una de las tres puertas. Oportunidad («nunca has pensado en sacar un programa de X?»), problema («dijiste que te escriben pero no lo conviertes, tengo una idea para eso, te grabo un vídeo de 3 min?») o aporte de valor («tengo una idea para lo del enlace de la bio, te la mando?»).
+- **Vídeo.** Solo si dice que sí. Ahí ya se nombra a David Turu, Lucenator y Adrià Solà.
+- **Seguimientos.** Máximo 3 directos después del vídeo. Si no contesta a la apertura, seguimiento tranquilo (responder una historia), sin pedir nada.
+- **Registro.** Cada noche, mensajes, minutos, media y qué has aprendido.
+
+## Lista 1 · 10 creadoras y creadores del nicho (14 dic)
+
+Sacada de webs públicas, sin entrar en Instagram (desde aquí no se puede). Los seguidores de Modash son de su lista del 9 dic de 2026, los demás no se han podido ver. **Antes de enviar:** mira sus historias de hoy y su último reel (punto 7 del Prompt 5). Si hay algo que comentar, cambia la apertura por una sobre eso. Las de abajo son la versión basada en su bio o su web.
+
+| # | @ | Nombre | Seguidores | Tipo | Qué vende (fuente) | Apertura |
+|---|---|---|---|---|---|---|
+| 1 | @nere.nereita | Nere, entrenadora online, CAFYD | 9,3k (Modash) | 1 | Planificación online personalizada (bio) | Buenas Nere, vi que haces planificación online personalizada. Cuando alguien te escribe por primera vez qué es lo que más te pide |
+| 2 | @soraya.fitness | Soraya García | 7k (Modash) | 1 | Ayuda a mujeres de más de 30 a perder grasa, «escríbeme ahora para empezar» (bio) | Hola Soraya, me gusta que te centres en mujeres de más de 30. Por qué elegiste ese público en concreto |
+| 3 | @keyman_mc | Enrique Muñoz | 10,1k (Modash) | 1 | Entrenador personal online, #Rutinasonline (bio) | Buenas Enrique, vi lo de las rutinas online. Llevas mucho solo en online o vienes del presencial |
+| 4 | @listraining | Liset Ávila | no aparece | 1 | Online y presencial. Asesoría online 199,95 €, clases sueltas y bonos (avilafitnessclub.com). Tiene YouTube | Hola Liset, vi que entrenas online con chicas de otras ciudades. Se enganchan igual que en presencial o te cuesta más |
+| 5 | @fitclub_fuerzafemenina | Julia Sánchez «Juli», entrenadora y dietista-nutricionista | no aparece | 2 | Asesorías de entreno y nutrición, app con más de 50 planes, canal de WhatsApp (fitclubfuerzafemenina.com) | Buenas Juli, vi que tienes la app con más de 50 planes. La montaste tú desde cero o con alguien |
+| 6 | @mivida_enforma | Yerlina Fernández | no aparece | 2 | Mujeres de más de 35, app y planes (según un listado, por comprobar) | Hola Yerlina, me gusta que hables a mujeres de más de 35. Qué es lo que más les cuesta cuando empiezan contigo |
+| 7 | @laraibarra_ | Lara Ibarra, dietista y entrenadora | no aparece | 2 | Marca mioofitness, habla de salud hormonal (Unagi Magazine, mayo 2025) | Buenas Lara, he visto que hablas bastante de salud hormonal. Es lo que más te pregunta la gente o lo elegiste tú |
+| 8 | @milamlopez | Mila M. López | no aparece | 1 | Bio «entrenadora, dietista titulada, fuerza» (según Pinterest, por comprobar) | Hola Mila, entrenadora y dietista titulada es una mezcla que se ve poco. Qué te llevó a sacarte las dos |
+| 9 | @amaya_fitness | Amaya | no aparece | 2 | Asesoría online Enforma.es (listado antiguo, comprobar que siga) | Buenas Amaya, vi lo de Enforma. Sigues llevando tú las asesorías o ya tienes equipo |
+| 10 | @pau_inspirafit | Paula Butragueño | no aparece | 2 | Método PHI con programas de embarazo, posparto y menopausia (Unagi Magazine) | Hola Paula, me llamó la atención que el método PHI tenga programa de menopausia, se habla poco de eso. Cómo surgió |
+
+- Descartar si al mirar tiene más de 100.000 seguidores, no ha publicado en 30 días o ya hay conversación previa. Las 6, 7, 9 y 10 pueden ser cuentas grandes.
+- Fuera de la lista por grandes: @thesaiyankiwi (más de 100.000 según Unagi).
+- Fuentes: modash.io (Madrid fitness, 9 dic 2026), unagimagazine.com (22 may 2025), avilafitnessclub.com y fitclubfuerzafemenina.com.
