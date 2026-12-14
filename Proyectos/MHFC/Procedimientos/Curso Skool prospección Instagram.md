@@ -1,6 +1,6 @@
 # Curso Skool · Prospección en Instagram
 
-Volver a [[Procedimientos]] · Relacionado con [[Outreach WhatsApp e Instagram]]
+Volver a [[Procedimientos]] · Texto completo en [[Curso Skool base completa]] · Relacionado con [[Outreach WhatsApp e Instagram]]
 
 Resumen de 3 clases del curso de Skool de José (14 dic). Van dirigidas a «expertos en infoproductos» que buscan creadores para monetizarlos.
 
