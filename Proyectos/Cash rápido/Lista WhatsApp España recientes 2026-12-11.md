@@ -124,7 +124,7 @@ Mismo método de 3 pasos. Sacados de Google Maps con categoría exacta, sin web,
 | 4 | CargoExpress Mudanzas | Tarragona | mudanzas | +34698719707 | Dijo que sí a la muestra (14 dic). Web en https://mhfcleads.com/cargo-express/ |
 | 5 | Instalaciones León | Tarragona | electricista | +34687502262 | Pendiente |
 | 6 | Fontanería Iturri | Pamplona | fontanería | +34624691747 | Pendiente |
-| 7 | Fontanería Rafael Molina | Toledo | fontanería | +34632456722 | Pendiente |
+| 7 | Fontanería Rafael Molina | Toledo (Cobeja) | fontanería | +34632456722 | Muestra hecha (14 dic). Web en https://mhfcleads.com/rafael-molina/ |
 | 8 | P2 Palacios y Plata Soluciones | Valladolid | fontanería | +34655263901 | Pendiente |
 | 9 | Lóstrego Electricidad | Vigo | electricista | +34611247850 | Pendiente |
 | 10 | Automoción Ciudad Real | Ciudad Real | taller mecánico | +34621209569 | Pendiente |
