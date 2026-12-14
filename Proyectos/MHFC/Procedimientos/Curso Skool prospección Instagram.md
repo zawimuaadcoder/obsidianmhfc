@@ -124,3 +124,96 @@ Tella (10 vídeos gratis con marca de agua), OBS (gratis y potente, pero más di
 - **El modelo 50/50 + upfront** es para socios de infoproductos. No cambia los precios de MHFC para negocios locales.
 - **La hoja de KPI** podría adaptarse a las listas de WhatsApp: ¿mensaje?, ¿respondió?, ¿muestra/vídeo?, ¿lo vio? y número de seguimientos.
 - **«He trabajado en lanzamientos de David Turu, Lucenator y Adrià Solà»** encaja con la línea de autoridad de la variante directa.
+
+---
+## Tercera tanda: llamada, cierre y onboarding (14 dic)
+
+### 12. Qué esperar de una primera llamada
+- **Energía.** Curiosa, profesional, ligera y tranquila. Si va desde la necesidad, el otro se cierra. Tú también estás evaluando.
+- **Mentalidad de práctica.** «Si no cierro, aprendo. Si cierro, celebro». Hacen falta 10, 20 o 30 llamadas.
+- **Si no se cierra.** Sin excusas («soy nuevo»). Cierre con altura: «Gracias por tu tiempo, si vuelves a considerarlo cuenta conmigo». Apunta qué funcionó y pide feedback.
+- **Dos tipos de llamada:**
+  - **Exploratoria.** No te conoce o viene referido sin contexto. Conversacional, una entrevista mutua. Busca una segunda llamada.
+  - **Directa a venta.** Ya pidió información o vio el Loom. Vas al punto, enseñas el sistema y cierras o abres una segunda llamada.
+
+### 13. Objetivo de la llamada con el creador
+- Es P2P: buscas un socio, no un comprador. Algunas llamadas plantan la semilla y otras la recogen. Pueden hacer falta 2 llamadas o más.
+- **Química.** Hazte estas preguntas:
+  - ¿Hablaría con esta persona todos los días?
+  - ¿Tiene compromiso o solo entusiasmo?
+  - ¿Acepta feedback?
+  - ¿Escucha?
+  - ¿Va a agarrar la pala?
+- **Si no cierras.** Deja la propuesta abierta: «No hace falta que decidas hoy, si te sigue haciendo sentido lo bajamos a tierra en otra llamada». Agenda el seguimiento.
+- **No hagas esto:**
+  - Insistir.
+  - Meterte con alguien que te genera ruido.
+  - Trabajar con quien no se compromete desde el día 1.
+
+### 14. Cuánto cobrar upfront
+Es el mismo documento que el punto 8. Ver arriba.
+
+### 15. Seguimientos
+- **Directos.** Cuando ya mandaste el Loom, hay interés o falta cuadrar la llamada. Cortos y con una sola acción: «¿al final pudiste ver el videito?», «¿te viene bien mañana o lo agendamos otro día?».
+  - **Máximo 3.** Después vuelves al modo tranquilo.
+- **Tranquilos.** En la apertura y la conexión, o cuando está tibio. Responder historias, mandar un reel o un meme, comentar una idea suya. Sin CTA.
+- **Cuántos.** Mínimo 10 seguimientos antes de quejarte, hasta que conteste o te bloquee.
+- **Para romper el patrón:** un audio, un Loom directo, una propuesta directa, ir por conocidos u otro canal (email, Facebook).
+
+### 16. Onboarding
+Es la primera reunión formal después del cierre y marca el tono del proyecto.
+1. **Roadmap punto por punto.** Despacio, preguntando «¿hasta acá bien?» después de cada parte.
+2. **Bloquear fechas en el calendario.** Inicio, grabaciones, revisiones, lanzamiento, viajes y eventos personales.
+3. **Pedir accesos (Instagram, Manychat).** Explica que así le quitas trabajo. Si no quiere, que se comprometa a ejecutar y a mandar datos. La confianza se gana.
+4. **Cierre con lo próximo.** Market research → historias → lead magnet → posible avatar.
+
+### 17. Contrato con el creador
+Es un diseño de Canva. Desde aquí no se puede abrir (Canva pide navegador). Falta que José lo exporte a PDF.
+
+### 18. Cómo usar el framework de venta
+Es un mapa, no un guion: dilo con tus palabras. Tiene 15 etapas:
+1. Presentación y conexión.
+2. Marcar el objetivo de la llamada.
+3. Motivación y descubrimiento («cuéntame más»). Habla él.
+4. Calificación y dolor.
+5. Objetivos (cuánto genera hoy y cuánto quiere en 6 meses).
+6. Tomar el control: repetir dónde está y adónde quiere ir para que vea el hueco.
+7. Resumen y compromiso emocional.
+8. Pedir permiso para el pitch.
+9. Presentar con un soporte visual (Miro, Notion, Canva).
+10. Pitch. Su único trabajo es crear contenido.
+11. «¿Qué dudas tienes?»
+12. Confianza del 1 al 10 en el proceso y en ti. Hay que llegar a 9 o 10.
+13. Precio y silencio.
+14. Objeciones y negociación entre upfront y porcentaje.
+15. Cierre: contrato, pago y agendar el onboarding. Que no quede en «lo pienso».
+
+### 19. Framework de venta (el guion)
+- **Preguntas clave:**
+  - «¿Por qué tomaste la llamada, más allá de que te invitamos?»
+  - «¿De qué forma tu contenido hace dinero hoy?»
+  - «¿Tienes una forma controlable, sostenible y escalable de convertir tu audiencia en dinero?»
+  - «¿Cuánto generas hoy?» Sin una cifra no se avanza.
+  - «¿Cuánto quieres generar en 6 meses y por qué?» Trabajar la visualización.
+- **«¿Qué te falta para lograrlo?»** Busca una de estas 3 respuestas: no puedo solo, lo quiero rápido, o quiero que me guíe alguien que ya lo hizo.
+- **Resumen.** «Hoy haces X, generas X y quieres X, pero te frena Y. ¿Es eso o falta algo?» Luego «¿cuándo lo quieres solucionar?» y «¿cuánto de comprometido estás?».
+- **Pitch.** Plan de 3 meses:
+  - Preguntar a la audiencia qué quiere comprar.
+  - Sistema de ventas (pagos, equipo y legal).
+  - Servicio que funcione.
+  - Su único foco es el contenido.
+- **Confianza.** Del 1 al 10, en el proceso y en ti. Si no es 10, «¿qué faltaría?». Luego «¿lo último que faltaría es el precio?».
+- **Precio.** Ancla de 4.000 $ + 60 % («o 1.000 $ por cada 100k seguidores») e «incentivo si decides en la llamada» (unos 30 % del inicial y 50/50). Después, silencio total.
+- **Negociación.** Si bajas una cosa, subes la otra. Ejemplos: 3.000 $ con 50/50, 1.000 $ con 50/50, 1.500 $ con 60/40, o 33/66. El upfront cubre la implementación.
+- **Próximos pasos.** Contrato, pago inicial y onboarding.
+
+### Qué aplicar en MHFC (tercera tanda)
+- **El framework sirve para las llamadas con negocios locales.** Por ejemplo, Services Energía 365 o USFARPOWER si piden llamada. Las preguntas cambian:
+  - «¿Cuántos presupuestos pedís al mes?»
+  - «¿Cuántas instalaciones hacéis?»
+  - «¿Cuántas queréis en 6 meses?»
+  - «¿Qué os falta?»
+  - Luego el resumen, la confianza del 1 al 10 y el precio.
+- **Seguimientos.** Máximo 3 directos después de mandar el vídeo, y luego modo tranquilo. Encaja con [[Seguimiento de leads]].
+- **Onboarding para clientes de MHFC.** Roadmap (mes 1 montaje, mes 2 campañas), fechas de grabación y accesos a Meta, dominio y web. Ya aparece en la diapo del calendario.
+- **Ojo.** El ancla «di algo exagerado» y el «descuento si decides en la llamada» chocan con la regla de no inventar precios ni condiciones. En MHFC el precio que se dice es el real.
