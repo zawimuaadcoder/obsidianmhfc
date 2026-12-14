@@ -7,4 +7,4 @@ Volver a [[MHFC]]
 - [[Seguimiento de leads]]: cadencia WhatsApp y email
 - [[Cold email a clínicas]]: secuencia de 2 emails
 - [[Outreach WhatsApp e Instagram]]: con la extensión de Claude en Brave
-- [[Curso Skool prospección Instagram]]: resumen de 3 clases (perfil, rutina de 3 min, Bots vs Goats)
+- [[Curso Skool prospección Instagram]]: resumen del curso (perfil, rutina de 3 min, Bots vs Goats, estructura de chat, Looms, upfront, prospección directa)

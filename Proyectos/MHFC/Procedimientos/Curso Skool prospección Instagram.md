@@ -48,3 +48,79 @@ Resumen de 3 clases del curso de Skool de José (14 dic). Van dirigidas a «expe
 - Antes de cada DM a creadores (cuenta personal, tipo Jaume): historias de hoy, último reel y bio, y una pregunta sobre algo concreto que hayan subido.
 - Medir la media de minutos por mensaje en las tandas de Instagram.
 - Revisar la cuenta personal con la lista del punto 1: foto, bio sin venta, seguidos por debajo de seguidores y verificado.
+
+---
+## Segunda tanda (8 documentos de Google, 14 dic)
+
+### 4. Estructura de chats
+Es un modelo mental, no frases para copiar. El chat tiene 5 bloques: **Apertura → Conexión → Redirección → Loom → Call**.
+- **Apertura.** Solo busca una respuesta. Parte de algo que viste en su perfil o en una historia y suena natural, como en un café. Mal: «¿hace cuánto entrenas?», «¿tienes algún curso?», mandar un vídeo de primeras.
+- **Conexión.** Haz preguntas que de verdad quieras saber, comenta lo que te llamó la atención y demuestra que has leído lo que te dijo. Sin conexión, el Loom suena forzado.
+- **Redirección.** Una sola pregunta, desde una de estas tres puertas:
+  - **Oportunidad.** «¿Nunca has pensado en crear una mentoría sobre X?»
+  - **Problema.** «Dijiste que te llegan mensajes pero no los conviertes, tengo un vídeo que te puede ayudar»
+  - **Aporte de valor.** «Tengo un videito para lo del link en la bio, ¿te lo mando?»
+  - Nunca mandes un Loom que no te hayan pedido.
+- **Loom.** Tanto valor que se sienta tonto por no preguntarte por tus servicios.
+- **Call.** La consecuencia lógica si el Loom ha gustado.
+
+### 5. Cómo deben verse tus Looms
+- **Estética.** Buena luz, audio limpio, verte caro. Nada de camiseta de tirantes, desorden ni armario de fondo. La presentación (Miro, Canva o pizarra) tiene que verse profesional.
+- **Formato, como un reel:**
+  - **Hook.** Corto, con el beneficio explícito dicho y escrito.
+  - **Desarrollo.**
+    - Si vienes por aporte de valor: aportas y luego pasas a la oportunidad.
+    - Si vienes por oportunidad: vendes el QUÉ (infoproducto, lanzamiento y evergreen) y le enseñas cómo podría hacerlo él.
+    - Si te lo han pedido («¿qué me ofreces?»): lo mismo, pero acabas en tu servicio. Solo en este caso.
+  - **CTA.** Una sola acción: «si quieres profundizar, agendamos una llamada de 15 min y te lo explico».
+- **Duración.** Entre 2:30 y 12–13 min.
+- **Pro tip.** Súbelo a YouTube con una miniatura cuidada.
+
+### 6. Alternativas a Loom
+Tella (10 vídeos gratis con marca de agua), OBS (gratis y potente, pero más difícil), Screenity (extensión de Chrome, gratis, sin nube), Veed.io (con marca de agua), Clipchamp (viene con Windows 11) y Vidyard (25 vídeos gratis).
+
+### 7. Crea tu estructura de conversación
+- Sirve para no improvisar: te da confianza, agilidad y control para medir.
+- **Tiene que ser tuya.** Tu forma de hablar y el tono de tu nicho (a un empresario no le escribes como a un colega).
+- **Flexible.** Si una apertura funciona, la sigues usando. Si no, la cambias. Si un CTA trae llamadas, lo duplicas.
+- **Validación.** Escribe la estructura (apertura, conexión, redirección y CTA), úsala en 10 chats y apunta cuántos responden, dónde se frenan y cuántos llegan a Loom o llamada. Ajusta y repite.
+
+### 8. Mentalidad para empezar a prospectar (incluye cuánto cobrar upfront)
+- **Upfront.** Cóbralo siempre. El compromiso viene con el dinero y hay costes desde el día 1: Manychat unos 30 $, Skool 99 $, Vimeo 15 $, GHL 99 $, además de setter, closer y diseño.
+  - Esquemas: 50/50 con 1.000 $, 40/60 con 1.000–3.000 $ o 30/70 con más de 3.000 $. Depende de tu experiencia y de lo que facture el creador (si hace 1–2k al mes, no le pidas más de 3k).
+- **Abundancia.** Unos 200 millones de creadores y unos 2.000 expertos. Ellos te necesitan a ti.
+- **Estándares.** No te conformes con cuentas de 5 a 20 mil seguidores. Ve también a por las grandes.
+- **Creencias limitantes:**
+  - «Ya tiene curso»: mejor, ya sabe que su conocimiento vale dinero. Solo el 5 % factura más de 3.000 $, y si depende del 1 a 1 le falta tiempo.
+  - «Ya tiene equipo»: ya paga por tener menos resultados.
+  - «¿Y si sale mal el lanzamiento?»: hoy no tienes ese problema.
+- **El volumen consciente niega la suerte.** Con 1.000 mensajes, cerrar es inevitable.
+
+### 9. KPI de creadores (hoja de cálculo)
+- Plantilla de seguimiento con una pestaña por nicho (en el ejemplo, IA y manicura).
+- Columnas: nombre, YouTube, IG, mail, ¿mensaje?, ¿mail?, ¿Loom?, ¿respondió?, ¿vio el Loom? y número de seguimientos.
+
+### 10. Tipos de Loom según el creador (Loom en frío)
+- **Infoproductor con menos de 30k/mes.** Ya tiene mentoría o high ticket y lanza, pero no se estabiliza. Estructura: hook, tu autoridad, caso de éxito del nicho, por qué necesita un embudo evergreen y cómo, y CTA a llamada.
+- **Coach con 0–5k (empezando).** Tiene un ebook o hace 1 a 1, pero no tiene una oferta validada. Estructura: hook, autoridad, caso del nicho, cómo despegar (lanzamiento, market research) y CTA a un segundo vídeo o a llamada.
+- **Infoproductor con más de 30k.** No se recomienda salvo que tengas mucha autoridad o vayas referido. Si vas, Loom hiperpersonalizado que desmonte su embudo y señale mejoras muy concretas.
+
+### 11. Estrategia de prospección directa
+- **Cuándo.** Si ya tienes resultados (lanzamientos o evergreen), autoridad, y quieres delegar la prospección.
+- **Por email:**
+  - Herramientas: Mailsuite (saber si lo abre) y CloudHQ (YouTube incrustado en Gmail). Busca el correo del creador donde sea.
+  - Te saltas la conexión y ofreces directamente, con una miniatura «clickbait».
+  - Asuntos: «Propuesta laboral “marca famosa del nicho”», «Problema con inicio de sesión en tu web», «Nombre, tengo una propuesta laboral para ti».
+  - Adáptalo a su nivel de consciencia y dale lo que quiere oír. No le digas que lo hace mal.
+  - Seguimientos hasta que conteste o te bloquee: reenviar con otro asunto o responder al mismo hilo.
+- **Por Instagram, dos variantes (prueba 20 y 20):**
+  - **Directa.** Presentación exprés, nombres de clientes, resultado («hasta 30.000 $ mensuales»), «veo potencial y puntos de mejora» y enlace al vídeo.
+  - **Mini conexión + directo.** Respondes a una historia o un reel. Cuando contesta, das las gracias, nombras a tus clientes, le dices que le ves potencial y le mandas el vídeo personalizado.
+- **Ojo para MHFC.** El asunto «Problema con inicio de sesión en tu web» es engañoso. No usarlo.
+
+### Qué aplicar en MHFC (segunda tanda)
+- **Los 5 bloques** (apertura, conexión, redirección, Loom y llamada) para los DMs a creadores de la cuenta personal. Con Jaume ya se hizo así: «claro cuéntame» y luego la presentación.
+- **Los vídeos de propuesta** ya siguen hook, desarrollo y CTA. Falta revisar que el CTA sea uno solo y la duración (los nuestros duran 2:40–3:30, dentro del rango).
+- **El modelo 50/50 + upfront** es para socios de infoproductos. No cambia los precios de MHFC para negocios locales.
+- **La hoja de KPI** podría adaptarse a las listas de WhatsApp: ¿mensaje?, ¿respondió?, ¿muestra/vídeo?, ¿lo vio? y número de seguimientos.
+- **«He trabajado en lanzamientos de David Turu, Lucenator y Adrià Solà»** encaja con la línea de autoridad de la variante directa.
