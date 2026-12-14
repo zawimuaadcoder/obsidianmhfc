@@ -121,7 +121,7 @@ Mismo método de 3 pasos. Sacados de Google Maps con categoría exacta, sin web,
 | 1 | Fontanería Álvarez | Granada | fontanería | +34615971908 | Pendiente |
 | 2 | Instalaciones eléctricas R&M | Cáceres | electricista | +34633070621 | Pendiente |
 | 3 | Taller GSR Electromecánica | Alicante | taller mecánico | +34624105363 | Pendiente |
-| 4 | CargoExpress Mudanzas | Tarragona | mudanzas | +34698719707 | Pendiente |
+| 4 | CargoExpress Mudanzas | Tarragona | mudanzas | +34698719707 | Dijo que sí a la muestra (14 dic). Web en https://mhfcleads.com/cargo-express/ |
 | 5 | Instalaciones León | Tarragona | electricista | +34687502262 | Pendiente |
 | 6 | Fontanería Iturri | Pamplona | fontanería | +34624691747 | Pendiente |
 | 7 | Fontanería Rafael Molina | Toledo | fontanería | +34632456722 | Pendiente |
