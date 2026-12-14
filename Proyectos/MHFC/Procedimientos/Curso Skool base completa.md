@@ -161,11 +161,11 @@ nada va a crecer tanto, como si te gusta lo que haces…
 
 ## 2. Cómo buscar nichos y creadores
 
-> [!note] José pasó el mismo enlace que «Nicho». Falta el documento correcto.
+> [!note] En Skool, esta clase usa el mismo documento que «Nicho y cómo escoger el correcto» (clase 1). No hay texto aparte: el contenido es el de la clase 1 y el resto va en el vídeo.
 
 ## 3. Tipos de creadores y cómo encararlos
 
-> [!note] El documento solo trae la introducción y el logo. El resto estará en el vídeo de Skool o en otra pestaña.
+> [!note] El documento es así, solo con la introducción (José lo confirma). El resto va en el vídeo de Skool. Para los tipos de creador ver también la clase 13, «Tipos de Loom según creadores».
 
 Tipos de Creadores y Cómo Encararlos
 
@@ -1677,7 +1677,7 @@ Market Research → Historias → Lead magnet→ Posible Avatar
 
 ## 20. Cómo hacer un contrato con el creador
 
-> [!note] Está en Canva y no se puede abrir desde aquí. Falta que José lo exporte a PDF.
+> [!note] Está en Canva. José dice que se ignore.
 
 ## 21. Cómo usar el framework de venta
 

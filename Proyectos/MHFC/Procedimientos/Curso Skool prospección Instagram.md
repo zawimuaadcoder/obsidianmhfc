@@ -26,10 +26,10 @@ Resumen de 3 clases del curso de Skool de José (14 dic). Van dirigidas a «expe
     - Elige desde ti, no comparándote. Mejor pequeño y auténtico que grande y sin alma.
 
 ### Cómo buscar nichos y creadores
-José pasó el mismo enlace que el de nicho. Falta el documento correcto.
+Usa el mismo documento que la clase de nicho (José lo ha confirmado). No hay texto aparte.
 
 ### Tipos de creadores y cómo encararlos
-- El documento solo trae la introducción y el logo. El resto estará en el vídeo de Skool o en otra pestaña.
+- El documento solo trae la introducción (José dice que es así). El resto va en el vídeo.
 - **La introducción.** No todos los creadores son iguales: coach, influencer e infoproductor cambian en cabeza, audiencia y forma de hacer negocio. Hay que adaptar el mensaje, el valor que ofreces y la forma de prospectar y cerrar.
 - **Ver también el punto 10 (tipos de Loom):**
   - Infoproductor con menos de 30k.
@@ -205,7 +205,7 @@ Es la primera reunión formal después del cierre y marca el tono del proyecto.
 4. **Cierre con lo próximo.** Market research → historias → lead magnet → posible avatar.
 
 ### 17. Contrato con el creador
-Es un diseño de Canva. Desde aquí no se puede abrir (Canva pide navegador). Falta que José lo exporte a PDF.
+Es un diseño de Canva. José dice que se ignore.
 
 ### 18. Cómo usar el framework de venta
 Es un mapa, no un guion: dilo con tus palabras. Tiene 15 etapas:
