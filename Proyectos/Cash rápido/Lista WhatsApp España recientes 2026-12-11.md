@@ -31,7 +31,7 @@ Con web reciente. Fórmulas CA (pregunta cómo les llegan los clientes) y CB (of
 
 | nº | Negocio | Ciudad | Sector | Móvil | Reciente | Fórmula | Estado |
 |---|---|---|---|---|---|---|---|
-| 1 | USFARPOWER | Madrid | placas solares | 722 71 30 57 | Dominio registrado en marzo de 2026 | CA | piden propuesta y sistema por WhatsApp para estudiarlo con el equipo. PDF hecho (`/home/user/entregas/usfarpower`) |
+| 1 | USFARPOWER | Madrid | placas solares | 722 71 30 57 | Dominio registrado en marzo de 2026 | CA | piden propuesta y sistema por WhatsApp para estudiarlo con el equipo. PDF hecho. 14 dic, vídeo con precio (2.400 € de montaje y 600 €/mes desde el mes 3) en `/home/user/entregas/usfarpower`. Pendiente enviar |
 | 2 | Reformas Integrales Saad | Valladolid | reformas | 631 64 87 23 | Dominio registrado en octubre de 2026 | CB | «Hola si» a contarle cómo lo haríamos. PDF hecho (`/home/user/entregas/saad`) |
 | 3 | Red Volt | Granada | entrenamiento personal | 639 08 17 05 | Dominio registrado en julio de 2026 | CA | pendiente |
 | 4 | Núcleo Fit 360 | Granada | entrenamiento personal | 639 15 40 67 | Dominio registrado en diciembre de 2025 | CB | pendiente |
