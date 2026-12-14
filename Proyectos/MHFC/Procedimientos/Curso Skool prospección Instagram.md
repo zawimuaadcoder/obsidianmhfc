@@ -4,6 +4,43 @@ Volver a [[Procedimientos]] · Relacionado con [[Outreach WhatsApp e Instagram]]
 
 Resumen de 3 clases del curso de Skool de José (14 dic). Van dirigidas a «expertos en infoproductos» que buscan creadores para monetizarlos.
 
+
+## 0. Antes de prospectar: nicho y tipos de creador (primeras clases, 14 dic)
+
+### Nicho y cómo escoger el correcto
+- **Qué es.** El nicho es el segmento al que te diriges. Sirve para entender a quién le hablas, qué le duele y qué quiere. Sin nicho eres «un barco que va a todos los puertos».
+- **Qué te da.** Claridad, menos desgaste (una sola forma de hablar, negociar y prospectar) y conexión real si te gusta el tema.
+- **Marco PDH (Pasión, Dinero, Habilidad).** El nicho ideal está donde se cruzan las tres:
+  - ¿Podrías hablar horas del tema?
+  - ¿Hay gente que paga por resolver ahí un problema?
+  - ¿Qué sabes aportar?
+- **Conectarlo con dinero, salud o relaciones.** Aunque el nicho no sea de dinero, la oferta tiene que tocar uno de esos temas. Ejemplos: barberías con «facturar +3.000 $ con el método PRO Barber», fotografía de viajes con «2.000 $ al mes viajando».
+- **Error 1: no validar que la gente pague.** Busca si hay cursos en Google, Hotmart o Skool, si hay competencia que monetiza y si ese público compra o lo consume todo gratis.
+  - Mal: lecturas de fantasía personalizadas.
+  - Bien: ayudar a escritores de fantasía a autopublicar en Amazon y ganar +1.000 $.
+- **Error 2: ser demasiado genérico.** Fitness, espiritualidad o finanzas son demasiado amplios. Mejor «entrenadores que trabajan con mujeres», «coaches holísticos de pareja» o «inversiones para jubilados». El creador no tiene que estar ya anichado, eso se trabaja como socio.
+- **Error 3: elegir un nicho porque está de moda.** Sin conexión, el mensaje suena forzado, no entiendes al cliente y te quemas.
+  - Tres comprobaciones:
+    - ¿Te ves hablando de esto dentro de 1 año?
+    - Habla con gente del nicho: ¿te emociona o te cuesta?
+    - Elige desde ti, no comparándote. Mejor pequeño y auténtico que grande y sin alma.
+
+### Cómo buscar nichos y creadores
+José pasó el mismo enlace que el de nicho. Falta el documento correcto.
+
+### Tipos de creadores y cómo encararlos
+- El documento solo trae la introducción y el logo. El resto estará en el vídeo de Skool o en otra pestaña.
+- **La introducción.** No todos los creadores son iguales: coach, influencer e infoproductor cambian en cabeza, audiencia y forma de hacer negocio. Hay que adaptar el mensaje, el valor que ofreces y la forma de prospectar y cerrar.
+- **Ver también el punto 10 (tipos de Loom):**
+  - Infoproductor con menos de 30k.
+  - Coach con menos de 5k.
+  - Infoproductor con más de 30k.
+
+### Qué aplicar en MHFC
+- **PDH aplicado a MHFC.** El dinero está validado en clínicas y en negocios de servicios (placas, reformas). La habilidad es anuncios, web, IA y CRM. La pasión, que decida José.
+- **Para el lado de creadores de José** (lanzamientos, tipo Jaume), elegir un subnicho concreto en vez de «desarrollo personal» en general.
+
+---
 ## 1. Tu perfil de Instagram para prospectar
 **La idea.** El perfil tiene que parecer caro, cool y cercano al nicho. No tiene que parecer de vendedor, de creador ni falso.
 
