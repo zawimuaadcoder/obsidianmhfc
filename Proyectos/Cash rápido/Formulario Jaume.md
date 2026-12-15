@@ -68,5 +68,7 @@ Formulario para @ramosjaumeroig (Jaume). Sirve para decidir qué embudo (lanzami
 Lectura: encaja social funnel con llamada (palabra clave, DM, llamada, mentoría 1 a 1), empezando con pocos clientes para sacar testimonios. Lanzamiento y evergreen más adelante. El presupuesto es el punto débil, pendiente que José decida cómo plantear su precio.
 
 ## Precio (15 dic, José)
-- Sin pago inicial, porque no tiene para invertir. 500 €/mes y un 30 % de cada venta.
+- Primera idea, descartada: sin pago inicial, 500 €/mes y un 30 % de cada venta.
+- Decisión final. Primero un lanzamiento cobrado solo a porcentaje de lo vendido, para que Jaume tenga caja (porcentaje sin fijar). Después 600 €/mes más un 30 % por cliente.
+- En el formulario no se le preguntó si quería high ticket. Eligió llamadas y mensajes y quiere más de 3.000 €/mes, lo que apunta a precio alto.
 - Mensaje redactado. Pendiente que José lo envíe.
