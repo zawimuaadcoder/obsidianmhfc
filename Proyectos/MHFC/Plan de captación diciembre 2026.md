@@ -97,3 +97,19 @@ Plantillas para MHFC (sin dos puntos ni guiones, cortas).
 - Montar la demo de WhatsApp con IA (¿GoHighLevel?).
 - Probar llamadas.
 - Precio en USD de las landings para EE. UU.
+
+## Nichos nuevos para captación (15 dic)
+Propuestos a José. Ya tocados antes: clínicas capilares y dentales, reformas, placas y aerotermia, fincas de bodas, cerramientos. Ordenados por momento del año (enero manda).
+1. **Centros de pilates reformer y entrenamiento personal.** Enero es su mejor mes. Gancho, «clase de prueba» con anuncio y WhatsApp.
+2. **Academias de oposiciones.** Las convocatorias y matrículas arrancan en enero. Alumno que paga muchos meses. Gancho, formulario que filtra por oposición y fecha.
+3. **Autoescuelas.** Picos en enero y antes del verano. Gancho, «permiso B con precio cerrado» y WhatsApp.
+4. **Construcción de piscinas.** Se contratan de enero a marzo para tenerlas en verano. Ticket muy alto. Ya hay piscinas en las listas de webs, nunca en captación.
+5. **Toldos, pérgolas y cerramientos de terraza.** Temporada de febrero a mayo. Encaja con lo hecho con Cerratek.
+6. **Escuelas infantiles privadas.** Jornadas de puertas abiertas y matrícula de febrero a abril.
+7. **Inmobiliarias, captación de propietarios que venden.** Una sola venta paga meses de servicio. Gancho, «valoración gratis de tu vivienda».
+8. **Abogados de segunda oportunidad y extranjería.** Mucha búsqueda y mucha publicidad en Meta. Gancho, «estudio gratis de tu caso».
+9. **Casas modulares y prefabricadas.** Ticket muy alto, la venta empieza con un formulario.
+10. **Residencias y ayuda a domicilio.** Las familias buscan con urgencia. Tono con mucho cuidado.
+- Canal. WhatsApp a negocios con anuncios activos en la Biblioteca de anuncios o con web mala. Email a academias, abogados e inmobiliarias.
+- Mensaje. El que funcionó el 9 dic, corto y con pregunta. Sin casos en estos sectores, no prometer cifras.
+- Pendiente que José elija 2 o 3 para la primera tanda.
