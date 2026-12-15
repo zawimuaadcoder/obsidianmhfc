@@ -451,9 +451,9 @@ Respóndeme en 5 líneas qué vendo, a quién buscas, por dónde empiezas, qué 
 
 ## Prompt 5 · Creadores según el curso de Skool (14 dic)
 
-Método de [[Curso Skool prospección Instagram]]. Un nicho por tanda (marco PDH). Mensaje de apertura estilo goat, que solo busca respuesta. Sin vender, sin vídeo y sin nombrar clientes en el primer mensaje. Para la cuenta personal (@zawimuaad). Antes de pegarlo, cambia el nicho del punto 3 si quieres otro.
+Método de [[Curso Skool prospección Instagram]]. Un nicho por tanda (marco PDH). Mensaje de apertura estilo goat, que solo busca respuesta. Sin vender, sin vídeo y sin nombrar clientes en el primer mensaje. Para la cuenta personal (@zawimuaad). Para otro nicho, escríbeselo al pegarlo (por ejemplo «nicho, finanzas personales»).
 
-
+````
 # PROSPECCIÓN EN INSTAGRAM · CREADORES (MÉTODO GOAT)
 Lee todo antes de abrir una pestaña. Al terminar haz lo del punto 12 y espera mi OK.
 
@@ -472,8 +472,9 @@ La apertura tiene un único objetivo, que me contesten. Tiene que salir de algo 
 7. Español de España. Tutea.
 
 ## 3. Nicho de esta tanda
-Entrenadoras y entrenadores online que trabajan con mujeres, en España.
-Todos en la misma tanda tienen que ser de este nicho. No mezcles.
+Si al empezar te digo un nicho, usa ese. Si no, usa este. Entrenadoras y entrenadores online que trabajan con mujeres, en España.
+Todos en la misma tanda tienen que ser del mismo nicho. No mezcles.
+Si el nicho es otro, adapta tú las búsquedas del punto 6 a ese nicho.
 
 ## 4. El perfil que SÍ me vale
 Dos tipos. Apunta cuál es cada uno.
@@ -535,7 +536,7 @@ Debajo de la tabla, una lista aparte con los de más de 100.000 seguidores.
 
 ## 12. Antes de empezar
 Respóndeme en 5 líneas qué hago, qué nicho buscas, cómo miras cada perfil, qué no puede llevar la apertura y en qué modo estás. Espera mi OK.
-
+````
 
 ### Si contestan (lo hace José, según el curso)
 - **Conexión.** Sigue su respuesta con 1 o 2 preguntas que de verdad quieras saber. Demuestra que has leído lo que te dijo.
