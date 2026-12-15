@@ -151,7 +151,7 @@ Mismo método de 3 pasos. Google Maps, 60 búsquedas (9 sectores en 12 ciudades 
 | 9 | Instalaciones Jotaerre | León | fontanería | +34717110064 | Pendiente |
 | 10 | Tu Aliado en Casa | Logroño | reformas | +34681095606 | Pendiente |
 | 11 | CH Tècnics | Girona | climatización | +34605837079 | Pendiente |
-| 12 | Pintores Cano | Gijón | pintura | +34641830646 | Respondió 15 dic. Pide ver la muestra y el precio |
+| 12 | Pintores Cano | Gijón | pintura | +34641830646 | Respondió 15 dic. Pide muestra y precio. Web hecha, https://mhfcleads.com/pintores-cano/ |
 | 13 | Jardines Lugo | Lugo | jardinería | +34670209645 | Pendiente |
 | 14 | Carpintería Ferti | León | carpintería | +34617520732 | Pendiente |
 | 15 | F&M Carpinteros | Burgos | carpintería | +34745087341 | Pendiente |
