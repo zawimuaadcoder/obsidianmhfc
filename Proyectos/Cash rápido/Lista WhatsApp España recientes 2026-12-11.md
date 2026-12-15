@@ -146,8 +146,8 @@ Mismo método de 3 pasos. Google Maps, 60 búsquedas (9 sectores en 12 ciudades 
 | 4 | Taller Tico Guardiola | Castellón | taller mecánico | +34609168269 | Pendiente |
 | 5 | Fontanería Fontlamar | Almassora | fontanería | +34615286650 | Pendiente |
 | 6 | GAMU Electricidad | Gijón | electricista | +34624805703 | Pendiente |
-| 7 | Serviagua León | León | fontanería | +34607657084 | Pendiente |
-| 8 | Electricidad Fiore 24H | Vitoria | electricista | +34611631193 | Pendiente |
+| 7 | Serviagua León | León | fontanería | +34607657084 | Web hecha (15 dic) https://mhfcleads.com/serviagua-leon/ |
+| 8 | Electricidad Fiore 24H | Vitoria | electricista | +34611631193 | Web hecha (15 dic) https://mhfcleads.com/electricidad-fiore/ |
 | 9 | Instalaciones Jotaerre | León | fontanería | +34717110064 | Pendiente |
 | 10 | Tu Aliado en Casa | Logroño | reformas | +34681095606 | Pendiente |
 | 11 | CH Tècnics | Girona | climatización | +34605837079 | Pendiente |
