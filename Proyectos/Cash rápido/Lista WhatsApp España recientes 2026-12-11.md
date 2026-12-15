@@ -133,3 +133,25 @@ Mismo método de 3 pasos. Sacados de Google Maps con categoría exacta, sin web,
 | 13 | GA Instalaciones y Mantenimientos | Lleida | climatización | +34634361708 | Pendiente |
 | 14 | Tejados y Reformas Mendoza | Pamplona | reformas | +34671392557 | Pendiente |
 | 15 | Jumicor Construcción y Reformas | Córdoba | reformas | +34653621469 | Pendiente |
+
+
+## Tanda 6 (15 dic)
+Mismo método de 3 pasos. Google Maps, 60 búsquedas (9 sectores en 12 ciudades nuevas), 2.778 resultados, 89 sin web, con móvil y ficha reciente. Elegidos 15, revisada su ficha uno a uno (sin web, teléfono y categoría). Muestras en `entregas/muestras_espana_5`. Página: https://claude.ai/artifact/Jjva3Gyaz2DXe8fjU8E8cr
+
+| # | Negocio | Ciudad | Sector | Teléfono | Estado |
+|---|---|---|---|---|---|
+| 1 | Taller Iqbal | Logroño | taller mecánico | +34602120822 | Pendiente |
+| 2 | Taller Mecánico AutoGalvez | Almería | taller mecánico | +34664802984 | Pendiente |
+| 3 | AM Instalaciones Eléctricas | Almería | electricista | +34616323367 | Pendiente |
+| 4 | Taller Tico Guardiola | Castellón | taller mecánico | +34609168269 | Pendiente |
+| 5 | Fontanería Fontlamar | Almassora | fontanería | +34615286650 | Pendiente |
+| 6 | GAMU Electricidad | Gijón | electricista | +34624805703 | Pendiente |
+| 7 | Serviagua León | León | fontanería | +34607657084 | Pendiente |
+| 8 | Electricidad Fiore 24H | Vitoria | electricista | +34611631193 | Pendiente |
+| 9 | Instalaciones Jotaerre | León | fontanería | +34717110064 | Pendiente |
+| 10 | Tu Aliado en Casa | Logroño | reformas | +34681095606 | Pendiente |
+| 11 | CH Tècnics | Girona | climatización | +34605837079 | Pendiente |
+| 12 | Pintores Cano | Gijón | pintura | +34641830646 | Pendiente |
+| 13 | Jardines Lugo | Lugo | jardinería | +34670209645 | Pendiente |
+| 14 | Carpintería Ferti | León | carpintería | +34617520732 | Pendiente |
+| 15 | F&M Carpinteros | Burgos | carpintería | +34745087341 | Pendiente |
