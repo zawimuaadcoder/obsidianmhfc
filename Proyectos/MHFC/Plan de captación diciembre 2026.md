@@ -113,3 +113,4 @@ Propuestos a José. Ya tocados antes: clínicas capilares y dentales, reformas, 
 - Canal. WhatsApp a negocios con anuncios activos en la Biblioteca de anuncios o con web mala. Email a academias, abogados e inmobiliarias.
 - Mensaje. El que funcionó el 9 dic, corto y con pregunta. Sin casos en estos sectores, no prometer cifras.
 - Pendiente que José elija 2 o 3 para la primera tanda.
+- **15 dic. Primera tanda montada** con los nichos 1, 2 y 4 (pilates y entrenamiento, oposiciones, piscinas). 45 negocios en [[Nichos enero 2026-12-15]], página de envío https://claude.ai/artifact/VWdga12LqY7PusJPCJEkvZ. Primer mensaje por WhatsApp pidiendo permiso, sin precio ni cifras. Email también para 14 academias. La Biblioteca de anuncios de Meta no se pudo revisar desde aquí, las señales son de la web. Pendiente que José envíe (4 min entre mensajes) y seguimiento día 2 y 5.
