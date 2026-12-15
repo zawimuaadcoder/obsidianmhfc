@@ -2,7 +2,7 @@
 tipo: proyecto
 estado: activo
 creado: 2026-11-29
-actualizado: 2026-11-29
+actualizado: 2026-12-15
 ---
 # Ecommerce MRR
 
@@ -49,6 +49,11 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
   - Calentar 2-3 semanas antes con contenido y lista de espera gratis.
   - TikTok Shop, más adelante (categoría restringida y sin suscripciones).
 - Primero contenido y lista de espera; la marca se monta cuando haya demanda y ~150-250 €.
+
+## Idea Ramadán (15 dic 2026)
+- José quiere un producto para público musulmán por Ramadán. Ramadán 2027: inicio previsto el 8 feb (8 o 9 según la luna); Eid al-Fitr hacia el 10 mar. Unas 7 semanas de margen.
+- Opciones propuestas: planner digital (coste 0), caja de Ramadán en preventa, suscripción de dátiles (MRR) y suplemento halal para el ayuno (difícil a tiempo: certificado halal + notificación).
+- Pendiente: que José elija si va dentro de Cellia o como marca aparte.
 
 ## Próximos pasos
 - [ ] José elige nicho (propuesta: mujer 40+; alternativas: **suplemento capilar** con clínicas de [[MHFC]], hinchazón/digestión o colágeno + vitamina C).
