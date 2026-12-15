@@ -66,3 +66,7 @@ Formulario para @ramosjaumeroig (Jaume). Sirve para decidir qué embudo (lanzami
 22 años. Dice que se dedica a «una mentoría personal» (sin aclarar si la da o la recibe). Empezó la cuenta tras un cambio personal fuerte desde feb 2026 y porque ve la autoridad en redes como negocio a largo plazo. Historias 1.000 a 3.000 vistas, sube 1 a 3 al día, le escriben cada día. Le preguntan consejos para situaciones concretas, libros y métodos. Alguna vez le han pedido algo de pago. No ha sacado nada por falta de tiempo. Quiere enseñar a reprogramar la mente y que el ego y las inseguridades no guíen tu vida. Público, hombres de 22 a 30 que se sienten absorbidos por el sistema y quieren salir del piloto automático. Ha ayudado a gente pero sin pruebas. Nunca ha vendido por internet. Más de 10 h a la semana. Quiere más de 3.000 € al mes. Se ve en llamadas y mensajes. Invertiría menos de 300 €.
 
 Lectura: encaja social funnel con llamada (palabra clave, DM, llamada, mentoría 1 a 1), empezando con pocos clientes para sacar testimonios. Lanzamiento y evergreen más adelante. El presupuesto es el punto débil, pendiente que José decida cómo plantear su precio.
+
+## Precio (15 dic, José)
+- Sin pago inicial, porque no tiene para invertir. 500 €/mes y un 30 % de cada venta.
+- Mensaje redactado. Pendiente que José lo envíe.
