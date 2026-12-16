@@ -2,7 +2,7 @@
 tipo: proyecto
 estado: activo
 creado: 2026-11-29
-actualizado: 2026-12-15
+actualizado: 2026-12-16
 ---
 # Ecommerce MRR
 
@@ -54,6 +54,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - José quiere un producto para público musulmán por Ramadán. Ramadán 2027: inicio previsto el 8 feb (8 o 9 según la luna); Eid al-Fitr hacia el 10 mar. Unas 7 semanas de margen.
 - Opciones propuestas: planner digital (coste 0), caja de Ramadán en preventa, suscripción de dátiles (MRR) y suplemento halal para el ayuno (difícil a tiempo: certificado halal + notificación).
 - Pendiente: que José elija si va dentro de Cellia o como marca aparte.
+- Gastos mínimos (16 dic): planner digital en Payhip = 0 €/mes + 5 % por venta. Caja física en Shopify = 1 $/mes 3 meses y luego ~24-36 €/mes + 2,1 % + 0,30 € por tarjeta. Autónomo: 88,64 €/mes (tarifa plana 2026). Detalle en el Diario del 16 dic.
 
 ## Próximos pasos
 - [ ] José elige nicho (propuesta: mujer 40+; alternativas: **suplemento capilar** con clínicas de [[MHFC]], hinchazón/digestión o colágeno + vitamina C).
