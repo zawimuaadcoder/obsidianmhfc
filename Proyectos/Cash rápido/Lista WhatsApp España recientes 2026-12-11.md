@@ -193,3 +193,30 @@ Mensajes. 1 «Buenas, eres el dueño de X?». 2 «Soy José, hago webs. Ya te he
 | 28 | Jardinería Sebas | Torrevieja | jardinería | +34612489392 | Pendiente |
 | 29 | JLC Pintor | Úbeda | pintura | +34609714593 | Pendiente |
 | 30 | Carpintería Metálica Marius B. | Reus | aluminio | +34663725956 | Pendiente |
+
+## Tanda 8 · Claudia, 99 € (16 dic)
+
+La manda Claudia, no José. Un solo mensaje, con pequeñas variaciones: «Hola! Soy Claudia ✨ Te hemos preparado una web de muestra para [NEGOCIO], gratis. Si te gusta son 99 € pago único y te la quedas, sin mensualidades ni nada. Te la paso y le echas un vistazo? 🥰». La captura solo cuando digan que sí. Mínimo 4 min entre mensajes. Página de envío https://claude.ai/artifact/6K7gLUZ195NjX97bCBTkB1. Muestras en `/home/user/entregas/muestras_espana_8`.
+
+| # | Negocio | Ciudad | Sector | Teléfono | Estado |
+|---|---|---|---|---|---|
+| 1 | ElectroBañuls | Alcoy | electricista | +34601281313 | Pendiente |
+| 2 | Joel Express | Alcoy | mudanzas | +34614623131 | Pendiente |
+| 3 | Fontanería Vegas Altas | Don Benito | fontanería | +34611847072 | Pendiente |
+| 4 | Frío y Calor | Don Benito | aire acondicionado | +34617858513 | Pendiente |
+| 5 | Aluminios Domínguez Vera | Estepona | aluminio | +34657911357 | Pendiente |
+| 6 | Mudanzas Lemón | Estepona | mudanzas | +34632535535 | Pendiente |
+| 7 | Antonio López Rosique | Vélez-Málaga | electricista | +34643738143 | Pendiente |
+| 8 | NitaPint | Tudela | pintor | +34641081702 | Pendiente |
+| 9 | JM Construcciones y Reformas | Aranjuez | reformas | +34641760972 | Pendiente |
+| 10 | Electricidad del Sur | Aranjuez | electricista | +34666044103 | Pendiente |
+| 11 | Aluminios Ancar | Granollers | aluminio | +34650905491 | Pendiente |
+| 12 | Aaron Calero | Villena | fontanería | +34666143858 | Pendiente |
+| 13 | Sellam Construcciones y Reformas | Villena | reformas | +34687750587 | Pendiente |
+| 14 | Valentín Zamora Pinturas | Puertollano | pintor | +34629029376 | Pendiente |
+| 15 | Carpintería Hermanos Serruche | Antequera | carpintería | +34657349891 | Pendiente |
+| 16 | G&P Automoción | Antequera | taller | +34637325802 | Pendiente |
+| 17 | Talleres Girón | Utrera | taller | +34665694406 | Pendiente |
+| 18 | Reformas 40 | Miranda de Ebro | reformas | +34643233131 | Pendiente |
+| 19 | Qercus Jardinería | Miranda de Ebro | jardinería | +34631930988 | Pendiente |
+| 20 | Reformas e Instalaciones Lois | Sagunto | aire acondicionado | +34624853959 | Pendiente |
