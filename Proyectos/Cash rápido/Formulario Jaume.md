@@ -72,3 +72,11 @@ Lectura: encaja social funnel con llamada (palabra clave, DM, llamada, mentoría
 - Decisión final. Primero un lanzamiento cobrado solo a porcentaje de lo vendido, para que Jaume tenga caja (porcentaje sin fijar). Después 600 €/mes más un 30 % por cliente.
 - En el formulario no se le preguntó si quería high ticket. Eligió llamadas y mensajes y quiere más de 3.000 €/mes, lo que apunta a precio alto.
 - Mensaje redactado. Pendiente que José lo envíe.
+
+## Audio de Jaume (16 dic, 2 min)
+- No quiere un curso grabado por ahora. Cree que no es el paso lógico para su marca y que lo hará más adelante.
+- Ve la comunidad tipo Skool o membresía barata como el mismo modelo que el curso grabado.
+- Quiere vender ya un programa high ticket, una mentoría individual o programa de coaching. Un par de seguidores se lo han pedido.
+- Después, entrar con algún infoproducto pequeño. Está desarrollando apps y algún programa o reto. Quiere montar el embudo con infoproductos gratis arriba que lleven a uno de pago.
+- Pregunta a José cómo lleva el tema de la IA. Está abierto a recomendaciones.
+- Lectura. Coincide con lo que salió del formulario (llamadas, mentoría 1 a 1, testimonios primero). Respuesta propuesta a José: darle la razón, mentoría primero, lead magnet o reto gratis que lleve a la llamada, y proponer llamada. Pendiente que José la envíe.
