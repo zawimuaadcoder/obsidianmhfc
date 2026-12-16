@@ -167,7 +167,7 @@ Mensajes. 1 «Buenas, eres el dueño de X?». 2 «Soy José, hago webs. Ya te he
 | 2 | GK Auto | Manresa | taller | +34641734715 | Pendiente |
 | 3 | Talleres Valiente | Cuenca | taller | +34649239391 | Pendiente |
 | 4 | Fontanería Iglesias Vaquero | A Coruña | fontanería | +34623219536 | Pendiente |
-| 5 | García Motor | Cuenca | taller | +34600043367 | Pendiente |
+| 5 | García Motor | Cuenca | taller | +34600043367 | Respondió 16 dic. Pidió la muestra. Web hecha, https://mhfcleads.com/garcia-motor/ |
 | 6 | Fontanería y Climatización Rodríguez Vilches | Teruel | fontanería | +34610029644 | Pendiente |
 | 7 | Solano Electricidad | Melide | electricista | +34633447615 | Pendiente |
 | 8 | Fontanería Jiménez Chica | Motril | fontanería | +34650776161 | Pendiente |
