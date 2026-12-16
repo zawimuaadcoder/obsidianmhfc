@@ -180,7 +180,7 @@ Mensajes. 1 «Buenas, eres el dueño de X?». 2 «Soy José, hago webs. Ya te he
 | 15 | Instalaciones DP | Mataró | electricista | +34644063249 | Pendiente |
 | 16 | Electricidad El Khayari | Orihuela | electricista | +34633292975 | Pendiente |
 | 17 | Mudanzas Agustín | Benidorm | mudanzas | +34642700534 | Pendiente |
-| 18 | Mudanzas Vargas | Getafe | mudanzas | +34631314782 | Pendiente |
+| 18 | Mudanzas Vargas | Getafe | mudanzas | +34631314782 | Respondió 16 dic («si dime» y «Ok» a la muestra). Web hecha, https://mhfcleads.com/mudanzas-vargas/ |
 | 19 | Jorge Reformas Pladur | Ponferrada | reformas | +34696945367 | Pendiente |
 | 20 | Reformas Claudio | Ponferrada | reformas | +34615580425 | Pendiente |
 | 21 | García-Parrado | Leganés | pintura | +34629228629 | Pendiente |
