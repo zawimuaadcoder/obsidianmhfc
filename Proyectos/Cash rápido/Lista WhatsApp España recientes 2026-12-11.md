@@ -207,7 +207,7 @@ La manda Claudia, no José. Un solo mensaje, con pequeñas variaciones: «Hola! 
 | 5 | Aluminios Domínguez Vera | Estepona | aluminio | +34657911357 | Pendiente |
 | 6 | Mudanzas Lemón | Estepona | mudanzas | +34632535535 | Pendiente |
 | 7 | Antonio López Rosique | Vélez-Málaga | electricista | +34643738143 | Pendiente |
-| 8 | NitaPint | Tudela | pintor | +34641081702 | Pendiente |
+| 8 | NitaPint | Tudela | pintor | +34641081702 | Respondió 16 dic («Vale»). Web hecha, https://mhfcleads.com/nitapint/ |
 | 9 | JM Construcciones y Reformas | Aranjuez | reformas | +34641760972 | Pendiente |
 | 10 | Electricidad del Sur | Aranjuez | electricista | +34666044103 | Pendiente |
 | 11 | Aluminios Ancar | Granollers | aluminio | +34650905491 | Pendiente |
