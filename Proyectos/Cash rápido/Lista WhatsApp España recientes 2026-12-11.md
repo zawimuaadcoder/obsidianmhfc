@@ -189,7 +189,7 @@ Mensajes. 1 «Buenas, eres el dueño de X?». 2 «Soy José, hago webs. Ya te he
 | 24 | Carpintería Montajes en Madera Ávila | Ávila | carpintería | +34657670598 | Pendiente |
 | 25 | Cid Motor | Ferrol | taller | +34657406623 | Pendiente |
 | 26 | Jardinería Jotargon | Móstoles | jardinería | +34690679695 | Pendiente |
-| 27 | Mantenimiento Rodri | Torrevieja | jardinería | +34614097243 | Pendiente |
+| 27 | Mantenimiento Rodri | Torrevieja | jardinería | +34614097243 | Respondió 16 dic. Pidió la muestra. Web hecha, https://mhfcleads.com/mantenimiento-rodri/ |
 | 28 | Jardinería Sebas | Torrevieja | jardinería | +34612489392 | Pendiente |
 | 29 | JLC Pintor | Úbeda | pintura | +34609714593 | Pendiente |
 | 30 | Carpintería Metálica Marius B. | Reus | aluminio | +34663725956 | Pendiente |
