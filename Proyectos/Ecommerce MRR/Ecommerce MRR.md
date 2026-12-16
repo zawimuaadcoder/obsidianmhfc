@@ -55,6 +55,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Opciones propuestas: planner digital (coste 0), caja de Ramadán en preventa, suscripción de dátiles (MRR) y suplemento halal para el ayuno (difícil a tiempo: certificado halal + notificación).
 - Pendiente: que José elija si va dentro de Cellia o como marca aparte.
 - Gastos mínimos (16 dic): planner digital en Payhip = 0 €/mes + 5 % por venta. Caja física en Shopify = 1 $/mes 3 meses y luego ~24-36 €/mes + 2,1 % + 0,30 € por tarjeta. Autónomo: 88,64 €/mes (tarifa plana 2026). Detalle en el Diario del 16 dic.
+- Electrolitos con Suplify (16 dic): ~130 €/mes los 3 primeros meses (Shopify 1 $ + Suplify 39,99 $ + autónomo 88,64 €) y ~155-165 €/mes después. Aparte: tasa de notificación, muestra, producto y envío por pedido. Falta confirmar que Suplify tenga electrolitos y pedirle los precios.
 
 ## Próximos pasos
 - [ ] José elige nicho (propuesta: mujer 40+; alternativas: **suplemento capilar** con clínicas de [[MHFC]], hinchazón/digestión o colágeno + vitamina C).
