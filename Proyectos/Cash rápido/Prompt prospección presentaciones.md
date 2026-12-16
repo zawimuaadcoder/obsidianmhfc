@@ -572,39 +572,64 @@ Sacada de webs públicas, sin entrar en Instagram (desde aquí no se puede). Los
 
 ---
 
-## Prompt 6 · Alumnos de academias que ya enseñan (16 dic)
+## Prompt 6 · Infoproductores que enseñan una habilidad (16 dic)
 
-Idea de José. Las academias grandes que forman en una habilidad (closers, setters, trafficker…) sirven de mapa para encontrar a sus alumnos que empiezan a enseñarla. Son infoproductores nuevos. Método del [[Curso Skool prospección Instagram]], apertura goat, cuenta personal. El informe sale con un formato fijo (parte 4 «@usuario | mensaje») para montar después la página de envío. «paulatier» no se encontró en Google, así que el prompt le pide que la busque y diga cuál es. Las academias semilla salen de una búsqueda web y están por comprobar.
+Idea de José. Buscar infoproductores en el mundo de las habilidades para ganar dinero (closers y setters por defecto). Fundadores de academias (como la de Paula), mentores, alumnos que enseñan, profesionales con contenido educativo, formadores y academias pequeñas. Doce vías de búsqueda (Instagram, Biblioteca de anuncios, Hotmart, Skool, Google, YouTube y cuentas sugeridas) y los consejos del [[Curso Skool prospección Instagram]] (bot o goat, 3 min, errores, creencias, tipos de creador, nicho validado, medir). El informe sale con formato fijo (parte 4 «@usuario | mensaje») para montar después la página de envío. «paulatier» no aparece en Google, así que se le pide que la busque. Las academias de partida salen de una búsqueda web y están por comprobar.
 
 ````
-# PROSPECCIÓN EN INSTAGRAM · ALUMNOS DE ACADEMIAS QUE YA ENSEÑAN LO QUE APRENDIERON
+# PROSPECCIÓN EN INSTAGRAM · INFOPRODUCTORES QUE ENSEÑAN UNA HABILIDAD (ACADEMIAS, MENTORES Y FORMADORES)
 
 Eres mi nuevo ayudante de prospección. No sabes nada de mi negocio ni de este sector, y está bien. Aquí tienes todo lo que necesitas. Lee el prompt entero, de arriba abajo, antes de abrir una sola pestaña. Si algo no lo entiendes, pregúntamelo antes de empezar, no supongas.
-Al terminar de leer haz lo del punto 15 y espera mi OK.
+Al terminar de leer haz lo del punto 17 y espera mi OK.
 
 ## 1. Quién soy y qué vendo (para que entiendas el porqué de todo)
-Soy José. Ayudo a creadores, coaches y formadores a convertir lo que saben en ingresos con un producto propio (curso, mentoría, comunidad o programa) y una forma de venderlo (lanzamiento, embudo por historias o venta continua, que llamamos evergreen).
+Soy José. Ayudo a creadores, coaches y formadores a convertir lo que saben en ingresos con un producto propio (curso, mentoría, comunidad o programa) y una forma estable de venderlo (lanzamiento, embudo por historias o venta continua, que llamamos evergreen). Trabajo como socio, con una parte fija y un porcentaje.
+He trabajado en lanzamientos de David Turu, Lucenator y Adrià Solà. Esto NO se dice en el primer mensaje, es para que sepas con quién vas a hablar.
 No vendo en el primer mensaje. Una conversación conmigo tiene 5 pasos. Apertura, conexión, redirección, vídeo y llamada. Tú SOLO preparas la apertura. El resto lo hago yo.
 La apertura tiene un único objetivo, que la persona me conteste. Nada más.
 
-## 2. La idea de esta búsqueda (léela dos veces)
-Hay academias grandes que enseñan una habilidad para ganar dinero. Por ejemplo, ser closer de ventas (la persona que cierra la venta por llamada), setter (la que agenda esas llamadas por mensaje), trafficker (anuncios), copywriter, community manager, editor de vídeo o asistente virtual.
-Estas academias tienen cientos o miles de alumnos. Muchos alumnos, cuando ya dominan la habilidad, empiezan a ENSEÑARLA ellos. Abren una mentoría, un curso, una comunidad o una formación propia, por ejemplo «te enseño a ser closer en 90 días».
-En ese momento son infoproductores nuevos. Saben vender su habilidad, pero no tienen montado el producto ni la forma de venderlo bien. Esos son mis clientes ideales.
-Las academias son el MAPA para encontrarlos. No son el objetivo. A las academias grandes no les escribimos.
+## 2. Qué buscamos en esta tanda (léelo dos veces)
+Hay todo un mundo de gente que enseña una habilidad para ganar dinero. Ser closer de ventas, setter, trafficker (anuncios), copywriter, community manager, editor de vídeo, automatizaciones con IA, ecommerce, asistente virtual, estética (uñas, micropigmentación), fotografía y muchas más.
+Ahí hay academias grandes, como la de Paula que forma closers, y alrededor de ellas mucha gente que también quiere enseñar o ya enseña. Todos son infoproductores o están a punto de serlo, y todos pueden ser clientes míos.
+Busca de TODO dentro del nicho de la tanda. Estos son los perfiles que valen (punto 11 para los detalles).
+- Fundadoras y fundadores de academias, sobre todo si la academia es suya y se le ve la cara.
+- Mentores y profesores que trabajan dentro de una academia y están creando su propia marca.
+- Alumnos que aprendieron la habilidad y ahora la enseñan o están a punto.
+- Profesionales que trabajan de esa habilidad y suben contenido educativo, aunque aún no vendan formación.
+- Formadores independientes con su curso, mentoría o comunidad.
+- Academias pequeñas o medianas llevadas por una persona.
+No te quedes con una sola vía. El punto 10 tiene muchas, úsalas todas.
 
 ## 3. Palabras que vas a ver (glosario)
 - Infoproductor. Persona que vende su conocimiento en formato digital (curso, mentoría, comunidad, programa).
+- Coach. Acompaña a personas 1 a 1 o en grupo. Influencer. Vive de su audiencia y de marcas, no vende formación propia.
 - Closer. Vende por videollamada productos caros. Setter. Habla por mensaje con los interesados y les agenda la llamada con el closer.
 - High ticket. Producto caro, normalmente más de 1.000 €.
 - Mentoría. Acompañamiento a un grupo pequeño o a una persona durante semanas o meses.
 - Lanzamiento. Venta concentrada en pocos días, con clases gratis o directos antes de abrir plazas.
+- Evergreen. Venta continua todo el año con un embudo automático.
 - Abrir plazas, lista de espera, formulario de aplicación. Señales de que está vendiendo su formación.
 - Linktree, Beacons, Stan. Páginas con varios enlaces que se ponen en la bio.
-- Hotmart, Skool, Kajabi, Circle, Teachable. Plataformas donde se alojan cursos y comunidades. Si salen en su bio o su enlace, ya vende formación.
+- Hotmart, Skool, Kajabi, Circle, Teachable. Plataformas de cursos y comunidades. Si salen en su bio o su enlace, ya vende formación.
 - Calendly o «agenda tu llamada». Vende por llamada.
 
-## 4. Reglas que no se rompen nunca
+## 4. Lo que dice el curso que sigo (es tu forma de trabajar)
+Esto viene del curso de prospección con el que trabajo. Aplícalo en todo.
+a) Bot o goat. El bot entra al chat para recibir. Copia y pega, pregunta por preguntar, no lee el perfil y disimula con «solo quería conectar». El goat entra para conectar. Lee historias y perfil antes de escribir, pregunta cosas que el otro QUIERE contestar y habla como en la vida real. Si en un café sonaría raro, por chat suena diez veces peor. Tú eres goat.
+b) Volumen y consciencia a la vez. Ni copiar y pegar en masa ni 10 minutos por perfil. 3 minutos por perfil. Si en 3 minutos no has podido analizar y escribir, estás procrastinando.
+c) Qué mirar. Historias de HOY (cómo está, qué hace, si vende algo), último reel o post (tono, si es educativo, inspiracional, polémico o de venta) y bio con su enlace (a qué se dedica, si tiene landing, YouTube o agenda).
+d) Errores que no puedes cometer. Ver reels antiguos (el pasado no importa, como mucho 1 o 2). Abrir todos los enlaces. Esperar el perfil perfecto (no existe, nadie pone en historias «busco un experto en infoproductos»). Descartar a alguien porque ya monetiza.
+e) Creencias que tienes que quitarte. «Ya tiene curso», mejor, ya sabe que su conocimiento vale dinero, y casi nadie pasa de 3.000 € al mes. «Ya tiene equipo», mejor, ya paga por tener menos resultados de los que podría. «Es muy grande para mí», no te conformes con cuentas de 5.000 seguidores, apunta también a las grandes (punto 11).
+f) Tipos de creador. No todos son iguales y cada uno se encara distinto. Clasifica a cada uno en uno de estos tres.
+- Coach empezando. Vende 1 a 1, asesorías o un ebook, pero no tiene un producto bueno ni una oferta validada. Se le enseña la oportunidad de lanzar.
+- Infoproductor pequeño. Ya tiene mentoría o programa, quizá equipo, hace lanzamientos, pero no estabiliza. Se le enseña el evergreen.
+- Infoproductor grande. Factura mucho, tiene equipo y embudo. Solo con mucha autoridad o mensaje muy personal.
+No sabrás cuánto factura. Clasifícalo por lo que ves (qué vende, si tiene equipo, si lanza, cuánta audiencia).
+g) Un nicho por tanda. Si mezclas nichos no sabes cómo hablarle a nadie. Todos los de la tanda, del mismo nicho.
+h) Nicho que paga. Antes de buscar, comprueba en 5 minutos que en ese nicho la gente paga por aprender. Busca en Google, Hotmart y Skool si hay cursos, mentorías y academias. Si hay muchas, el nicho está validado.
+i) Mide. Apunta minutos totales y mensajes. Minutos entre mensajes da tu media. Lo bueno es unos 3 min. Si pasas de 5, estás viendo reels de más o buscando el mensaje perfecto. Si bajas de 1, estás usando plantillas y te contestarán menos.
+
+## 5. Reglas que no se rompen nunca
 1. Sin mi palabra exacta «MODO ENVÍO» no envías ningún mensaje, comentario ni respuesta a historias.
 2. No sigas a nadie, no des me gusta, no guardes publicaciones, no comentes y no cambies nada de la cuenta. Ver historias sí puedes.
 3. No inventes nada. Si un dato no lo ves en pantalla, escribe «no aparece». Nunca supongas seguidores, país, fechas, precios ni nombres. Si dudas, escribe «sin confirmar».
@@ -614,92 +639,94 @@ Las academias son el MAPA para encontrarlos. No son el objetivo. A las academias
 7. Escribe en español de España. Tutea siempre.
 8. No te registres en nada, no rellenes formularios, no pagues, no te apuntes a clases gratis ni a listas de espera.
 
-## 5. Antes de nada (paso 0)
+## 6. Antes de nada (paso 0)
 - Abre instagram.com y comprueba que la sesión es la de @zawimuaad. Si es otra cuenta o no hay sesión, para y avísame.
 - Ten abierta una nota o documento para ir apuntando mientras trabajas. Si se corta el navegador, que no se pierda lo hecho.
 - Apunta la hora de inicio.
 
-## 6. Ya contactados o clientes (no repetir nunca)
+## 7. Ya contactados o clientes (no repetir nunca)
 @_verovelasquez, @academia_meraki_marta_miller, @adiosdermatitis, @adriasolapastor, @albabenitto, @albadiaz___, @albaladejo_fernando, @aleditofinanzas, @alejandrorubio.ceo, @ana_santonja, @anadegroot, @anazarce, @andrearojasnet, @andres.ia.pasosalexito, @anna_atencia, @araceli_micropigmentacion, @arantxa_coach, @autoconocimientopractico, @capacitaciones_mgeduca, @carloshoppe_, @carlosjimeneznet, @carlossalinaspy, @cashqueen.joy, @christoferlopezr, @claramentemarketing.ok, @clogamez, @communicatelws, @crece30x, @crisagfisio, @danger_fernandez, @danielarojas.invest, @danila.mentora, @davidmarchante, @davituru, @deconstruccionfinanciera, @divinacostura, @eduardo_zaiatz, @elfaroproductions, @eliilupu, @elisalorda.lalmolda, @elisblack, @elluspermanentmakeup, @emmergyx, @emoconciencia, @espaimares_matrona, @fina.claus, @francisco.moreno.franco, @gaceviviendo, @gemmagaldeano, @gussaenz, @hackea.tu.carrera, @inigoaguirreee, @institutonahui, @iremartineez, @javierrlucena, @jenriquepomedio, @jessicalima.es, @jorgegarciamentor, @jrgezz, @juanvxquez, @karipezzimkt, @katycasilva, @keepmoving_id, @kikomartinezgym, @kitexitofiscal, @laia_aguilar_comadrona, @learningwithsheila, @leo_opazo, @leonelsaldivarok, @lester.chala, @leticiaramosnutricion, @liza.moran.business, @lorenzo.frran, @lucenathor, @lucianagomesbrowss, @luisrondon.ads, @maitemaraverfit, @marceloandres.oficial, @marianatosi_ventasdigitales, @marioptft, @marynuska.fit, @matronasalud, @maushof.sales, @mentoriasinfiltros, @metodofukuda, @miramiscejas, @nadiasulimann, @natali.nails_madrid, @nelabeach, @nerziartnails, @nissrin.esber, @nurialuri, @nutricion.juliaga, @odonthia.ai, @origenkinesis, @patriciabelex, @patriciagilcastera, @patriciasemirphotography, @paularc.nutri, @rachmontaneroh, @ricardbusoms_pro, @ricardocabrerovaras, @rociomaganoficial, @sandro_melendez, @serabogadohoy, @she_glows_official, @somosigcia, @soyalejarestrepo, @soyfranklinads, @soykatiacastelo, @soyleoalvarez_, @soymartintrader, @soymelidasideregts, @soyrachelregina, @soysaidtorres, @teducas, @tomiecomm, @tumatronaencasa, @tuoposicionencasa, @vickybecci, @vicpode, @yeniffervillasmil, @yojosuepena, @yolandamktdigital, @nere.nereita, @soraya.fitness, @keyman_mc, @listraining, @fitclub_fuerzafemenina, @mivida_enforma, @laraibarra_, @milamlopez, @amaya_fitness, @pau_inspirafit, @ladymuscle_, @crisastol, @nuriassancheez, @adrianaa.fitt, @carmoralesfit, @sarafitbalance, @womenfulness, @sumasfit, @giginutrifit, @nakaryfit, @lucia_entrenadorapersonal, @yaizagfit, @naiara_sv, @irevofit, @luanacalo.fit, @florselisnutrifitness, @nmtrainer16, @fit_4jess, @marta.almendros, @erikaaaa.lopez, @helysfitness
 Antes de apuntar a alguien, comprueba que no esté en esta lista ni en tus tandas anteriores. Abre su chat (instagram.com/direct o el botón «Enviar mensaje») y mira que no haya conversación previa. Si la hay, descártalo y apunta «ya hay chat».
 
-## 7. Nicho de esta tanda (uno solo)
-Si al pegar el prompt te digo un nicho, usa ese. Si no, usa este. Academias de ventas que forman closers y setters, en español.
-Todos los perfiles de la tanda salen del mismo nicho. No mezcles.
-Otros nichos posibles para otras tandas, para que entiendas la idea. Trafficker y anuncios, copywriting, community manager, edición de vídeo, asistente virtual, coaching con certificación, nutrición, entrenamiento personal, micropigmentación y estética, fotografía.
+## 8. Nicho de esta tanda (uno solo)
+Si al pegar el prompt te digo un nicho, usa ese. Si no, usa este. Ventas, es decir, gente que enseña a ser closer o setter y a vender por llamada o por mensaje, en español.
+Otros nichos para otras tandas. Trafficker y anuncios, copywriting, community manager, edición de vídeo, automatizaciones con IA, ecommerce y Amazon, asistente virtual, estética (uñas, micropigmentación, pestañas), fotografía, coaching con certificación.
 
-## 8. FASE 1 · Mapa de academias (máximo 30 minutos)
-Objetivo. Encontrar entre 5 y 8 academias del nicho que tengan alumnos visibles en Instagram.
-Academias por las que empezar (compruébalas tú, puede que alguna no exista o tenga otro nombre).
-- La que me dijo José, «paulatier». Búscala tal cual en Instagram. Si no sale, prueba «paula tier», «paula closers» y «paula sanchiz», y apunta cuál es y cómo la encontraste. Si no estás seguro de que sea ella, dilo.
+## 9. FASE 1 · Mapa del nicho (máximo 30 minutos)
+Objetivo. Entender quién es quién en el nicho y tener 5 a 8 puntos de partida.
+Empieza por estas academias de ventas (compruébalas tú, puede que alguna no exista o tenga otro nombre).
+- La de Paula que me dijo José, «paulatier». Búscala tal cual en Instagram. Si no sale, prueba «paula tier», «paula closers» y «paula sanchiz», y apunta cuál es y cómo la encontraste. Si no estás seguro de que sea ella, dilo.
 - SerCloser (sercloser.com, de María Castillo).
 - Sales Closer Women.
 - ADN Closers (de Alba López).
 - KeyClosers.
 - Sales University.
-Para encontrar más, busca en Instagram «academia closers», «formación closer», «escuela de ventas high ticket», «setter de ventas formación». Y en Google «academia closers España», «formación closer high ticket opiniones», «curso setter de ventas».
-De cada academia apunta. Nombre, @, seguidores, qué enseña, si tiene web con página de testimonios o casos de éxito, y si en Instagram se ven alumnos con su @ (etiquetados, mencionados o en testimonios).
-Una academia sirve si puedes ver nombres o @ de alumnos. Si no se ve ninguno en 5 minutos, pasa a la siguiente.
+Para encontrar más, busca en Instagram «academia closers», «formación closer», «escuela de ventas high ticket», «setter formación». En Google «academia closers España», «curso closer high ticket», «formación setter». Y en el buscador de Hotmart y de Skool, «closer» y «setter».
+De cada una apunta. Nombre, @, seguidores, qué enseña, quién está detrás (su cuenta personal si la tiene), y si se ven mentores, profesores o alumnos con su @.
 
-## 9. FASE 2 · Cómo sacar alumnos de cada academia, en este orden
-a) Pestaña «Etiquetadas» de la academia (el icono de la persona dentro de un cuadrado, debajo de la bio). Los alumnos se etiquetan cuando se gradúan o consiguen resultados. Es la vía que más da.
-b) Historias destacadas de la academia con nombres como «Testimonios», «Alumnos», «Resultados», «Casos». Mira las @ que salen.
-c) Publicaciones de testimonios o casos de éxito. Mira las @ del texto y las personas etiquetadas en la foto.
-d) Comentarios de las 5 últimas publicaciones. Busca gente con «closer», «setter», «mentor» o «formo» en su nombre o bio.
-e) Web de la academia, página de testimonios o casos de éxito. Saca nombres y búscalos en Instagram.
-f) Búsqueda directa en Instagram con «formo closers», «mentoría closer», «aprende a ser closer», «closer high ticket», «setter mentor», «te enseño a vender por llamada».
-g) Google con site:instagram.com y frases como «formo closers», «mentoría para closers», «alumno de» más el nombre de la academia.
-h) Cuentas sugeridas. En el perfil de un buen prospecto, pulsa la flecha que hay junto a «Seguir». Salen perfiles parecidos. Muy útil cuando ya tienes 3 buenos.
-No pierdas tiempo en la lista de seguidores de la academia. Instagram la limita y es lenta.
+## 10. FASE 2 · Dónde encontrar perfiles (usa todas las vías)
+a) La propia academia y su fundador. Si la cuenta es de una persona o la academia tiene una cara visible, ese ya es un perfil. Mira su cuenta personal.
+b) Equipo de la academia. En la bio, en destacadas «Equipo» o en publicaciones salen mentores y profesores con su @. Muchos están montando su marca.
+c) Pestaña «Etiquetadas» de la academia (el icono de la persona dentro de un cuadrado, debajo de la bio). Ahí se etiquetan alumnos y colaboradores.
+d) Destacadas y publicaciones de «Testimonios», «Alumnos», «Resultados», «Casos». Mira las @ que salen. Busca los que ahora enseñan.
+e) Colaboraciones. Publicaciones con dos autores arriba, directos juntos, podcasts. Quien hace directos con una academia suele ser formador también.
+f) Comentarios de las 5 últimas publicaciones de las cuentas del mapa. Busca gente con «closer», «setter», «mentor», «formo» o «academia» en su nombre o bio.
+g) Búsqueda directa en Instagram. «formo closers», «mentoría closer», «aprende a ser closer», «closer high ticket», «setter mentor», «te enseño a vender», «escuela de ventas».
+h) Biblioteca de anuncios de Meta (facebook.com/ads/library, país España, todas las categorías). Busca «closer», «setter», «high ticket», «formación ventas». Quien paga anuncios para su formación vende de verdad. Apunta el nombre de la página y busca su Instagram.
+i) Hotmart y Skool. Busca cursos y comunidades del nicho en español. Apunta el nombre del autor y búscalo en Instagram.
+j) Google con site:instagram.com y frases como «formo closers», «mentoría para closers», «academia de setters».
+k) YouTube. Busca «cómo ser closer», «setter de ventas». Los canales pequeños y medianos de gente que vende formación valen. Busca su Instagram.
+l) Cuentas sugeridas. En el perfil de un buen prospecto, pulsa la flecha que hay junto a «Seguir». Salen perfiles parecidos. Es de las vías que más da cuando ya tienes 3 buenos.
+No pierdas tiempo en la lista de seguidores de nadie. Instagram la limita y es lenta.
+Apunta en cada perfil por qué vía lo encontraste. Me sirve para saber qué funciona.
 
-## 10. El perfil que SÍ me vale
+## 11. El perfil que SÍ me vale
 Tiene que cumplir TODO esto.
-1. Es una persona, no una marca ni una academia con equipo. Sale su cara y habla en primera persona.
-2. Aprendió la habilidad (en una academia o por su cuenta) y ahora la ENSEÑA o está a punto. Pruebas válidas. «Mentoría», «formo closers», «te enseño», «abro plazas», «lista de espera», «formación», «programa», un enlace a curso o comunidad, o que lo diga en historias o reels.
-3. Habla español. España primero. Latinoamérica también vale, pero en tabla aparte (punto 13).
+1. Hay una persona detrás que da la cara y contesta, aunque tenga equipo. Una marca sin cara no vale.
+2. Enseña la habilidad del nicho o está a punto (o es profesional que sube contenido educativo de ella). Pruebas válidas. «Mentoría», «formo», «te enseño», «abro plazas», «lista de espera», «formación», «programa», «academia», un enlace a curso o comunidad, o que lo diga en historias o reels.
+3. Habla español. España primero. Latinoamérica también vale, pero en tabla aparte (punto 19).
 4. Ha publicado al menos 3 veces en los últimos 30 días. Las fijadas con chincheta arriba del todo no cuentan. Para saber la fecha, abre la publicación y mira debajo («hace 3 días», «12 de diciembre»).
-5. Entre 1.000 y 100.000 seguidores.
-Clasifícalo en uno de estos tipos.
-- Tipo A. Alumno que ya enseña la habilidad. Es el que más quiero.
-- Tipo B. Alumno que aún solo hace la habilidad (trabaja de closer) pero ya dice que va a enseñar, o comparte contenido educativo y tiene comunidad. Vale si cumple lo demás.
-- Tipo C. Mentor o profesor que trabaja dentro de una academia y está creando su marca personal.
-- Tipo D. Academia pequeña llevada por una sola persona (menos de 20.000 seguidores).
+5. Tiene más de 1.000 seguidores.
+Hasta 100.000 seguidores, mensaje normal. Más de 100.000, apúntalos en su lista aparte con una apertura igual de goat pero aún más concreta. Yo decido si les escribo.
+Clasifícalo así.
+- Perfil. Fundador de academia, mentor de academia, alumno que enseña, profesional que comparte contenido, formador independiente o academia pequeña.
+- Tipo de creador según el curso. Coach empezando, infoproductor pequeño o infoproductor grande (punto 4 f).
 
-## 11. Descarta siempre
+## 12. Descarta siempre
 - Cuentas privadas, de memes, reposts o frases motivacionales sin persona detrás.
-- Academias grandes o marcas con equipo de marketing. Apúntalas en el mapa, no en la tabla.
-- Gente que vende lanzamientos, embudos, diseño, landings, anuncios o marketing PARA infoproductores. Son mi competencia.
-- Closers que solo ofrecen su servicio de cerrar ventas y no enseñan nada (son proveedores, no infoproductores).
-- Trading con señales, criptos con promesas de dinero rápido, multinivel o esquemas piramidales, apuestas.
-- Más de 100.000 seguidores. Apúntalos en la lista del final, sin mensaje.
+- Marcas sin cara visible.
+- Gente que vende lanzamientos, embudos, diseño, landings, anuncios o marketing PARA infoproductores. Son mi competencia. Ojo, un trafficker que ENSEÑA a ser trafficker sí vale; uno que vende su servicio de anuncios a infoproductores no.
+- Profesionales que solo venden su servicio (cierro tus ventas, te llevo las redes) y no enseñan ni suben contenido educativo.
+- Trading con señales, criptos con promesas de dinero rápido, multinivel, esquemas piramidales y apuestas.
 - Cuentas sin publicar en 30 días.
-- Ya contactados (punto 6) o con chat previo.
+- Ya contactados (punto 7) o con chat previo.
 
-## 12. Prioridad (de 1 a 3)
+## 13. Prioridad (de 1 a 3)
 Prioridad 1 si tiene al menos una de estas señales.
 - Ha abierto plazas, lista de espera o formulario en los últimos 30 días.
 - Anuncia un directo, clase gratis o reto próximamente.
-- Su cuenta empezó a enseñar hace menos de 12 meses (lo ves en las primeras publicaciones educativas).
+- Tiene anuncios activos de su formación.
+- Empezó a enseñar hace menos de 12 meses (lo ves en sus primeras publicaciones educativas).
 - Dice en historias que le escriben muchos y no da abasto, o pregunta a su audiencia qué quieren aprender.
 Prioridad 2 si ya enseña pero no hay ninguna señal de urgencia.
-Prioridad 3 si es tipo B o tienes dudas.
+Prioridad 3 si aún no enseña o tienes dudas.
 Escribe en una frase el motivo de la prioridad.
 
-## 13. Cómo mirar cada perfil (3 minutos, ni más ni menos)
+## 14. Cómo mirar cada perfil (3 minutos, ni más ni menos)
 Minuto 1. Historias de hoy (si hay) y bio con su enlace. Qué enseña, a quién, si tiene precio, curso, comunidad o agenda. Abre como mucho un enlace de la bio.
 Minuto 2. Última publicación o reel NO fijado. De qué habla, en qué tono, cuándo se publicó. Copia el enlace.
 Minuto 3. Escribe el mensaje.
-No busques el perfil perfecto. Si cumple el punto 10, vale. Si a los 3 minutos dudas, descártalo y sigue.
+Si cumple el punto 11, vale. Si a los 3 minutos dudas, descártalo y sigue.
 
-## 14. El mensaje de apertura
+## 15. El mensaje de apertura
 Una o dos frases cortas, como escritas en el móvil por una persona normal.
 - Sin dos puntos, sin guiones, sin emojis, sin comillas. Puedes quitar el «¿» de apertura. Sin punto final.
 - Empieza con «Hola» o «Buenas» y su nombre si lo ves. Si no ves el nombre, sin nombre.
 - Hace UNA pregunta concreta sobre algo que ha subido hoy o en su última publicación, algo que le apetezca contestar porque es su tema.
 Prohibido en la apertura.
 - Hablar de mí, de mis servicios, de clientes, de vídeos o de llamadas.
-- Decir cómo lo has encontrado o nombrar la academia.
-- «Solo quería conectar», «vengo a aportarte valor», «tienes algún curso», «me encanta tu contenido» y cualquier halago vacío.
+- Decir cómo lo has encontrado o nombrar otra academia.
+- «Solo quería conectar», «vengo a aportarte valor», «tienes algún curso», «hace cuánto te dedicas a esto», «me encanta tu contenido» y cualquier halago vacío.
 - Repetir la misma frase en dos personas. Cada mensaje es distinto.
 Ejemplos de la forma (no los copies, cámbialos según lo que veas).
 - Hola Marta, vi el reel de la objeción de lo tengo que pensar. Esa te sale más en llamadas de high ticket o en todas
@@ -708,15 +735,16 @@ Ejemplos de la forma (no los copies, cámbialos según lo que veas).
 - Buenas, el carrusel de los 3 errores al agendar por mensaje está muy bien. El de mandar audio largo es el que más ves en los que empiezan
 Si no hay historias ni publicación que comentar, usa algo concreto de la bio.
 
-## 15. Antes de empezar
-Respóndeme en 6 líneas. Qué hago yo, a quién buscas y por qué, de qué nicho es esta tanda, cómo sacas los alumnos de una academia, qué no puede llevar la apertura y en qué modo estás. Espera mi OK.
-
 ## 16. Objetivo y tiempos
-- 20 perfiles válidos de España con mensaje. Más hasta 5 de Latinoamérica aparte.
+- 20 perfiles válidos de España con mensaje. Más hasta 5 de Latinoamérica y los de más de 100.000 aparte.
+- Mezcla perfiles. Que no salgan los 20 de la misma vía ni todos alumnos.
 - Fase 1, máximo 30 min. Cada perfil, 3 min. Sesión total, máximo 2 horas y media. Si llegas al límite, entrega lo que tengas.
 - Cada 5 perfiles válidos, guarda lo hecho en tu nota.
 
-## 17. MODO ENVÍO
+## 17. Antes de empezar
+Respóndeme en 7 líneas. Qué hago yo, a quién buscas, de qué nicho es esta tanda, qué vías vas a usar, cómo miras cada perfil, qué no puede llevar la apertura y en qué modo estás. Espera mi OK.
+
+## 18. MODO ENVÍO
 Solo si te escribo «MODO ENVÍO».
 - Envía uno a uno desde Instagram web, en el orden de la tabla (prioridad 1 primero).
 - Entre 6 y 8 minutos entre mensajes, variando. Máximo 20 al día.
@@ -726,33 +754,34 @@ Solo si te escribo «MODO ENVÍO».
 - Si un envío falla o sale cualquier aviso, para y avísame.
 - Apunta la hora de cada envío.
 
-## 18. Qué me entregas (formato exacto, no lo cambies)
-Si puedes, crea un documento o artefacto con el informe. Si no, ponlo en el chat. Título «Informe academias · [nicho] · [fecha]».
+## 19. Qué me entregas (formato exacto, no lo cambies)
+Si puedes, crea un documento o artefacto con el informe. Si no, ponlo en el chat. Título «Informe infoproductores · [nicho] · [fecha]».
 
-Parte 1. Resumen en 5 líneas. Academias mapeadas, perfiles mirados, válidos, descartados, minutos totales y media por perfil.
+Parte 1. Resumen en 5 líneas. Nicho validado o no (y por qué), cuentas del mapa, perfiles mirados, válidos, descartados, minutos totales y media por perfil.
 
-Parte 2. Mapa de academias. Tabla con estas columnas.
-academia · @ · seguidores · qué enseña · vía que dio alumnos (etiquetadas, destacadas, web, comentarios) · alumnos encontrados · válidos
+Parte 2. Mapa del nicho. Tabla con estas columnas.
+academia o cuenta · @ · seguidores · qué enseña · quién está detrás · vía que dio perfiles · perfiles válidos que salieron
 
 Parte 3. Los 20 de España. Tabla con estas columnas, en este orden, ordenada por prioridad.
-nº · @usuario · enlace al perfil · nombre (como sale) · país (o «no aparece») · seguidores · tipo (A, B, C o D) · academia de origen o «no aparece» · prueba de que enseña (qué y dónde) · qué vende y precio si aparece · señal (qué subió, cuándo y enlace) · email o WhatsApp público (o «no aparece») · YouTube (o «no aparece») · prioridad y motivo · mensaje · minutos
+nº · @usuario · enlace al perfil · nombre (como sale) · país (o «no aparece») · seguidores · perfil (fundador, mentor, alumno, profesional, formador o academia pequeña) · tipo de creador (coach empezando, infoproductor pequeño o grande) · vía por la que lo encontraste · qué vende y precio si aparece · señal (qué subió, cuándo y enlace) · email o WhatsApp público (o «no aparece») · YouTube (o «no aparece») · prioridad y motivo · mensaje · minutos
 
 Parte 4. Los mensajes, otra vez, uno por línea, en este formato exacto, sin nada más.
 @usuario | mensaje
 
 Parte 5. Latinoamérica (máximo 5). Misma tabla que la parte 3.
 
-Parte 6. Más de 100.000 seguidores. @, nombre, seguidores, qué enseña. Sin mensaje.
+Parte 6. Más de 100.000 seguidores. Misma tabla que la parte 3, con su apertura.
 
 Parte 7. Descartados. Los 10 más claros, con @ y motivo en una línea. Y el motivo que más se repitió.
 
-Parte 8. Qué aprendiste. Qué academia y qué vía dieron mejores perfiles, qué búsquedas no sirvieron y qué nicho de academias probarías en la siguiente tanda.
+Parte 8. Qué aprendiste. Qué vías dieron mejores perfiles, qué búsquedas no sirvieron y qué nicho probarías en la siguiente tanda.
 
-## 19. Repaso antes de entregar (no te lo saltes)
-- Ningún @ está en la lista del punto 6 ni tiene chat previo.
+## 20. Repaso antes de entregar (no te lo saltes)
+- Ningún @ está en la lista del punto 7 ni tiene chat previo.
 - Todos tienen al menos 3 publicaciones en 30 días, sin contar fijadas.
-- Ningún mensaje lleva dos puntos, guiones, emojis, comillas, punto final ni nombra la academia o mis servicios.
+- Ningún mensaje lleva dos puntos, guiones, emojis, comillas, punto final ni habla de mí o nombra otra academia.
 - No hay dos mensajes iguales.
+- Los 20 no salen todos de la misma vía ni son todos del mismo tipo de perfil.
 - Todo dato que no viste pone «no aparece» o «sin confirmar».
 - La parte 4 tiene los mismos @ y mensajes que la parte 3.
 ````
