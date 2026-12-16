@@ -155,3 +155,41 @@ Mismo método de 3 pasos. Google Maps, 60 búsquedas (9 sectores en 12 ciudades 
 | 13 | Jardines Lugo | Lugo | jardinería | +34670209645 | Pendiente |
 | 14 | Carpintería Ferti | León | carpintería | +34617520732 | Pendiente |
 | 15 | F&M Carpinteros | Burgos | carpintería | +34745087341 | Pendiente |
+
+
+## Tanda 7 · oferta 100 € (16 dic)
+
+Mensajes. 1 «Buenas, eres el dueño de X?». 2 «Soy José, hago webs. Ya te he hecho una muestra de la tuya, gratis. Te la paso y le echas un vistazo??😁». 3, seguido del 2, «Si te gusta son 100 € pago único y te la quedas». Página de envío https://claude.ai/artifact/MRrvk6twukDw2G7YAL6mso. Muestras en `/home/user/entregas/muestras_espana_7`.
+
+| # | Negocio | Ciudad | Sector | Teléfono | Estado |
+|---|---|---|---|---|---|
+| 1 | Fontanería J. Vázquez | Cambre | fontanería | +34606028401 | Pendiente |
+| 2 | GK Auto | Manresa | taller | +34641734715 | Pendiente |
+| 3 | Talleres Valiente | Cuenca | taller | +34649239391 | Pendiente |
+| 4 | Fontanería Iglesias Vaquero | A Coruña | fontanería | +34623219536 | Pendiente |
+| 5 | García Motor | Cuenca | taller | +34600043367 | Pendiente |
+| 6 | Fontanería y Climatización Rodríguez Vilches | Teruel | fontanería | +34610029644 | Pendiente |
+| 7 | Solano Electricidad | Melide | electricista | +34633447615 | Pendiente |
+| 8 | Fontanería Jiménez Chica | Motril | fontanería | +34650776161 | Pendiente |
+| 9 | Electricista Gregorio | Algeciras | electricista | +34633866782 | Pendiente |
+| 10 | CAL&FRI | Huesca | fontanería | +34635052897 | Pendiente |
+| 11 | CM Instaladores | Mataró | electricista | +34679481337 | Pendiente |
+| 12 | Mateloy | O Milladoiro | electricista | +34691647868 | Pendiente |
+| 13 | LS Energía & Soluciones | Dos Hermanas | electricista | +34624027867 | Pendiente |
+| 14 | Mudanzas Sandra | Los Montesinos | mudanzas | +34642768467 | Pendiente |
+| 15 | Instalaciones DP | Mataró | electricista | +34644063249 | Pendiente |
+| 16 | Electricidad El Khayari | Orihuela | electricista | +34633292975 | Pendiente |
+| 17 | Mudanzas Agustín | Benidorm | mudanzas | +34642700534 | Pendiente |
+| 18 | Mudanzas Vargas | Getafe | mudanzas | +34631314782 | Pendiente |
+| 19 | Jorge Reformas Pladur | Ponferrada | reformas | +34696945367 | Pendiente |
+| 20 | Reformas Claudio | Ponferrada | reformas | +34615580425 | Pendiente |
+| 21 | García-Parrado | Leganés | pintura | +34629228629 | Pendiente |
+| 22 | Pinturas Joaquín Peiró | Gandía | pintura | +34641038484 | Pendiente |
+| 23 | Paintman | Gandía | pintura | +34600529556 | Pendiente |
+| 24 | Carpintería Montajes en Madera Ávila | Ávila | carpintería | +34657670598 | Pendiente |
+| 25 | Cid Motor | Ferrol | taller | +34657406623 | Pendiente |
+| 26 | Jardinería Jotargon | Móstoles | jardinería | +34690679695 | Pendiente |
+| 27 | Mantenimiento Rodri | Torrevieja | jardinería | +34614097243 | Pendiente |
+| 28 | Jardinería Sebas | Torrevieja | jardinería | +34612489392 | Pendiente |
+| 29 | JLC Pintor | Úbeda | pintura | +34609714593 | Pendiente |
+| 30 | Carpintería Metálica Marius B. | Reus | aluminio | +34663725956 | Pendiente |
