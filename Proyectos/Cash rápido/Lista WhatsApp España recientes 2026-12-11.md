@@ -174,7 +174,7 @@ Mensajes. 1 «Buenas, eres el dueño de X?». 2 «Soy José, hago webs. Ya te he
 | 9 | Electricista Gregorio | Algeciras | electricista | +34633866782 | Pendiente |
 | 10 | CAL&FRI | Huesca | fontanería | +34635052897 | Pendiente |
 | 11 | CM Instaladores | Mataró | electricista | +34679481337 | Pendiente |
-| 12 | Mateloy | O Milladoiro | electricista | +34691647868 | Pendiente |
+| 12 | Mateloy | O Milladoiro | electricista | +34691647868 | Respondió 16 dic. Pidió la muestra. Web hecha, https://mhfcleads.com/mateloy/ |
 | 13 | LS Energía & Soluciones | Dos Hermanas | electricista | +34624027867 | Pendiente |
 | 14 | Mudanzas Sandra | Los Montesinos | mudanzas | +34642768467 | Pendiente |
 | 15 | Instalaciones DP | Mataró | electricista | +34644063249 | Pendiente |
