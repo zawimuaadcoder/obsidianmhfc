@@ -565,3 +565,7 @@ Sacada de webs públicas, sin entrar en Instagram (desde aquí no se puede). Los
 - Descartar si al mirar tiene más de 100.000 seguidores, no ha publicado en 30 días o ya hay conversación previa. Las 6, 7, 9 y 10 pueden ser cuentas grandes.
 - Fuera de la lista por grandes: @thesaiyankiwi (más de 100.000 según Unagi).
 - Fuentes: modash.io (Madrid fitness, 9 dic 2026), unagimagazine.com (22 may 2025), avilafitnessclub.com y fitclubfuerzafemenina.com.
+
+## Tanda 1 entrenadoras (16 dic)
+- Página de envío con los 14 pendientes y los 6 enviados: https://claude.ai/artifact/MTuFAQzaLRGk6N6yUErHvq
+- Si responden, no vender. Seguir la conversación y pasar la respuesta a Claude para el siguiente mensaje.
