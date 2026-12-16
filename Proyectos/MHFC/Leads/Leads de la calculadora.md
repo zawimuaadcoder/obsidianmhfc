@@ -37,3 +37,4 @@ Si alguno responde: preparar su vídeo con [[Vídeo de propuesta]].
 - PDF en `entregas/bruno-capilar/Presentacion_Bruno.pdf`. José dio el OK y pidió un vídeo corto.
 - Vídeo de 1 minuto, una frase por diapositiva, `entregas/bruno-capilar/Video_Bruno.mp4`. Pendiente que José lo envíe con `Mensaje_WhatsApp.txt`.
 - 10 dic. Seguimiento por WhatsApp preparado (¿pudo ver el vídeo?).
+- 16 dic. Bruno responde con 8 dudas: precio y permanencia, presupuesto mínimo de anuncios, cuentas a nombre de la clínica, clínicas actuales y coste por paciente, garantía de valoraciones o pacientes en vez de contactos, Google Ads, protección de datos con GoHighLevel (quién firma), agenda con asesores y tiempo de grabación (tiene alguien que graba). Respuesta preparada. Pendiente decisiones de José.
