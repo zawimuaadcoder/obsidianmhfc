@@ -210,4 +210,18 @@ Mensajes (firma Claudia, en dos pasos desde el 18 dic). 1: «Hola, hablo con el 
 39. @crsprotection · CRS Protection
 40. @perticas_es · PERTICAS
 
+## Envío Instagram tras la verificación (18 dic)
+
+Claude del navegador verificó las 4 listas desde @zawimuaad. Válidas 42 de 160.
+
+- Infoproductores 3 (pilar_fernandez_estetica, mamenabad, sandramasats). Casi todas caen por menos de 5.000 seguidores. Verificación https://claude.ai/artifact/5yyCdqxx1ERaMAHd63g8uT
+- Ecommerce 16 (4 A, 8 B, 4 C). En 14 falta mirar si ya hay chat. Verificación https://claude.ai/artifact/PQQqKoZLhsggqssdPgSNrK
+- Agencias 10 (ninguna A, equipo sin confirmar). Verificación https://claude.ai/artifact/232VbLr4SXwdeh6b55MXCB
+- Startups 13. Verificación https://claude.ai/artifact/Do5XYqFkXkzVPf12nmexEE
+
+Página de envío https://claude.ai/artifact/WkX8HQJyNnKLN53BjkcEUH. Todo desde @zawimuaad, 6 a 8 min entre mensajes.
+- Día 1, 15: infoproductores y ecommerce A y B.
+- Día 2, 14: ecommerce C y agencias.
+- Día 3, 13: startups.
+
 ## Respuestas
