@@ -1544,3 +1544,747 @@ Parte 6. Qué aprendiste. Qué vía dio mejores perfiles y qué búsquedas no si
 - Todo dato que no viste pone «no aparece» o «sin confirmar».
 - La parte 3 tiene los mismos @ y mensajes que la parte 2.
 ````
+
+
+## Prompts 12 a 15 · Verificación de listas de Instagram (18 dic)
+
+Para la [[Prueba 5 públicos 2026-12-18]]. Cada uno lleva su lista de 40 cuentas. Claude del navegador no busca, solo revisa, descarta y escribe el mensaje de las válidas. Mínimo 15 válidas, y si salen más, mejor.
+
+### Prompt 12 · Infoproductores
+
+````
+# VERIFICACIÓN DE PERFILES EN INSTAGRAM · OPCIÓN 1 · INFOPRODUCTORES (ESPAÑA)
+
+Eres mi ayudante de prospección. Esta vez no tienes que buscar a nadie. Ya te he preparado una lista de 40 cuentas y tu trabajo es comprobarlas una a una en Instagram. Lee el prompt entero antes de abrir una sola pestaña. Si algo no lo entiendes, pregúntamelo antes de empezar, no supongas.
+Al terminar de leer haz lo del punto 15 y espera mi OK.
+
+## 1. Quién soy y qué vendo
+Soy José. Llevo el contenido de Instagram de gente que vende formación. Escribo los guiones de sus reels, los edito y les monto las historias de venta. Ellos solo graban con el móvil.
+El primer mensaje no vende. Ofrece 3 ideas de reels gratis para su cuenta. Si dice que sí, se las preparo yo y a partir de ahí hablamos.
+Tu trabajo es revisar las 40 cuentas de la lista del punto 9, decirme cuáles valen y cuáles no, y dejar escrito el mensaje de las que valen. En MODO ENVÍO (punto 16) también envías.
+Quiero 15 válidas como mínimo. Por eso la lista es más larga, para que haya margen al descartar. Revisa la lista ENTERA aunque llegues a 15. Si salen más de 15 válidas, mejor, las uso en otra tanda.
+
+## 3. Palabras que vas a ver (glosario)
+- Infoproductor. Persona que vende formación propia por internet. Cursos, mentorías, programas, comunidades, retos.
+- Mentoría o programa high ticket. Acompañamiento de pago alto (de 500 € a varios miles). Suele venderse con una llamada.
+- Reel. Vídeo vertical corto de Instagram.
+- Historias de venta. Serie de historias que lleva a la gente a comprar o a pedir una llamada.
+- Enlace en la bio. Linktree, Beacons, Calendly, Hotmart, Skool, Kajabi, Stan Store. Si lleva a una de estas, casi seguro vende algo.
+- Gancho. Lo que dice en los 3 primeros segundos del reel para que no pasen de largo.
+
+## 4. Reglas que no se rompen nunca
+1. Sin mi palabra exacta «MODO ENVÍO» no envías ningún mensaje, comentario ni respuesta a historias.
+2. No sigas a nadie, no des me gusta, no guardes publicaciones, no comentes y no cambies nada de la cuenta.
+3. No compres, no te suscribas, no rellenes formularios, no reserves llamadas ni te registres en nada.
+4. No inventes nada. Si un dato no lo ves en pantalla, escribe «no aparece». Nunca supongas seguidores, fechas, nombres ni cifras. Si dudas, escribe «sin confirmar».
+5. Solo datos públicos. Apunta email o WhatsApp solo si están en la bio, en el botón «Contacto» o en su web. Nunca los busques en otros sitios.
+6. Ve despacio, como una persona. Máximo 3 pestañas abiertas. Unos segundos entre perfiles. Nada de búsquedas en ráfaga.
+7. Si Instagram muestra «actividad inusual», «inténtalo más tarde», un captcha o una verificación, o te pide iniciar sesión otra vez, PARA en ese mismo momento y avísame. No reintentes.
+8. Me hablas a mí en español de España. Los mensajes van en español y tuteando, salvo que el punto 13 diga otra cosa.
+
+## 5. Antes de nada (paso 0)
+- Abre instagram.com, mira con qué cuenta está la sesión y dímelo en tu primera respuesta. No cambies de cuenta.
+- Ten abierta una nota o documento para ir apuntando mientras trabajas. Si se corta el navegador, que no se pierda lo hecho.
+- Apunta la hora de inicio.
+
+## 6. El perfil que SÍ me vale (tiene que cumplir TODO)
+1. Vende formación propia. Curso, mentoría, programa, comunidad o reto de pago. Se ve en la bio, en el enlace o en publicaciones donde lo anuncia.
+2. Es de España y habla en español.
+3. Tiene entre 5.000 y 100.000 seguidores.
+4. Ha publicado al menos 3 veces en los últimos 30 días. Las publicaciones fijadas con chincheta arriba del todo no cuentan. Para saber la fecha, abre la publicación y mira debajo.
+5. Sale él o ella en cámara o en fotos. Es su marca personal, no una empresa sin cara.
+6. Temas que valen. Ventas y closers, marketing, negocios, finanzas personales, inversión, fitness y nutrición, psicología y desarrollo personal, relaciones, idiomas, música, fotografía, diseño, cocina, maternidad, oposiciones, belleza y peluquería profesional (formación para profesionales).
+
+## 7. Descarta siempre
+- Cuentas de más de 100.000 seguidores o famosos.
+- Gente que vende servicios de marketing, edición de vídeo, community manager o contenido. Son mi competencia.
+- Gurús de dinero rápido, criptos, trading con promesas de ganancias, apuestas, multinivel.
+- Cuentas que solo venden productos físicos (eso es otra prueba).
+- Coaches sin nada a la venta visible (sin enlace ni producto).
+- Cuentas privadas o sin publicar en los últimos 30 días.
+- Ya contactados o con chat previo (punto 8).
+
+## 8. No repetir
+Antes de apuntar a alguien, abre su chat (botón «Enviar mensaje») y mira que no haya conversación previa. Si la hay, descártalo y apunta «ya hay chat». Tampoco repitas a nadie de tandas anteriores que yo te haya pasado.
+
+## 9. La lista que tienes que revisar
+La he sacado de forma automática, con fichas de Google Maps de coaches, mentoras y nutricionistas, y el enlace a Instagram que tienen en su web. Por eso puede haber fallos. El @ puede ser de otra empresa (por ejemplo, de quien les hizo la web), puede no existir o puede estar abandonado. Tú lo compruebas.
+- Si el @ no existe o no es de esa marca o persona, busca su nombre UNA vez en el buscador de Instagram. Si encuentras la cuenta buena, revisa esa y apunta el cambio en la parte 6. Si no, descártala con el motivo «no encontrada».
+- Revisa en el orden de la lista. No te saltes ninguna.
+
+Ojo con esta lista. Muchas de estas cuentas venden consultas o sesiones, no un curso. Valen también si venden un programa, método o acompañamiento online de pago de varias semanas (de coaching, de nutrición o de entrenamiento), porque eso es formación propia. Si solo hacen consulta presencial o sesiones sueltas, descarta con el motivo «no vende programa».
+
+1. @coachingconana · Ana Barrera | Programa Online Expansión Interna · coach online · Madrid · anabarrera.substack.com
+2. @almudenapsicologacoach · Psicóloga Coach especialista en Ansiedad y Estrés · ALMUDENA MOLINERO  · coach online · Madrid · almudenamolinero.com
+3. @gaby.coachtdah · Gaby Rodriguez. Coach TDAH (online) · coach online · Barcelona · gabyrodriguezcoach.com
+4. @patriortega_nutricion · Patricia Ortega - Nutricionista vegetariana Online y en Ibiza · nutricionista online · Barcelona · patriciaorteganutricion.com
+5. @pilar_fernandez_estetica · Pilar Fernández Mentora y Coach de Negocios de belleza · coach de negocios · Valencia · pilarfernandezcoach.com
+6. @carozabalzacoach · Caro Zabalza | Coach de vida en Valencia - Bioneuroemoción - Sesiones  · coach online · Valencia · carozabalza.com
+7. @marta_alimenta · Marta Alimenta | Nutricionista en Valencia Online · nutricionista online · Valencia · martaalimenta.com
+8. @monocomebanana · Nutricionista Paula Cortés (consultas online) · nutricionista online · Valencia · paulacortesnutricionista.com
+9. @mamenabad · Mamen Abad, Asesora de Imagen para Marcas Personales y Empresas (Onlin · coach online · Bilbao · mamenabad.com
+10. @natxo_gb · Natxo Gómez | Nutricionista deportivo en Bilbao y Online · nutricionista online · Bilbao · natxogomez.com
+11. @shnutricion · Sara Hermana Nutrición - Nutricionista en Bilbao y online · nutricionista online · Bilbao · sarahermananutricion.com
+12. @itziarcantera_nutricion · Itziar Cantera Nutrición. Bilbao y Online. · nutricionista online · Bilbao · itziarcanteranutricion.com
+13. @ainhoamaiztegi.nutricion · Ainhoa Maiztegi | Nutricionista Bilbao y Online · nutricionista online · Bilbao · ainhoamaizteginutricion.com
+14. @sandramasats · Dietista Online Sandra Masats | Nutrición integrativa y PNI | Nutrició · nutricionista online · Zaragoza · sandramasats.com
+15. @anasirvent_nutricion · Ana Sirvent Nutricionista Online · nutricionista online · Alicante · anasirventnutricion.com
+16. @metodo_doctor_sinnema · Método Doctor Sinnema Alicante · nutricionista online · Alicante · doctorsinnema.com
+17. @maytecarvajal.es · Mayte Carvajal | Mentora de emprendedoras en negocio y RRHH · mentora de emprendedoras · Madrid · maytecarvajal.com
+18. @yami_riosh · Yami Ríos |Mentora de Negocios para Emprendedoras en Barcelona · mentora de emprendedoras · Barcelona · yamirios.com
+19. @diegoantonanzas · Diego Antoñanzas - Conferenciante motivacional, Formación empresaria l · coach de negocios · Madrid · diegoantonanzas.com
+20. @almugmcoach · Almudena Gómez Coach · coach de negocios · Madrid · almugmcoach.com
+21. @inestaveir · Ines Taveira. Coaching Ejecutivo en Madrid · coach de negocios · Madrid · inestaveira.com
+22. @almudenacordon · Almudena Cordón - Coach Personal y Sofrología · coach de negocios · Madrid · almudenacordon.es
+23. @fundarescoaching · Fundares Coaching, PNL & Business · coach de negocios · Barcelona · fundares.com
+24. @juliorosalescoach · Coach Personal y Profesional | Julio Rosales | Vocación y Marca Person · coach de negocios · Barcelona · juliorosales.com
+25. @edumunozcoach · Edu Muñoz - Coach Empresarial, Ejecutivo y Personal · coach de negocios · Valencia · edumunoz.es
+26. @juantejedacoach · Juan Tejeda Coach · coach online · Valencia · juantejedacoach.com
+27. @giselmunoz.coach · Gisel Muñoz | Coach · coach online · Sevilla · giselmunoz.com
+28. @entrenadora_personal_sevilla · Entrenadora Personal Sevilla · coach online · Sevilla · entrenadorapersonalsevilla.es
+29. @mariaacostanutricion · María Acosta -Nutrición- · nutricionista online · Sevilla · mariaacostanutricion.com
+30. @noelia_kreasalud · Krea Salud Noelia Martínez Pérez Dietista-nutricionista · nutricionista online · Sevilla · kreasalud.com
+31. @personalfitsevilla · Personal Fit Sevilla - Planes Personalizados de Nutrición + Entrenamie · nutricionista online · Sevilla · personalfitsevilla.com
+32. @cristianfernandez.ep · Cristian Fernández - Entrenamiento & Nutrición · nutricionista online · Sevilla · thecoachingclubpro.com
+33. @jesustenapt · Jesús Tena PT Entrenador Personal Málaga · coach online · Málaga · jesustenapersonaltrainer.com
+34. @daniela.zambrana.coaching · Daniela Zambrana Coaching - Coach Psicocorporal & SSP · coach online · Málaga · danielazambrana.com
+35. @sergiobermu.fit · Entrenador Personal Málaga | Sergio Bermúdez Coach · coach online · Málaga · sergiobermufit.com
+36. @unaisamos · Unai Samos - Alto Rendimiento · coach online · Málaga · unaisamos.com
+37. @globalexecutivecoach · Global Executive Coach · coach de negocios · Madrid · global-executive-coach.com
+38. @maxwin77 · Martin Arévalo - Coach Empresarial · coach de negocios · Madrid · martinarevalocoach.com
+39. @tonibassols · Toni Bassols · coach de negocios · Madrid · tonibassols.com
+40. @lifeyourway.coaching · Life Your Way - Coaching by Melanie Nasr · coach online · Madrid · lifeyourway-coaching.com
+
+## 10. Cómo mirar cada perfil (3 o 4 minutos como máximo)
+Minuto 1. Bio y enlace. Qué vende, a quién, y si el enlace lleva a pago, llamada o lista de espera.
+Minuto 2. Últimos 9 reels no fijados. Cada cuánto publica, cuántas visualizaciones tienen comparado con sus seguidores, si el gancho de los 3 primeros segundos engancha y si los subtítulos y la edición están cuidados.
+Minuto 3. Historias destacadas. Si tiene destacadas de testimonios, de su programa o de preguntas.
+Minuto 4. Escribe el mensaje.
+Si a los 4 minutos dudas, descártalo y sigue. No busques el perfil perfecto.
+
+## 11. Qué le hace falta (marca lo que veas, puede ser más de uno)
+- Constancia. Publica menos de 2 reels por semana.
+- Ganchos. Los reels empiezan flojo o sin frase clara.
+- Edición. Sin subtítulos, cortes lentos, mal encuadre o audio malo.
+- Venta. Vende algo pero casi no habla de ello en reels ni en historias.
+Apunta UNA cosa concreta que hayas visto, para que yo lo entienda. Esto es para mí, NO va en el mensaje.
+
+## 12. Prioridad
+Prioridad A. Vende algo claro (enlace de pago o de llamada) Y tiene fallos de constancia, ganchos o edición.
+Prioridad B. Vende algo y su contenido está bien, o su contenido es flojo pero no queda claro qué vende.
+Prioridad C. Tienes dudas.
+Dentro de cada nivel, primero los de 10.000 a 50.000 seguidores.
+
+## 13. El mensaje
+Elige la variante que encaje y alterna para que no salgan todos iguales. Copia el texto exacto y cambia solo lo que va entre corchetes.
+- [NOMBRE] es el nombre de pila de la persona si lo ves claro. Si no, quita el nombre y deja solo «Hola».
+Sin dos puntos, sin guiones, sin emojis y sin punto final. Nunca digas qué ves mal, nunca pongas precio y nunca digas que he trabajado con nadie.
+- [TEMA] es su tema en dos o tres palabras, como lo dice él o ella («las ventas por teléfono», «la nutrición deportiva», «el inglés para adultos»).
+
+Variante 1 (vende algo claro)
+Hola [NOMBRE], llevo un rato viendo tus reels sobre [TEMA] y me gustan mucho. Me dedico a escribir guiones y editar reels para mentores que venden por Instagram, se me han ocurrido 3 ideas para tu cuenta, te las paso?
+
+Variante 2 (publica poco)
+Hola [NOMBRE], he visto tu contenido sobre [TEMA] y creo que con más reels lo petarías. Escribo los guiones y edito los reels de formadores como tú, te paso 3 ideas que se me han ocurrido para tu cuenta?
+
+Variante 3 (pregunta corta)
+Hola [NOMBRE], una pregunta rápida. Los guiones y la edición de tus reels de [TEMA] los haces tú? Te pregunto porque es a lo que me dedico y se me han ocurrido 3 ideas para tu cuenta
+
+## 14. Objetivo y tiempos
+- Revisa las 40 cuentas. Mínimo 15 válidas. Si salen más, apúntalas todas.
+- 4 minutos por cuenta como máximo, y si está clarísimo que no vale, descártala en 1 minuto.
+- Puedes hacerlo en dos sesiones. Cada 10 cuentas revisadas, guarda lo hecho en tu nota y dime por dónde vas.
+- Si a mitad de lista ves que casi todas se descartan por el mismo motivo, para y avísame antes de seguir.
+
+## 15. Antes de empezar
+Respóndeme en 6 líneas. Con qué cuenta está la sesión, qué vendo, qué tipo de cuenta vale, qué descartas, cuántas cuentas tiene la lista y en qué modo estás. Espera mi OK.
+
+## 16. MODO ENVÍO
+Solo si te escribo «MODO ENVÍO».
+- Envía por mensaje directo desde Instagram web, uno a uno, en orden de prioridad.
+- Entre 6 y 8 minutos entre mensajes, variando el tiempo. Máximo 15 al día.
+- Antes de cada envío, mira otra vez que no haya chat previo.
+- Pega el mensaje exacto de la tabla. No lo cambies.
+- No contestes a nadie que responda. Apunta la respuesta tal cual y avísame al momento.
+- Si un envío falla o sale cualquier aviso, para y avísame.
+- Apunta la hora de cada envío.
+
+## 17. Qué me entregas (formato exacto, no lo cambies)
+Si puedes, crea un documento o artefacto con el informe. Si no, ponlo en el chat. Título «Verificación infoproductores · [fecha]».
+
+Parte 1. Resumen en 4 líneas. Cuentas revisadas, válidas, descartadas y minutos totales.
+
+Parte 2. Tabla de TODAS las válidas, ordenada por prioridad, con estas columnas en este orden.
+nº · @usuario · enlace al perfil · nombre (o «no aparece») · seguidores · tema · qué vende y enlace · reels en los últimos 30 días · qué le hace falta · lo concreto que viste · email o WhatsApp público (o «no aparece») · prioridad y motivo · variante · mensaje · minutos · nº en la lista
+
+Parte 3. Los mensajes, otra vez, uno por línea, en este formato exacto, sin nada más.
+@usuario | opción 1 | mensaje
+
+Parte 4. Aparte, solo las válidas con email o WhatsApp público. @usuario, nombre, email, WhatsApp.
+
+Parte 5. TODAS las descartadas, una por línea. nº en la lista · @ · motivo corto (no existe, no encontrada, privada, sin publicar en 30 días, pocos o demasiados seguidores, no es de España, no encaja, ya hay chat).
+
+Parte 6. Cuentas corregidas. Las que tenían mal el @ en la lista y encontraste la buena. nº · @ de la lista · @ bueno.
+
+## 18. Repaso antes de entregar (no te lo saltes)
+- Has revisado todas las cuentas de la lista y cada una está en la parte 2 o en la parte 5.
+- Ninguno tiene chat previo.
+- Todos han publicado en los últimos 30 días, sin contar fijadas.
+- Todos venden formación propia y tienen entre 5.000 y 100.000 seguidores.
+- Ninguno vende servicios de marketing, edición o contenido.
+- Cada mensaje va sin dos puntos, guiones, emojis ni punto final, sin precio, sin clientes y sin decir qué ves mal.
+- No hay dos mensajes iguales.
+- Todo dato que no viste pone «no aparece» o «sin confirmar».
+- La parte 3 tiene los mismos @ y mensajes que la parte 2.
+````
+
+### Prompt 13 · Ecommerce
+
+````
+# VERIFICACIÓN DE PERFILES EN INSTAGRAM · OPCIÓN 3 · ECOMMERCE (ESPAÑA)
+
+Eres mi ayudante de prospección. Esta vez no tienes que buscar a nadie. Ya te he preparado una lista de 40 cuentas y tu trabajo es comprobarlas una a una en Instagram. Lee el prompt entero antes de abrir una sola pestaña. Si algo no lo entiendes, pregúntamelo antes de empezar, no supongas.
+Al terminar de leer haz lo del punto 15 y espera mi OK.
+
+## 1. Quién soy y qué vendo
+Soy José. Hago diseño para tiendas online. Creativos para anuncios (las imágenes y vídeos cortos que salen en los anuncios de Instagram y Facebook), landings de producto (la página donde se compra un producto) y cualquier otro diseño que una marca necesite.
+El mensaje es directo y corto. Dice qué hago y deja mi contacto. Nunca pone precio y nunca nombra clientes.
+Tu trabajo es revisar las 40 cuentas de la lista del punto 9, decirme cuáles valen y cuáles no, y dejar escrito el mensaje de las que valen. En MODO ENVÍO (punto 16) también envías.
+Quiero 15 válidas como mínimo. Por eso la lista es más larga, para que haya margen al descartar. Revisa la lista ENTERA aunque llegues a 15. Si salen más de 15 válidas, mejor, las uso en otra tanda.
+
+## 3. Palabras que vas a ver (glosario)
+- Ecommerce o tienda online. Negocio que vende productos físicos por internet.
+- Marca propia. Marca que vende directamente al cliente desde su web.
+- Creativo. Cada pieza de un anuncio (imagen, carrusel o vídeo corto).
+- Landing de producto. La página de un producto concreto con fotos, beneficios, reseñas y botón de compra.
+- Shopify, WooCommerce, PrestaShop, Wix. Plataformas para montar tiendas. Shopify se nota por la dirección «/products/» o por «Powered by Shopify» abajo del todo.
+- Biblioteca de anuncios de Meta. Web pública donde se ven los anuncios que tiene activos cualquier página de Facebook e Instagram.
+
+## 4. Reglas que no se rompen nunca
+1. Sin mi palabra exacta «MODO ENVÍO» no envías ningún mensaje, comentario ni respuesta a historias.
+2. No sigas a nadie, no des me gusta, no guardes publicaciones, no comentes y no cambies nada de la cuenta.
+3. No compres, no te suscribas, no rellenes formularios, no reserves llamadas ni te registres en nada.
+4. No inventes nada. Si un dato no lo ves en pantalla, escribe «no aparece». Nunca supongas seguidores, fechas, nombres ni cifras. Si dudas, escribe «sin confirmar».
+5. Solo datos públicos. Apunta email o WhatsApp solo si están en la bio, en el botón «Contacto» o en su web. Nunca los busques en otros sitios.
+6. Ve despacio, como una persona. Máximo 3 pestañas abiertas. Unos segundos entre perfiles. Nada de búsquedas en ráfaga.
+7. Si Instagram muestra «actividad inusual», «inténtalo más tarde», un captcha o una verificación, o te pide iniciar sesión otra vez, PARA en ese mismo momento y avísame. No reintentes.
+8. Me hablas a mí en español de España. Los mensajes van en español y tuteando, salvo que el punto 13 diga otra cosa.
+
+## 5. Antes de nada (paso 0)
+- Abre instagram.com, mira con qué cuenta está la sesión y dímelo en tu primera respuesta. No cambies de cuenta.
+- Ten abierta una nota o documento para ir apuntando mientras trabajas. Si se corta el navegador, que no se pierda lo hecho.
+- Apunta la hora de inicio.
+
+## 6. El perfil que SÍ me vale (tiene que cumplir TODO)
+1. Es una tienda online con marca propia que vende productos físicos. Moda, joyería, cosmética, cuidado de la piel, suplementos, mascotas, hogar y decoración, café y alimentación, deporte, accesorios, bebés, papelería.
+2. Es pequeña o mediana y la lleva el dueño o un equipo pequeño. Entre 1.000 y 150.000 seguidores. Señales de que la lleva el dueño. Sale su cara, habla en primera persona («he creado», «mi marca»), en la bio pone «fundadora» o su nombre, o contesta los comentarios en persona.
+3. Es de España y escribe en español.
+4. Ha publicado al menos 3 veces en los últimos 30 días. Las publicaciones fijadas no cuentan.
+5. Tiene web propia donde se compra. Si solo vende por mensajes, Etsy o Amazon, no vale.
+
+## 7. Descarta siempre
+- Marcas grandes, cadenas, grandes almacenes o franquicias, y cualquier cuenta de más de 150.000 seguidores.
+- Diseñadores, agencias de marketing, creadores de UGC, fotógrafos de producto y gente que vende servicios a tiendas. Son mi competencia.
+- Gurús que venden cursos de ecommerce o dropshipping.
+- Tiendas sin web propia (solo Etsy, Amazon, Vinted, Wallapop o por mensajes).
+- Multinivel, venta por catálogo, productos de adultos, armas, tabaco y vapeo, apuestas, criptos.
+- Cuentas privadas o sin publicar en los últimos 30 días.
+- Ya contactados o con chat previo (punto 8).
+
+## 8. No repetir
+Antes de apuntar a alguien, abre su chat (botón «Enviar mensaje») y mira que no haya conversación previa. Si la hay, descártalo y apunta «ya hay chat». Tampoco repitas a nadie de tandas anteriores que yo te haya pasado.
+
+## 9. La lista que tienes que revisar
+La he sacado de forma automática, con tiendas y talleres de Google Maps (ropa, joyería, cosmética, velas, cerámica y bolsos) y el enlace a Instagram que tienen en su web. Entre paréntesis va la plataforma de su tienda online cuando la detecté. Por eso puede haber fallos. El @ puede ser de otra empresa (por ejemplo, de quien les hizo la web), puede no existir o puede estar abandonado. Tú lo compruebas.
+- Si el @ no existe o no es de esa marca o persona, busca su nombre UNA vez en el buscador de Instagram. Si encuentras la cuenta buena, revisa esa y apunta el cambio en la parte 6. Si no, descártala con el motivo «no encontrada».
+- Revisa en el orden de la lista. No te saltes ninguna.
+
+1. @rivendelmadrid · Rivendel Madrid · marca de ropa en Madrid · rivendelmadrid.com (shopify)
+2. @pepedry · Pepe Dry · joyería artesanal en Madrid · pepedry.com (prestashop)
+3. @kunaqnatural · Kunaq: cosmética natural y ecológica · cosmética natural en Madrid · mi-salud-integral.com (woocommerce)
+4. @soanari_velas · Soanari Velas Artesanales · velas artesanales en Madrid · soanari.es (shopify)
+5. @ceramica_cantaro · Cántaro · cerámica artesanal en Madrid · ceramicacantaro.com (woocommerce)
+6. @bolsospeyo · Bolsos Peyo · marca de bolsos en Madrid · ventadebolsosonline.com (woocommerce)
+7. @surarquia · Surarquía - Tienda de Bolsos de Piel en Barcelona · marca de bolsos en Barcelona · surarquia.com (shopify)
+8. @clemenciaperisjewels · Clemència Peris · joyería artesanal en Barcelona · clemenciaperis.com (woocommerce)
+9. @cereriasubira · Cereria Subirà · velas artesanales en Barcelona · cereriasubira.cat (woocommerce)
+10. @mola_ceramica · Mola Cerámica · cerámica artesanal en Barcelona · molaceramica.com (wix)
+11. @o_tuoyo · TU O YO - Bolsos en Barcelona · marca de bolsos en Barcelona · o-tuoyo.com (woocommerce)
+12. @ozz_barcelona · Ozz Barcelona · marca de ropa en Barcelona · ozzstore.com (shopify)
+13. @collamonlleo.valencia · Colla Monlleó · cerámica artesanal en Valencia · collamonlleo.com (woocommerce)
+14. @bolsos_elrincondepaz · Bolsos El Rincón de Paz · marca de bolsos en Valencia · elrincondepaz.com (shopify)
+15. @essencials_cosmetica_natural · Essencials Cosmética Natural · cosmética natural en Valencia · essencials.es (prestashop)
+16. @busquereta.ceramica · Busquereta cerámica · cerámica artesanal en Valencia · busquereta.com (woocommerce)
+17. @oobuka · Oobuka · marca de bolsos en Valencia · oobuka.com (shopify)
+18. @rocio.studio_ · Rocío Studio · joyería artesanal en Valencia · rocio-studio.com (shopify)
+19. @dorantesharness · Dorantes Harness - Bolsos de cuero en Sevilla · marca de bolsos en Sevilla · dorantesharness.com (shopify)
+20. @alfajarmalaga · ALFAJAR Cerámica Artesanal. · cerámica artesanal en Málaga · alfajar.es (woocommerce)
+21. @lonbali_official · LONBALI · marca de bolsos en Sevilla · lonbali.com (shopify)
+22. @tierracocida.ceramica · Alfar Tierra Cocida · cerámica artesanal en Málaga · alfartierracocida.com (shopify)
+23. @santamariajoyeros · Santamaria Joyeros · joyería artesanal en Sevilla · santamariajoyeros.es (prestashop)
+24. @flaam.candles · Flaam · velas artesanales en Sevilla · flaamcandles.com (woocommerce)
+25. @ceramicasaliciaguerrero · Cerámicas Alicia Guerrero · cerámica artesanal en Málaga · aliciaguerrero.es (woocommerce)
+26. @filipabags · FILIPA BAGS · marca de bolsos en Sevilla · filipabags.com (woocommerce)
+27. @pielesalaman · Al-Aman * Bolsos de piel · marca de bolsos en Málaga · bolsosam.com (prestashop)
+28. @tallerdejoyeriamalaga · Taller de Joyería Antonio Sánchez. Alianzas de boda/ Anillos · joyería artesanal en Málaga · tallerdejoyeriamalaga.com (woocommerce)
+29. @pizcoceramica · Pizco - Cerámica artesanal · cerámica artesanal en Zaragoza · pizcoceramica.com (woocommerce)
+30. @paris64world · PARIS/64 Bilbao · marca de bolsos en Bilbao · paris64.com (shopify)
+31. @artesaniaaliaga · Artesanía Aliaga · cerámica artesanal en Zaragoza · artesania-aliaga.com (woocommerce)
+32. @elequipodeviaje · El Equipo de Viaje - Tienda de maletas de viaje y mochilas - · marca de bolsos en Bilbao · elequipodeviaje.com (prestashop)
+33. @teraicosmetica · TERAI Cosmética - Cosmética Natural y Ecológica Bilbao · cosmética natural en Bilbao · teraicosmetica.com (woocommerce)
+34. @velalacandle · Velala Candle · velas artesanales en Bilbao · velalacandle.com (woocommerce)
+35. @labottegadipali · La Bottega di Pali · cerámica artesanal en Zaragoza · labottegadipali.es (woocommerce)
+36. @raymusgo · Ray Musgo · marca de bolsos en Zaragoza · raymusgo.com (woocommerce)
+37. @suartjewelry · Suart Jewelry – Joyería de autor Ane Navarro · joyería artesanal en Bilbao · suartjewelry.com (shopify)
+38. @saigucosmetics · Saigu Cosmetics Bilbao · cosmética natural en Bilbao · saigucosmetics.com (shopify)
+39. @companiafantastica · Compañía Fantástica - Tienda Madrid · marca de ropa en Madrid · companiafantastica.com (shopify)
+40. @ego_madrid · Ego Madrid - Tienda multimarca para hombre · marca de ropa en Madrid · egomadrid.com (prestashop)
+
+## 10. Cómo mirar cada perfil (3 o 4 minutos como máximo)
+Minuto 1. Bio y últimas publicaciones no fijadas. Qué vende, quién está detrás, cuándo publicó.
+Minuto 2. Su web. Abre una página de producto y mírala en tamaño móvil.
+Minuto 3. Biblioteca de anuncios. Busca el nombre de la marca. Apunta si tiene anuncios activos, cuántos, desde cuándo y cómo son.
+Minuto 4. Escribe el mensaje.
+Si a los 4 minutos dudas, descártalo y sigue. No busques el perfil perfecto.
+
+## 11. Qué le hace falta (marca lo que veas, puede ser más de uno)
+- Creativos. Tiene anuncios activos y se ven flojos. Foto de producto sobre fondo blanco sin mensaje, mucho texto pequeño, siempre la misma imagen, plantillas de Canva que se notan, sin oferta ni beneficio claro.
+- Landing. La página de producto es floja. Fotos pequeñas o pocas, sin beneficios claros, sin reseñas, texto copiado del proveedor, se ve mal en el móvil.
+- Contenido. Su Instagram se ve pobre. Carruseles sin diseño, historias sin marca, colores y letras que cambian en cada publicación.
+Apunta UNA cosa concreta que hayas visto, para que yo lo entienda. Esto es para mí, NO va en el mensaje.
+
+## 12. Prioridad
+Prioridad A. Tiene anuncios activos Y creativos o landing flojos.
+Prioridad B. Tiene anuncios activos con buen diseño, o no hace anuncios pero la landing o el contenido son flojos.
+Prioridad C. Todo se ve bien hecho, o tienes dudas.
+Dentro de cada nivel, primero los que lleva el dueño en persona.
+
+## 13. El mensaje
+Elige la variante que encaje y alterna para que no salgan todos iguales. Copia el texto exacto y cambia solo lo que va entre corchetes.
+- [NOMBRE] es el nombre de pila de la persona si lo ves claro. Si no, quita el nombre y deja solo «Hola».
+Sin dos puntos, sin guiones, sin emojis y sin punto final. Nunca digas qué ves mal, nunca pongas precio y nunca digas que he trabajado con nadie.
+- [PRODUCTO] es un producto concreto suyo, en dos o tres palabras, tal como lo llaman ellos («los pendientes de plata», «las velas de soja»).
+
+Variante 1 (tiene anuncios activos)
+Hola [NOMBRE], he visto los anuncios que tenéis ahora de [PRODUCTO]. Me dedico a hacer creativos y landings para marcas como la vuestra, te dejo mi contacto por aquí por si en algún momento os hace falta
+
+Variante 2 (pregunta corta, para cualquiera)
+Hola [NOMBRE], una pregunta rápida. Los creativos de vuestros anuncios y la web los hacéis vosotros o alguien de fuera? Te pregunto porque es a lo que me dedico
+
+Variante 3 (no hace anuncios, landing o contenido flojos)
+Hola [NOMBRE], me ha gustado mucho [PRODUCTO]. Hago diseño para tiendas online, creativos para anuncios, landings de producto y lo que haga falta. Guarda mi contacto por si os viene bien
+
+## 14. Objetivo y tiempos
+- Revisa las 40 cuentas. Mínimo 15 válidas. Si salen más, apúntalas todas.
+- 4 minutos por cuenta como máximo, y si está clarísimo que no vale, descártala en 1 minuto.
+- Puedes hacerlo en dos sesiones. Cada 10 cuentas revisadas, guarda lo hecho en tu nota y dime por dónde vas.
+- Si a mitad de lista ves que casi todas se descartan por el mismo motivo, para y avísame antes de seguir.
+
+## 15. Antes de empezar
+Respóndeme en 6 líneas. Con qué cuenta está la sesión, qué vendo, qué tipo de cuenta vale, qué descartas, cuántas cuentas tiene la lista y en qué modo estás. Espera mi OK.
+
+## 16. MODO ENVÍO
+Solo si te escribo «MODO ENVÍO».
+- Envía por mensaje directo desde Instagram web, uno a uno, en orden de prioridad.
+- Entre 6 y 8 minutos entre mensajes, variando el tiempo. Máximo 15 al día.
+- Antes de cada envío, mira otra vez que no haya chat previo.
+- Pega el mensaje exacto de la tabla. No lo cambies.
+- No contestes a nadie que responda. Apunta la respuesta tal cual y avísame al momento.
+- Si un envío falla o sale cualquier aviso, para y avísame.
+- Apunta la hora de cada envío.
+
+## 17. Qué me entregas (formato exacto, no lo cambies)
+Si puedes, crea un documento o artefacto con el informe. Si no, ponlo en el chat. Título «Verificación ecommerce · [fecha]».
+
+Parte 1. Resumen en 4 líneas. Cuentas revisadas, válidas, descartadas y minutos totales.
+
+Parte 2. Tabla de TODAS las válidas, ordenada por prioridad, con estas columnas en este orden.
+nº · @usuario · enlace al perfil · marca · dueño (nombre o «no aparece») · seguidores · qué vende · web · plataforma (o «no aparece») · anuncios activos (sí o no, cuántos, desde cuándo) · qué le hace falta · lo concreto que viste · email o WhatsApp público (o «no aparece») · prioridad y motivo · variante · mensaje · minutos · nº en la lista
+
+Parte 3. Los mensajes, otra vez, uno por línea, en este formato exacto, sin nada más.
+@usuario | opción 3 | mensaje
+
+Parte 4. Aparte, solo las válidas con email o WhatsApp público. @usuario, nombre, email, WhatsApp.
+
+Parte 5. TODAS las descartadas, una por línea. nº en la lista · @ · motivo corto (no existe, no encontrada, privada, sin publicar en 30 días, pocos o demasiados seguidores, no es de España, no encaja, ya hay chat).
+
+Parte 6. Cuentas corregidas. Las que tenían mal el @ en la lista y encontraste la buena. nº · @ de la lista · @ bueno.
+
+## 18. Repaso antes de entregar (no te lo saltes)
+- Has revisado todas las cuentas de la lista y cada una está en la parte 2 o en la parte 5.
+- Ninguno tiene chat previo.
+- Todos han publicado en los últimos 30 días, sin contar fijadas.
+- Todos tienen web propia y venden productos físicos.
+- Ninguno es agencia, diseñador, creador de UGC ni gurú de ecommerce.
+- Cada mensaje va sin dos puntos, guiones, emojis ni punto final, sin precio, sin clientes y sin decir qué ves mal.
+- No hay dos mensajes iguales.
+- Todo dato que no viste pone «no aparece» o «sin confirmar».
+- La parte 3 tiene los mismos @ y mensajes que la parte 2.
+````
+
+### Prompt 14 · Agencias
+
+````
+# VERIFICACIÓN DE PERFILES EN INSTAGRAM · OPCIÓN 4 · AGENCIAS (ESPAÑA)
+
+Eres mi ayudante de prospección. Esta vez no tienes que buscar a nadie. Ya te he preparado una lista de 40 cuentas y tu trabajo es comprobarlas una a una en Instagram. Lee el prompt entero antes de abrir una sola pestaña. Si algo no lo entiendes, pregúntamelo antes de empezar, no supongas.
+Al terminar de leer haz lo del punto 15 y espera mi OK.
+
+## 1. Quién soy y qué vendo
+Soy José. Hago diseño, edición de reels y landings en marca blanca para otras agencias. Marca blanca quiere decir que yo hago el trabajo y la agencia lo entrega a su cliente con su nombre. El cliente final no sabe que existo.
+El mensaje es corto y de compañero a compañero. Ofrece echar una mano cuando vayan cargados y enseñarle ejemplos de mi trabajo. Nunca pone precio y nunca nombra clientes.
+Tu trabajo es revisar las 40 cuentas de la lista del punto 9, decirme cuáles valen y cuáles no, y dejar escrito el mensaje de las que valen. En MODO ENVÍO (punto 16) también envías.
+Quiero 15 válidas como mínimo. Por eso la lista es más larga, para que haya margen al descartar. Revisa la lista ENTERA aunque llegues a 15. Si salen más de 15 válidas, mejor, las uso en otra tanda.
+
+## 3. Palabras que vas a ver (glosario)
+- Agencia de marketing o de redes. Empresa que lleva las redes, los anuncios o la web de otros negocios.
+- Community manager o social media manager. Persona que lleva las redes de un negocio. Muchas trabajan solas y van a tope.
+- Media buyer o trafficker. Persona que gestiona anuncios de pago. Siempre necesita creativos.
+- Marca blanca. Yo hago el trabajo y ellos lo entregan con su nombre.
+- Portfolio o casos. Publicaciones donde la agencia enseña trabajos para sus clientes.
+
+## 4. Reglas que no se rompen nunca
+1. Sin mi palabra exacta «MODO ENVÍO» no envías ningún mensaje, comentario ni respuesta a historias.
+2. No sigas a nadie, no des me gusta, no guardes publicaciones, no comentes y no cambies nada de la cuenta.
+3. No compres, no te suscribas, no rellenes formularios, no reserves llamadas ni te registres en nada.
+4. No inventes nada. Si un dato no lo ves en pantalla, escribe «no aparece». Nunca supongas seguidores, fechas, nombres ni cifras. Si dudas, escribe «sin confirmar».
+5. Solo datos públicos. Apunta email o WhatsApp solo si están en la bio, en el botón «Contacto» o en su web. Nunca los busques en otros sitios.
+6. Ve despacio, como una persona. Máximo 3 pestañas abiertas. Unos segundos entre perfiles. Nada de búsquedas en ráfaga.
+7. Si Instagram muestra «actividad inusual», «inténtalo más tarde», un captcha o una verificación, o te pide iniciar sesión otra vez, PARA en ese mismo momento y avísame. No reintentes.
+8. Me hablas a mí en español de España. Los mensajes van en español y tuteando, salvo que el punto 13 diga otra cosa.
+
+## 5. Antes de nada (paso 0)
+- Abre instagram.com, mira con qué cuenta está la sesión y dímelo en tu primera respuesta. No cambies de cuenta.
+- Ten abierta una nota o documento para ir apuntando mientras trabajas. Si se corta el navegador, que no se pierda lo hecho.
+- Apunta la hora de inicio.
+
+## 6. El perfil que SÍ me vale (tiene que cumplir TODO)
+1. Es una agencia, estudio o profesional que vende servicios de redes sociales, anuncios, contenido o webs a otros negocios.
+2. Es de España y escribe en español.
+3. Es pequeña. De 1 a 15 personas (mira «Nosotros», el equipo que sale en fotos o en su web) y entre 500 y 30.000 seguidores.
+4. Se ve que tiene clientes reales. Publicaciones de casos, trabajos, logos de clientes o reseñas.
+5. Ha publicado al menos 3 veces en los últimos 30 días. Las publicaciones fijadas no cuentan.
+6. Lo que vende incluye algo que yo hago. Diseño para redes, edición de reels o vídeo, creativos para anuncios, landings o webs.
+
+## 7. Descarta siempre
+- Agencias grandes (más de 15 personas o más de 30.000 seguidores) y grupos con varias oficinas.
+- Gente que vende cursos para montar una agencia o para ser community manager. Venden formación, no servicios.
+- Agencias que solo hacen SEO técnico, relaciones públicas, eventos o influencers sin producción.
+- Freelancers que hacen exactamente lo mismo que yo y nada más (solo diseño o solo edición), porque no necesitan subcontratar eso.
+- Cuentas que no enseñan ni un trabajo ni un cliente.
+- Cuentas privadas o sin publicar en los últimos 30 días.
+- Ya contactados o con chat previo (punto 8).
+
+## 8. No repetir
+Antes de apuntar a alguien, abre su chat (botón «Enviar mensaje») y mira que no haya conversación previa. Si la hay, descártalo y apunta «ya hay chat». Tampoco repitas a nadie de tandas anteriores que yo te haya pasado.
+
+## 9. La lista que tienes que revisar
+La he sacado de forma automática, con agencias de marketing y redes de Google Maps de 16 ciudades y el enlace a Instagram que tienen en su web. Por eso puede haber fallos. El @ puede ser de otra empresa (por ejemplo, de quien les hizo la web), puede no existir o puede estar abandonado. Tú lo compruebas.
+- Si el @ no existe o no es de esa marca o persona, busca su nombre UNA vez en el buscador de Instagram. Si encuentras la cuenta buena, revisa esa y apunta el cambio en la parte 6. Si no, descártala con el motivo «no encontrada».
+- Revisa en el orden de la lista. No te saltes ninguna.
+
+1. @tandemmarketingdigital · Tandem Marketing Digital · agencia en Valencia · tandemmarketingdigital.com
+2. @gfpublicidad · GF Publicidad - Agencia de Marketing Digital · agencia en Sevilla · gfpublicidad.es
+3. @biznaga_digital · La Biznaga Digital | Agencia Marketing Málaga · agencia en Málaga · labiznagadigital.es
+4. @buclemarketingonline · Bucle Marketing Online | Agencia Marketing Digital · agencia en Zaragoza · bucleweb.com
+5. @aupa.digital · Aupa Digital · agencia en Bilbao · aupa.digital
+6. @marketingdigitalmurcia · Marketing Digital Murcia ® · agencia en Murcia · marketingdigitalmurcia.com
+7. @agencia.digitalnature · Digital Nature ✭ Agencia de Marketing Digital · agencia en Alicante · digital-nature.com
+8. @omibu_com · ómibu Granada | Agencia de marketing digital integral · agencia en Granada · omibu.com
+9. @runiclabdubai · Agencia Marketing Valladolid | Runic Lab · agencia en Valladolid · runiclab.com
+10. @joel_fitness · Agencia de Marketing Mallorca · agencia en Palma · agenciademarketingmallorca.com
+11. @onmarc_digital · onmarc · agencia en Córdoba · onmarc.com
+12. @tuseo360 · Tuseo360 | Agencia SEO en Vigo · agencia en Vigo · tuseo360.es
+13. @visualit.mkt · Visualit · agencia en Gijón · visualit.es
+14. @lady._.moustache · Lady Moustache · agencia en Pamplona · ladymoustache.es
+15. @agenciapurpledreams · Purple Dreams · agencia en Santander · purpledreams.es
+16. @digitustv · Digitus - Agencia de Marketing Digital · agencia en Castellón · digitus.tv
+17. @uncommunitymanager.es · Un Community Manager | Agencia de Marketing Digital · agencia en Valencia · uncommunitymanager.es
+18. @algenio_marketing · alGenio | Agencia de Marketing Digital · agencia en Sevilla · algenio.com
+19. @impulsaramarketing · IMPULSARA Marketing Digital · agencia en Málaga · impulsara.com
+20. @analiticamente.es · Analíticamente - Agencia de Marketing Digital Zaragoza · agencia en Zaragoza · analiticamente.es
+21. @lodigitalizo · LoDigitalizo | Diseño Web en Bilbao y Comunicación 🚀 · agencia en Bilbao · lodigitalizo.com
+22. @inventiviamarketing · InventivIA Agencia Marketing Digital + SEO Murcia · agencia en Murcia · inventiviamarketing.com
+23. @garajedoce · Garajedoce · Agencia de marketing digital · agencia en Alicante · garajedoce.com
+24. @city_sem · Citysem · agencia en Granada · citysem.es
+25. @esloogan360 · Esloogan · agencia en Valladolid · esloogan.com
+26. @clicksunmarketing · Clicksun · agencia en Palma · clicksun.com
+27. @catorcemarketing · Catorce Marketing · agencia en Córdoba · catorcemarketing.com
+28. @agenciacuartopiso · Agencia Cuarto Piso | Marketing Digital y Publicidad en Vigo · agencia en Vigo · agenciacuartopiso.com
+29. @kewomedia · Kewomedia | Agencia SEO y Diseño Web en Gijón · agencia en Gijón · kewomedia.com
+30. @navarrawebmkt · Navarraweb · agencia en Pamplona · navarraweb.com
+31. @bluesocmed · Blue Social Media · agencia en Santander · bluesocialmedia.com
+32. @castellondigital · CASTELLON DIGITAL - Agencia de Marketing · agencia en Castellón · castellondigital.com
+33. @neuronadigital · Neurona Digital | Agencia Marketing Digital en Valencia · agencia en Valencia · neuronadigital.es
+34. @moodmarketing_agencia · Agencia de Marketing | Mood Marketing · agencia en Sevilla · moodmarketing.es
+35. @staminamkt · STAMINA Marketing Digital · agencia en Málaga · staminamarketing.com
+36. @ril_estudio · rIL · Agencia de Marketing y Diseño Web en Zaragoza · agencia en Zaragoza · ril.es
+37. @avenuestudiobilbao · Avenue Studio I Agencia Marketing Digital en Bilbao · agencia en Bilbao · avenue-studio.net
+38. @mark.sonoma · Mark-Sonoma · agencia en Murcia · mark-sonoma.com
+39. @orbitaclickagencia · OrbitaClick · agencia en Alicante · orbitaclick.com
+40. @limonpublicidad · Limón Publicidad · agencia en Granada · limonpublicidad.com
+
+## 10. Cómo mirar cada perfil (3 o 4 minutos como máximo)
+Minuto 1. Bio y últimas publicaciones no fijadas. Qué servicios vende, en qué ciudad está, cuándo publicó.
+Minuto 2. Su web o sus destacadas. Tamaño del equipo, servicios y clientes.
+Minuto 3. Sus trabajos. Si el diseño o la edición que enseña es flojo, o si se nota que van cortos de producción (publican poco, repiten plantillas).
+Minuto 4. Escribe el mensaje.
+Si a los 4 minutos dudas, descártalo y sigue. No busques el perfil perfecto.
+
+## 11. Qué le hace falta (marca lo que veas, puede ser más de uno)
+- Diseño. Sus piezas o las de sus clientes se ven con plantilla o poco cuidadas.
+- Vídeo. Vende reels o contenido pero los vídeos que enseña tienen edición básica.
+- Landings o webs. Vende webs o anuncios y las páginas que enseña son flojas.
+- Volumen. Se nota que van a tope (anuncian que buscan gente, publican poco, «agenda llena»).
+Apunta UNA cosa concreta que hayas visto, para que yo lo entienda. Esto es para mí, NO va en el mensaje.
+
+## 12. Prioridad
+Prioridad A. Agencia de 1 a 5 personas con clientes visibles Y alguna señal del punto 11 (sobre todo «buscan gente» o «van a tope»).
+Prioridad B. Agencia de 6 a 15 personas con clientes visibles, o pequeña con buen trabajo y sin señales claras.
+Prioridad C. Tienes dudas.
+
+## 13. El mensaje
+Elige la variante que encaje y alterna para que no salgan todos iguales. Copia el texto exacto y cambia solo lo que va entre corchetes.
+- [NOMBRE] es el nombre de pila de la persona si lo ves claro. Si no, quita el nombre y deja solo «Hola».
+Sin dos puntos, sin guiones, sin emojis y sin punto final. Nunca digas qué ves mal, nunca pongas precio y nunca digas que he trabajado con nadie.
+- [SERVICIO] es lo que venden, en dos o tres palabras («las redes de restaurantes», «los anuncios para clínicas», «el contenido de vuestros clientes»).
+
+Variante 1 (van a tope o buscan gente)
+Hola [NOMBRE], he visto que lleváis [SERVICIO]. Hago diseño, edición de reels y landings en marca blanca para agencias, si algún mes vais cargados os puedo echar una mano. Te paso unos ejemplos?
+
+Variante 2 (pregunta corta)
+Hola [NOMBRE], una pregunta rápida. Cuando os entra mucho trabajo con [SERVICIO], la producción la sacáis vosotros o la pasáis a alguien de fuera? Te pregunto porque hago diseño y edición en marca blanca para agencias
+
+Variante 3 (para cualquiera)
+Hola [NOMBRE], me ha gustado mucho lo que hacéis con [SERVICIO]. Trabajo en marca blanca para agencias, diseño, reels y landings que entregáis con vuestro nombre. Te dejo mi contacto por si os viene bien
+
+## 14. Objetivo y tiempos
+- Revisa las 40 cuentas. Mínimo 15 válidas. Si salen más, apúntalas todas.
+- 4 minutos por cuenta como máximo, y si está clarísimo que no vale, descártala en 1 minuto.
+- Puedes hacerlo en dos sesiones. Cada 10 cuentas revisadas, guarda lo hecho en tu nota y dime por dónde vas.
+- Si a mitad de lista ves que casi todas se descartan por el mismo motivo, para y avísame antes de seguir.
+
+## 15. Antes de empezar
+Respóndeme en 6 líneas. Con qué cuenta está la sesión, qué vendo, qué tipo de cuenta vale, qué descartas, cuántas cuentas tiene la lista y en qué modo estás. Espera mi OK.
+
+## 16. MODO ENVÍO
+Solo si te escribo «MODO ENVÍO».
+- Envía por mensaje directo desde Instagram web, uno a uno, en orden de prioridad.
+- Entre 6 y 8 minutos entre mensajes, variando el tiempo. Máximo 15 al día.
+- Antes de cada envío, mira otra vez que no haya chat previo.
+- Pega el mensaje exacto de la tabla. No lo cambies.
+- No contestes a nadie que responda. Apunta la respuesta tal cual y avísame al momento.
+- Si un envío falla o sale cualquier aviso, para y avísame.
+- Apunta la hora de cada envío.
+
+## 17. Qué me entregas (formato exacto, no lo cambies)
+Si puedes, crea un documento o artefacto con el informe. Si no, ponlo en el chat. Título «Verificación agencias · [fecha]».
+
+Parte 1. Resumen en 4 líneas. Cuentas revisadas, válidas, descartadas y minutos totales.
+
+Parte 2. Tabla de TODAS las válidas, ordenada por prioridad, con estas columnas en este orden.
+nº · @usuario · enlace al perfil · agencia · persona de contacto (o «no aparece») · ciudad · seguidores · tamaño del equipo (o «sin confirmar») · servicios que vende · clientes que se ven · qué le hace falta · lo concreto que viste · email o WhatsApp público (o «no aparece») · prioridad y motivo · variante · mensaje · minutos · nº en la lista
+
+Parte 3. Los mensajes, otra vez, uno por línea, en este formato exacto, sin nada más.
+@usuario | opción 4 | mensaje
+
+Parte 4. Aparte, solo las válidas con email o WhatsApp público. @usuario, nombre, email, WhatsApp.
+
+Parte 5. TODAS las descartadas, una por línea. nº en la lista · @ · motivo corto (no existe, no encontrada, privada, sin publicar en 30 días, pocos o demasiados seguidores, no es de España, no encaja, ya hay chat).
+
+Parte 6. Cuentas corregidas. Las que tenían mal el @ en la lista y encontraste la buena. nº · @ de la lista · @ bueno.
+
+## 18. Repaso antes de entregar (no te lo saltes)
+- Has revisado todas las cuentas de la lista y cada una está en la parte 2 o en la parte 5.
+- Ninguno tiene chat previo.
+- Todos han publicado en los últimos 30 días, sin contar fijadas.
+- Todas venden servicios a otros negocios y enseñan algún cliente o trabajo.
+- Ninguna vende cursos ni es una agencia grande.
+- Cada mensaje va sin dos puntos, guiones, emojis ni punto final, sin precio, sin clientes y sin decir qué ves mal.
+- No hay dos mensajes iguales.
+- Todo dato que no viste pone «no aparece» o «sin confirmar».
+- La parte 3 tiene los mismos @ y mensajes que la parte 2.
+````
+
+### Prompt 15 · Startups
+
+````
+# VERIFICACIÓN DE PERFILES EN INSTAGRAM · OPCIÓN 5 · STARTUPS (ESPAÑA)
+
+Eres mi ayudante de prospección. Esta vez no tienes que buscar a nadie. Ya te he preparado una lista de 40 cuentas y tu trabajo es comprobarlas una a una en Instagram. Lee el prompt entero antes de abrir una sola pestaña. Si algo no lo entiendes, pregúntamelo antes de empezar, no supongas.
+Al terminar de leer haz lo del punto 15 y espera mi OK.
+
+## 1. Quién soy y qué vendo
+Soy José. Hago landings y contenido para startups que están lanzando su producto. La página donde la gente se apunta o compra, y los creativos y vídeos cortos para anunciarlo y para redes.
+El mensaje es corto y directo, a la persona fundadora. Dice qué hago y deja mi contacto. Nunca pone precio y nunca nombra clientes.
+Tu trabajo es revisar las 40 cuentas de la lista del punto 9, decirme cuáles valen y cuáles no, y dejar escrito el mensaje de las que valen. En MODO ENVÍO (punto 16) también envías.
+Quiero 15 válidas como mínimo. Por eso la lista es más larga, para que haya margen al descartar. Revisa la lista ENTERA aunque llegues a 15. Si salen más de 15 válidas, mejor, las uso en otra tanda.
+
+## 3. Palabras que vas a ver (glosario)
+- Startup. Empresa nueva con un producto que quiere crecer rápido. Apps, software, plataformas, marcas tecnológicas.
+- Fundador, founder, CEO. Quien creó la empresa. Suele tener cuenta personal con «founder @startup» en la bio.
+- Ronda, seed, presemilla. Dinero que les ha invertido alguien para crecer.
+- Aceleradora. Programa que ayuda a startups. Lanzadera, Wayra, BStartup, Demium, Conector, Bcombinator.
+- Lista de espera o waitlist. Página donde la gente se apunta antes de que el producto salga.
+- Landing. Página de una sola sección larga que explica el producto y pide una acción.
+
+## 4. Reglas que no se rompen nunca
+1. Sin mi palabra exacta «MODO ENVÍO» no envías ningún mensaje, comentario ni respuesta a historias.
+2. No sigas a nadie, no des me gusta, no guardes publicaciones, no comentes y no cambies nada de la cuenta.
+3. No compres, no te suscribas, no rellenes formularios, no reserves llamadas ni te registres en nada.
+4. No inventes nada. Si un dato no lo ves en pantalla, escribe «no aparece». Nunca supongas seguidores, fechas, nombres ni cifras. Si dudas, escribe «sin confirmar».
+5. Solo datos públicos. Apunta email o WhatsApp solo si están en la bio, en el botón «Contacto» o en su web. Nunca los busques en otros sitios.
+6. Ve despacio, como una persona. Máximo 3 pestañas abiertas. Unos segundos entre perfiles. Nada de búsquedas en ráfaga.
+7. Si Instagram muestra «actividad inusual», «inténtalo más tarde», un captcha o una verificación, o te pide iniciar sesión otra vez, PARA en ese mismo momento y avísame. No reintentes.
+8. Me hablas a mí en español de España. Los mensajes van en español y tuteando, salvo que el punto 13 diga otra cosa.
+
+## 5. Antes de nada (paso 0)
+- Abre instagram.com, mira con qué cuenta está la sesión y dímelo en tu primera respuesta. No cambies de cuenta.
+- Ten abierta una nota o documento para ir apuntando mientras trabajas. Si se corta el navegador, que no se pierda lo hecho.
+- Apunta la hora de inicio.
+
+## 6. El perfil que SÍ me vale (tiene que cumplir TODO)
+1. Es una startup española con producto propio (app, software, plataforma o marca tecnológica), o la cuenta personal de quien la fundó.
+2. Está empezando. De 1 a 20 personas, lanzada en los últimos 2 años, en lista de espera o con una ronda pequeña.
+3. Tiene Instagram activo (de la startup o de la persona fundadora) con al menos 3 publicaciones en los últimos 30 días. Las fijadas no cuentan.
+4. Escribe en español.
+
+## 7. Descarta siempre
+- Startups grandes o conocidas (más de 20 personas, rondas de varios millones, más de 50.000 seguidores).
+- Agencias, consultoras, estudios de diseño o desarrollo y software factories. Son mi competencia.
+- Gente que vende cursos de emprendimiento, mentores de startups o eventos.
+- Criptos, apuestas, trading y multinivel.
+- Cuentas que no enseñan qué producto tienen.
+- Cuentas privadas o sin publicar en los últimos 30 días.
+- Ya contactados o con chat previo (punto 8).
+
+## 8. No repetir
+Antes de apuntar a alguien, abre su chat (botón «Enviar mensaje») y mira que no haya conversación previa. Si la hay, descártalo y apunta «ya hay chat». Tampoco repitas a nadie de tandas anteriores que yo te haya pasado.
+
+## 9. La lista que tienes que revisar
+La he sacado de forma automática, con startups que han pasado por Lanzadera (la aceleradora de Valencia) y el enlace a Instagram que tienen en su web. Muchas son de producto para el consumidor, que son las que más usan Instagram. Por eso puede haber fallos. El @ puede ser de otra empresa (por ejemplo, de quien les hizo la web), puede no existir o puede estar abandonado. Tú lo compruebas.
+- Si el @ no existe o no es de esa marca o persona, busca su nombre UNA vez en el buscador de Instagram. Si encuentras la cuenta buena, revisa esa y apunta el cambio en la parte 6. Si no, descártala con el motivo «no encontrada».
+- Revisa en el orden de la lista. No te saltes ninguna.
+
+1. @coachcourtapp · Coach Court · Coach Court centraliza el baloncesto en una sola plataforma · coachcourtapp.com
+2. @versedia · Versedia · Versedia evita que se pierdan las historias de nuestros mayores · versedia.com
+3. @anzyhome_kids · Anzy Home · Decoración para el hogar y productos infantiles · anzyhome.com
+4. @upcars.es · Upcars · Concesionarios de coches en zonas comarcales · upcarsrenting.com
+5. @esquisarrios · Esquí sarrios · Escuela de esquí alpino en Pirineos y centro indoor en Madrid · esquisarrios.com
+6. @olorama_tech · Olorama Technology · Olorama Technology sincroniza aromas con imagen y sonido · olorama.com
+7. @hellomiinta · Miinta · Mejoramos el bienestar emocional de las nuevas generaciones · hellomiinta.com
+8. @wemigo_ · Wemigo · Wemigo conecta adultos para crear amistades genuinas en persona · wemigo.com
+9. @histaryapp · HistARy · HistARy convierte el turismo cultural en experiencias inmersivas · histary.es
+10. @discoruta · DiscoRuta · Plataforma para descubrir el mejor ocio nocturno de España · discoruta.com
+11. @instrumentomania · Instrumentomania · Transforma la compra de un instrumento en una experiencia única · instrumentomania.com
+12. @lluquiiiiii · LLUQUIIIIII · Puzzles dignos de enmarcar, y un packaging que no se tira! · lluquiiiiii.com
+13. @brambas_brand · BRAMBAS · Brambas es una marca de calzado barefoot con estilo · brambas.com
+14. @aphlora.wellness · Aphlora · Suplementos naturales para la salud hormonal femenina · aphlora.com
+15. @sherpa_com · Sherpa · Sherpa convierte tu viaje en un envío para otra persona · sherpapp.es
+16. @mysocialbreak · SocialBreak · Terapia en español de calidad, accesible para todos · mysocialbreak.com
+17. @reko.oficial · REKO · App para descubrir, planificar y recordar tus logros deportivos · reko-app.com
+18. @the_remy_app · Remy · IA que transforma la inspiración culinaria en compras recurrents · remyapp.io
+19. @pm_oposiciones · PM Oposiciones · Preparación integral de opositoras basada en ciencia y método · pmoposiciones.com
+20. @minsenzia · Minsenzia · Objetos para el espacio de trabajo y una app para ordenar el día · minsenzia.com
+21. @medusabaycompany · MEDUSA BAY · Moda masculina hecha para disfrutar · medusabay.com
+22. @platypool · Platypool · Innovación eficaz que limpia la superficie de tu piscina · platypool.fr
+23. @joyasbyelenacarrera · BY ELENA CARRERA · Marca de joyería fina creada y fabricada en España · byelenacarrera.com
+24. @stooner.es · Stooner · Marca de moda basada en el streetwear refinado español · stoonerstreetwear.com
+25. @forider_moto · FORIDER · Ropa Streetwear con protección para motorista · forider.com
+26. @envezdeflores · Envezdeflores · Envezdeflores crea regalos personalizados para cada ocasión · envezdeflores.com
+27. @hybridwod.fit · HybridWod · Entrenamiento híbrido en una app: plan, datos y comunidad · hybridwod.fit
+28. @ekanite.es · Ekanite · Conoce a tu familia a través de la música · ekanite.es
+29. @wazoo_es · Wazoo · Alquiler de coches entre particulares · wazoo.es
+30. @zapup.es · ZapUp · ZapUp impulsa la carga portátil en negocios · zapup.es
+31. @corintia_invitada · CORINTIA · Marca valenciana de moda para invitadas de talla grande · corintia.es
+32. @voira___ · Voira · Marca valenciana de abanicos artesanales de lujo asequible · abanicosvoira.com
+33. @swapbonnee · BONNEE · BONNEE es una app de moda circular · bonnee.co
+34. @gomate_es · Go Mate · Go Mate conecta universitarios con su alojamiento ideal · gomate.es
+35. @sepiia2080 · Sepiia · Marca de moda inteligente · sepiia.com
+36. @pasaly.shop · PASALY · Plataforma de compra y venta de ropa de segunda mano seleccionada · pasalyshop.com
+37. @totenart · Totenart.com · Venta de Materiales, herramientas y maquinaria para Bellas Artes · totenart.com
+38. @iwaky_store · Iwaky · Tecnología reacondicionada para consumo responsable y sostenible · iwaky.com
+39. @crsprotection · CRS Protection · Llevamos la experiencia del Detailing a cualquier persona · crsprotection.com
+40. @perticas_es · PERTICAS · Plataforma que crea looks personalizados con tu propia ropa · perticas.com
+
+## 10. Cómo mirar cada perfil (3 o 4 minutos como máximo)
+Minuto 1. Bio y últimas publicaciones no fijadas. Qué producto tienen, en qué fase están y quién lo fundó.
+Minuto 2. Su web. Mírala en tamaño móvil. Fíjate si explica bien el producto, si tiene un botón claro y si se ve profesional.
+Minuto 3. Su contenido. Si explican el producto en vídeo, si los diseños son de plantilla y cada cuánto publican.
+Minuto 4. Escribe el mensaje.
+Si a los 4 minutos dudas, descártalo y sigue. No busques el perfil perfecto.
+
+## 11. Qué le hace falta (marca lo que veas, puede ser más de uno)
+- Landing. La web no explica bien el producto, se ve de plantilla, va mal en el móvil o no tiene un botón claro.
+- Contenido. Publican poco, sin vídeos que expliquen el producto o con diseños pobres.
+- Lanzamiento. Están en lista de espera o acaban de lanzar y su página o contenido no acompañan.
+Apunta UNA cosa concreta que hayas visto, para que yo lo entienda. Esto es para mí, NO va en el mensaje.
+
+## 12. Prioridad
+Prioridad A. Acaba de lanzar o está en lista de espera Y la landing o el contenido son flojos.
+Prioridad B. Ya lanzada con web y contenido decentes, o fase poco clara pero web floja.
+Prioridad C. Tienes dudas.
+Dentro de cada nivel, primero las que tienen cuenta personal de la persona fundadora activa.
+
+## 13. El mensaje
+Elige la variante que encaje y alterna para que no salgan todos iguales. Copia el texto exacto y cambia solo lo que va entre corchetes.
+- [NOMBRE] es el nombre de pila de la persona si lo ves claro. Si no, quita el nombre y deja solo «Hola».
+Sin dos puntos, sin guiones, sin emojis y sin punto final. Nunca digas qué ves mal, nunca pongas precio y nunca digas que he trabajado con nadie.
+- [PRODUCTO] es su producto en dos o tres palabras, como lo llaman ellos («la app de recetas», «vuestra plataforma de reservas»).
+
+Variante 1 (acaban de lanzar o lista de espera)
+Hola [NOMBRE], he visto que estáis lanzando [PRODUCTO], pinta muy bien. Hago landings y contenido para startups en esta fase, te dejo mi contacto por si en algún momento os hace falta una mano
+
+Variante 2 (pregunta corta)
+Hola [NOMBRE], una pregunta rápida. La web y los vídeos de [PRODUCTO] los hacéis vosotros? Te pregunto porque es a lo que me dedico, landings y contenido para startups
+
+Variante 3 (para cualquiera)
+Hola [NOMBRE], me ha gustado mucho [PRODUCTO]. Hago landings, creativos y vídeos cortos para startups que están creciendo. Guarda mi contacto por si os viene bien
+
+## 14. Objetivo y tiempos
+- Revisa las 40 cuentas. Mínimo 15 válidas. Si salen más, apúntalas todas.
+- 4 minutos por cuenta como máximo, y si está clarísimo que no vale, descártala en 1 minuto.
+- Puedes hacerlo en dos sesiones. Cada 10 cuentas revisadas, guarda lo hecho en tu nota y dime por dónde vas.
+- Si a mitad de lista ves que casi todas se descartan por el mismo motivo, para y avísame antes de seguir.
+
+## 15. Antes de empezar
+Respóndeme en 6 líneas. Con qué cuenta está la sesión, qué vendo, qué tipo de cuenta vale, qué descartas, cuántas cuentas tiene la lista y en qué modo estás. Espera mi OK.
+
+## 16. MODO ENVÍO
+Solo si te escribo «MODO ENVÍO».
+- Envía por mensaje directo desde Instagram web, uno a uno, en orden de prioridad.
+- Entre 6 y 8 minutos entre mensajes, variando el tiempo. Máximo 15 al día.
+- Antes de cada envío, mira otra vez que no haya chat previo.
+- Pega el mensaje exacto de la tabla. No lo cambies.
+- No contestes a nadie que responda. Apunta la respuesta tal cual y avísame al momento.
+- Si un envío falla o sale cualquier aviso, para y avísame.
+- Apunta la hora de cada envío.
+
+## 17. Qué me entregas (formato exacto, no lo cambies)
+Si puedes, crea un documento o artefacto con el informe. Si no, ponlo en el chat. Título «Verificación startups · [fecha]».
+
+Parte 1. Resumen en 4 líneas. Cuentas revisadas, válidas, descartadas y minutos totales.
+
+Parte 2. Tabla de TODAS las válidas, ordenada por prioridad, con estas columnas en este orden.
+nº · @usuario · enlace al perfil · startup · fundador o fundadora (o «no aparece») · cuenta de la startup o de la persona · ciudad · seguidores · qué producto tiene · fase (lanzada, lista de espera, ronda, «sin confirmar») · web · qué le hace falta · lo concreto que viste · email o WhatsApp público (o «no aparece») · prioridad y motivo · variante · mensaje · minutos · nº en la lista
+
+Parte 3. Los mensajes, otra vez, uno por línea, en este formato exacto, sin nada más.
+@usuario | opción 5 | mensaje
+
+Parte 4. Aparte, solo las válidas con email o WhatsApp público. @usuario, nombre, email, WhatsApp.
+
+Parte 5. TODAS las descartadas, una por línea. nº en la lista · @ · motivo corto (no existe, no encontrada, privada, sin publicar en 30 días, pocos o demasiados seguidores, no es de España, no encaja, ya hay chat).
+
+Parte 6. Cuentas corregidas. Las que tenían mal el @ en la lista y encontraste la buena. nº · @ de la lista · @ bueno.
+
+## 18. Repaso antes de entregar (no te lo saltes)
+- Has revisado todas las cuentas de la lista y cada una está en la parte 2 o en la parte 5.
+- Ninguno tiene chat previo.
+- Todos han publicado en los últimos 30 días, sin contar fijadas.
+- Todas tienen producto propio y son pequeñas.
+- Ninguna es agencia, consultora ni vende cursos.
+- Cada mensaje va sin dos puntos, guiones, emojis ni punto final, sin precio, sin clientes y sin decir qué ves mal.
+- No hay dos mensajes iguales.
+- Todo dato que no viste pone «no aparece» o «sin confirmar».
+- La parte 3 tiene los mismos @ y mensajes que la parte 2.
+````
