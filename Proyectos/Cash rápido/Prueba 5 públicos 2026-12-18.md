@@ -18,7 +18,7 @@ Prompts en [[Prompt prospección presentaciones]] y en la página https://claude
 
 15 negocios de Google Maps. Móvil, nota de 4,7 o más, Instagram enlazado desde Maps o desde su web, ninguno en el vault. Página de envío con mensaje, botón de WhatsApp, Instagram e ideas de reels por sector: https://claude.ai/artifact/8Mdd13ZPwjVFQ5aX8Cjwfk
 
-Mensaje (firma Claudia desde el 18 dic): «Hola, soy Claudia 👋 Me dedico a llevar el Instagram de negocios como el vuestro, os escribo los guiones de los reels y os los edito. Se me han ocurrido 3 ideas de reels para [NEGOCIO], os las paso?» (a Ismael, en tú).
+Mensajes (firma Claudia, en dos pasos desde el 18 dic). 1: «Hola, hablo con el dueño de [NEGOCIO]?» (a Ismael: «Hola, eres Ismael el entrenador?»). 2, solo si contesta: «Encantada! Soy Claudia 🙋‍♀️ me dedico a llevar el Instagram de negocios como el tuyo, te escribo los guiones de los reels y te los edito. Se me han ocurrido 3 ideas de reels para [NEGOCIO], te las paso?»
 
 | # | Negocio | Sector | Ciudad | Móvil | Instagram | Estado |
 |---|---|---|---|---|---|---|
