@@ -12,6 +12,6 @@ José ve que las webs a negocios locales no cierran online (gente mayor, piden i
 | 4 | Agencias pequeñas de marketing y redes | Instagram, Prompt 10 | Diseño, edición y landings en marca blanca | Prompt hecho |
 | 5 | Startups que están lanzando | Instagram, Prompt 11 | Landing y creativos de lanzamiento | Prompt hecho |
 
-Prompts en [[Prompt prospección presentaciones]]. Sin precio en el primer mensaje. Medir respuestas por opción.
+Prompts en [[Prompt prospección presentaciones]] y en la página https://claude.ai/artifact/H7SeoZJDLVaQaWPDLDZ1n6. Sin precio en el primer mensaje. Medir respuestas por opción.
 
 ## Respuestas
