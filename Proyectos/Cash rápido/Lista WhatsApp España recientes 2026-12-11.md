@@ -220,3 +220,40 @@ La manda Claudia, no José. Un solo mensaje, con pequeñas variaciones: «Hola! 
 | 18 | Reformas 40 | Miranda de Ebro | reformas | +34643233131 | Pendiente |
 | 19 | Qercus Jardinería | Miranda de Ebro | jardinería | +34631930988 | Pendiente |
 | 20 | Reformas e Instalaciones Lois | Sagunto | aire acondicionado | +34624853959 | Pendiente |
+
+## Tanda 9 · oferta 100 € (19 dic)
+
+Mismo método que la tanda 7, la que mejor funcionó (4 de 30 respondieron). 30 negocios sin web en 30 ciudades nuevas, todos con móvil y sin repetir ningún teléfono del vault. Mensajes. 1 «Buenas, eres el dueño de X?». 2 «Soy José, hago webs. Ya te he hecho una muestra de la tuya, gratis. Te la paso y le echas un vistazo??😁». 3, seguido del 2, «Si te gusta son 100 € pago único y te la quedas». La captura solo cuando diga que sí. Mínimo 4 min entre primeros mensajes. Página de envío https://claude.ai/artifact/ESyFKpMUuGzqWjZEoDk3Rw. Muestras en `/home/user/entregas/muestras_espana_9`.
+
+| # | Negocio | Ciudad | Sector | Teléfono | Estado |
+|---|---|---|---|---|---|
+| 1 | Taller Mecánico Avenida | Alcázar de San Juan | taller | +34673380052 | Pendiente |
+| 2 | Mecánica Ochogavia | Vila-real | taller | +34602729935 | Pendiente |
+| 3 | Pintor José A. Alkorta | Barakaldo | pintor | +34605724319 | Pendiente |
+| 4 | AF Automoción | Vilagarcía de Arousa | taller | +34722506144 | Pendiente |
+| 5 | Fontanería Alborán | Roquetas de Mar | fontanería | +34624223069 | Pendiente |
+| 6 | Fontanero Daniel | Lepe | fontanería | +34605416045 | Pendiente |
+| 7 | Hugo Fontanero | Manacor | fontanería | +34637132862 | Pendiente |
+| 8 | Rubén Mena Pintura | Valdemoro | pintor | +34619611003 | Pendiente |
+| 9 | Confortclima | La Línea de la Concepción | aire acondicionado | +34607687009 | Pendiente |
+| 10 | Jardinería Jorge | Torrejón de Ardoz | jardinería | +34601405994 | Pendiente |
+| 11 | Jaime Albors Fontanería y Electricidad | Alzira | electricista | +34699402159 | Pendiente |
+| 12 | Fontaneros Hermanos Santos | Coslada | fontanería | +34644653926 | Pendiente |
+| 13 | Carlos C.R. Carpintería | Hellín | carpintería | +34727780753 | Pendiente |
+| 14 | Jardines Arabí | Yecla | jardinería | +34606059948 | Pendiente |
+| 15 | Pintor Rubén Valencia | Xàtiva | pintor | +34614607592 | Pendiente |
+| 16 | BHCARS | Igualada | taller | +34612275901 | Pendiente |
+| 17 | SiL Electricista | Fuenlabrada | electricista | +34674821914 | Pendiente |
+| 18 | Novaplant Sur | Écija | jardinería | +34654374153 | Pendiente |
+| 19 | Fontanero Román Coronado | Benalmádena | fontanería | +34699853475 | Pendiente |
+| 20 | Kiko Palacios | Dénia | jardinería | +34659484331 | Pendiente |
+| 21 | Voltec Pro | Parla | electricista | +34643231144 | Pendiente |
+| 22 | Multiservicios Asnar | Águilas | reformas | +34629747656 | Pendiente |
+| 23 | Instalaciones y Ventanas Clemente | Avilés | aluminio | +34616413433 | Pendiente |
+| 24 | Reformas Rómulo | Aranda de Duero | reformas | +34614692637 | Pendiente |
+| 25 | Taller Castiñeiro | Narón | taller | +34642693096 | Pendiente |
+| 26 | Aluclem | Tortosa | aluminio | +34671548455 | Pendiente |
+| 27 | Arocena Fontanería | Irún | fontanería | +34670229407 | Pendiente |
+| 28 | Mudances Osona | Vic | mudanzas | +34722288048 | Pendiente |
+| 29 | Pinturas Molina | Sanlúcar de Barrameda | pintor | +34666341796 | Pendiente |
+| 30 | Electricidad Gea | Puente Genil | electricista | +34646366971 | Pendiente |
