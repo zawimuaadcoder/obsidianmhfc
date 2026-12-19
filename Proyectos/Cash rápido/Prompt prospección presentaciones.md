@@ -2400,3 +2400,16 @@ Repaso antes de entregar. Ninguno tiene chat previo. Ninguno está en el punto 1
 ## 14. Antes de empezar
 Respóndeme en 5 líneas. Con qué cuenta está la sesión, qué vendo, de dónde sacas los leads (seguidos, no seguidores), qué descartas y que no vas a enviar nada. Espera mi OK.
 ````
+
+### Corrección al Prompt 16 (19 dic)
+José ya escribió a casi todos los seguidos de Lucenator. Se pega en el mismo chat de Claude del navegador.
+
+````
+Corrección antes de seguir. A casi todos los seguidos de @lucenathor ya les he escrito yo a mano, así que no saques más leads de su lista. Haz exactamente lo mismo, pero con los seguidos de otros grandes del mismo círculo, en este orden.
+1. Paula Tier (yo lo tengo como @paulatier, comprueba que el usuario es ese y, si no, busca el correcto y dímelo antes de empezar)
+2. David Turu, @davituru
+3. Adrià Solà, @adriasolapastor
+Si con estos no llegas a 20 válidos, busca más grandes parecidos en las cuentas sugeridas de estos tres (españoles, de negocios, ventas, marketing o infoproductos y con más de 100.000 seguidores). Dime cuáles usas antes de abrir sus seguidos.
+Todo lo demás sigue igual. Comprueba el chat previo en cada uno, porque algunos también siguen a Lucenator y puede que ya les haya escrito. Para contar cuántas semillas lo siguen, @lucenathor sí cuenta. Si alguien sigue a Lucenator y a otra semilla, es prioridad A.
+Respóndeme en 3 líneas qué semillas vas a usar, en qué orden y que no vas a enviar nada. Espera mi OK.
+````
