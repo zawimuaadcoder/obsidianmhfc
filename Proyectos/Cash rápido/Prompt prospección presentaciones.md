@@ -2288,3 +2288,115 @@ Parte 6. Cuentas corregidas. Las que tenían mal el @ en la lista y encontraste 
 - Todo dato que no viste pone «no aparece» o «sin confirmar».
 - La parte 3 tiene los mismos @ y mensajes que la parte 2.
 ````
+
+## Prompt 16 · Seguidos de los grandes (19 dic)
+
+José escribió a mano a gente que sigue Lucenator (sus seguidos, no sus seguidores) y tuvo un par de respuestas. Este prompt lo repite con 4 semillas (@lucenathor, @javierrlucena, @davituru, @adriasolapastor). Cuenta personal, 20 válidos por tanda, comprueba chat previo y sube de prioridad a quien siguen 2 semillas o más. Mensajes del Prompt 3 (vídeo de 3 min). Página para copiarlo https://claude.ai/artifact/Fr9uhYjZiTViYDMPFsNAmb
+
+````
+# PROSPECCIÓN EN INSTAGRAM · LOS SEGUIDOS DE LOS GRANDES (CUENTA PERSONAL)
+
+Eres mi ayudante de prospección. Lee el prompt entero antes de abrir una sola pestaña. Si algo no lo entiendes, pregúntamelo antes de empezar, no supongas.
+Al terminar de leer haz lo del punto 14 y espera mi OK.
+
+## 1. Quién soy y qué vendo
+Soy José. Monto lanzamientos y sistemas de venta para creadores e infoproductores (landing, historias de venta, contenido y captación). He trabajado con David Turu, Lucenator y Adrià Solà, entre otros.
+El primer mensaje no vende. Ofrece grabarle un vídeo de 3 minutos con un par de ideas. A quien diga que sí, se lo grabo yo.
+Tu trabajo es dejarme una tanda de 20 perfiles válidos con su mensaje listo. No envías nada.
+
+## 2. La idea de este método (léelo bien, es lo más importante)
+No buscamos a los SEGUIDORES de los grandes. Buscamos a sus SEGUIDOS, la gente a la que ellos siguen.
+Un grande sigue a pocas personas, y casi siempre son sus clientes, sus alumnos, sus socios o creadores de su nivel que conoce. Es gente que ya vende o está a punto, y que se mueve en el mismo círculo que yo. Por eso responden.
+Lo he probado a mano con los seguidos de Lucenator y ha funcionado.
+
+## 3. Las cuentas semilla (de donde sacas los seguidos)
+1. Lucenator, @lucenathor
+2. Javi Lucena, @javierrlucena
+3. David Turu, @davituru
+4. Adrià Solà, @adriasolapastor
+Empieza por @lucenathor y ve en este orden. Si te pongo más semillas en el chat, van después de estas.
+Las semillas NO son leads. No les escribas nunca.
+
+## 4. Reglas que no se rompen nunca
+1. No envías mensajes, comentarios ni respuestas a historias. Solo preparas la lista.
+2. No sigas a nadie, no des me gusta, no guardes publicaciones, no veas historias y no cambies nada de la cuenta.
+3. No inventes nada. Si un dato no lo ves en pantalla, escribe «no aparece». Si dudas, escribe «sin confirmar». Nunca supongas seguidores, fechas, nombres ni cifras.
+4. Solo datos públicos. Apunta email o WhatsApp solo si están en la bio, en el botón «Contacto» o en su Linktree.
+5. Ve despacio, como una persona. Máximo 3 pestañas abiertas. Unos segundos entre perfiles. Scroll lento en la lista de seguidos.
+6. Si Instagram muestra «actividad inusual», «inténtalo más tarde», un captcha o una verificación, o te pide iniciar sesión otra vez, PARA en ese momento y avísame. No reintentes.
+7. Me hablas en español de España.
+
+## 5. Antes de nada (paso 0)
+- Abre instagram.com y comprueba que la sesión es la de @zawimuaad. Si es otra cuenta o no hay sesión, para y avísame.
+- La ventana del navegador tiene que ser ancha (más de 1.000 px). Con la ventana estrecha el botón «Enviar mensaje» no abre el chat y no puedes hacer el punto 9. Si está estrecha, avísame.
+- Abre una nota para ir apuntando mientras trabajas. Apunta la hora de inicio.
+
+## 6. Cómo sacar los seguidos, paso a paso
+a) Abre el perfil de la semilla y pulsa donde pone «X seguidos». Se abre una lista.
+b) Baja por la lista despacio. En cada fila ves el @ y el nombre. Ábrelo solo si tiene pinta de persona con negocio o marca personal (nombre de persona, «mentor», «coach», «formación», «CEO», un nicho en el nombre). Sáltate los que se ven claramente famosos, marcas grandes, medios, futbolistas, cantantes o cuentas personales de amigos.
+c) Revisa entre 60 y 80 filas de cada semilla. Si con una semilla no salen válidos, pasa a la siguiente.
+d) Cuando encuentres un perfil válido, mira también en qué otras semillas aparece. Para eso, en la lista de seguidos de cada semilla hay un buscador. Escribe el @ y mira si sale. Apunta cuántas semillas lo siguen (1, 2, 3 o 4). Hazlo solo con los válidos, no con todos.
+e) Apunta siempre de qué semilla lo has sacado.
+
+## 7. El perfil que SÍ me vale (tiene que cumplir TODO)
+1. Es una persona con negocio propio o marca personal. Vende formación, mentoría, comunidad, servicio o producto, o tiene audiencia y aún no vende (creador que puede lanzar su primer producto).
+2. Habla español. Prioridad España. Latinoamérica vale, pero marca el país.
+3. Tiene entre 3.000 y 300.000 seguidores.
+4. Ha publicado al menos 3 veces en los últimos 30 días. Las publicaciones fijadas con chincheta no cuentan. Para saber la fecha, abre la publicación y mira debajo.
+5. Sale él o ella en cámara o en fotos. No es una empresa sin cara.
+
+## 8. Descarta siempre
+- Las 4 semillas y cualquier otra cuenta de más de 300.000 seguidores.
+- Gente que trabaja para las semillas (setters, closers, editores, diseñadores, community managers de su equipo). Se ve en la bio («closer en», «equipo de», «editor de»).
+- Gente que vende lanzamientos, landings, presentaciones, diseño, edición o gestión de redes. Son competencia.
+- Gurús de dinero rápido, señales de trading, apuestas, cripto de pelotazo y multinivel.
+- Cuentas privadas, sin publicar en 30 días o sin persona detrás (memes, frases, repost).
+- Cualquiera de la lista del punto 10.
+
+## 9. Chat previo (obligatorio en cada válido)
+Ayer escribí a mano a varios seguidos de Lucenator. Por eso, antes de apuntar a alguien como válido, pulsa «Enviar mensaje» en su perfil y mira si ya hay conversación. Si la hay, aunque sea solo un mensaje mío, descártalo y apunta «ya hay chat». Cierra el chat sin escribir nada.
+
+## 10. Ya contactados (no repetir nunca)
+@_atcenter, @_grupojab, @_verovelasquez, @academia.granada, @academia_albanta, @academia_avanza, @academia_meraki_marta_miller, @academiapuertareal, @acespol.academia, @adiosdermatitis, @adrianaa.fitt, @adriasolapastor, @afcrenovables, @agencia.digitalnature, @agenciacuartopiso, @agenciapurpledreams, @ainhoamaiztegi.nutricion, @albabenitto, @albadiaz___, @albaladejo_fernando, @aleditofinanzas, @alejandrorubio.ceo, @alemanypajaron, @alfajarmalaga, @algenio_marketing, @almudenacordon, @almudenapsicologacoach, @almugmcoach, @amaya_fitness, @amin.., @amorela_beautysalon, @ana_santonja, @anadegroot, @analiticamente.es, @anasirvent_nutricion, @anazarce, @andrearojasnet, @andres.ia.pasosalexito, @anna_atencia, @anzyhome_kids, @aphlora.wellness, @araceli_micropigmentacion, @arantxa_coach, @arte_obras_, @artesaniaaliaga, @audio, @aupa.digital, @autoconocimientopractico, @autoescuelacuenca_av.barcelona, @avenuestudiobilbao, @azulenoterapias, @baenasolar, @barberia_jordan, @barbershop.leganes, @bastidadesign, @betaformacion, @biznaga_digital, @bloom.bdn, @bluesocmed, @bodaslabastilla, @bolsos_elrincondepaz, @bolsospeyo, @brambas_brand, @buclemarketingonline, @busquereta.ceramica, @campoenmedio, @capacitaciones_mgeduca, @carloshoppe_, @carlosjimeneznet, @carlossalinaspy, @carmonabarber, @carmoralesfit, @carozabalzacoach, @cashqueen.joy, @castellondigital, @castillobonavia, @casvisol, @catorcemarketing, @ceramica_cantaro, @ceramicasaliciaguerrero, @cereriasubira, @christoferlopezr, @cigarraldelangel, @city_sem, @claramentemarketing.ok, @clemenciaperisjewels, @clicksunmarketing, @climaelecsolucionesenergeticas, @climaticaenergia, @clogamez, @coachcourtapp, @coachingconana, @collamonlleo.valencia, @colorsnailstenerife, @communicatelws, @companiafantastica, @concamar.sl, @construccionesjmluquero, @construyendoia, @cordeteam, @corealreformas, @corintia_invitada, @cortijo_los_agustinos, @cortijocabana, @crearte_innova, @crece30x, @crisagfisio, @crisastol, @cristianfernandez.ep, @crsprotection, @d.h_reforma_integral, @danger_fernandez, @daniela.zambrana.coaching, @danielarojas.invest, @danila.mentora, @davidmarchante, @davituru, @deconstruccionfinanciera, @decoybabarbastro, @diegoantonanzas, @digitustv, @direct, @discoruta, @divinacostura, @dmestudio_yogaypilates, @dorantesharness, @ecogalenergia, @eduardo_zaiatz, @edumunozcoach, @ego_madrid, @ekanite.es, @elektrosol.cs, @elequipodeviaje, @elfaroproductions, @elhuertodesantamaria, @eliilupu, @elisalorda.lalmolda, @elisblack, @elluspermanentmakeup, @emiliocallejas.sl, @emmergyx, @emoconciencia, @emunapilatesclub, @enchufesolar, @endef_solar, @entrenadora_personal_sevilla, @envezdeflores, @erikaaaa.lopez, @eris_ingenieria_solar, @esloogan360, @espaimares_matrona, @esquisarrios, @essencials_cosmetica_natural, @esteticamilos, @eventosgolfguadiana, @evolucion_solar_es, @fainviejo, @fbotania, @filipabags, @fina.claus, @fincadonaadela, @fincaelejemplo, @fincalaleyenda_, @fincamolinodelcarmen, @fincapaloverde, @fincatorrebosch, @fit_4jess, @fitclub_fuerzafemenina, @fitsmael, @flaam.candles, @florselisnutrifitness, @flowpilatesimoviment, @forider_moto, @fotovoltios, @francisco.moreno.franco, @fundarescoaching, @futurobomberoacademia, @gaby.coachtdah, @gaceviviendo, @garajedoce, @gemmagaldeano, @gfm_fotovoltaica, @gfpublicidad, @giginutrifit, @giselmunoz.coach, @globalexecutivecoach, @gmoposiciones, @gomate_es, @greensunriseenergy, @gussaenz, @hacienda_jardin_la_vara, @hacienda_nadales_esca_catering, @haciendadeoran, @hackea.tu.carrera, @hellomiinta, @helysfitness, @hhmultiserviciostohiko, @histaryapp, @hoy_solar, @hybridwod.fit, @image, @impulsaramarketing, @imsomarketing, @inestaveir, @inigoaguirreee, @institutonahui, @instrumentomania, @inventiviamarketing, @iracesa, @iremartineez, @irevofit, @irureform_malaga, @islasolartecnologica, @itziarcantera_nutricion, @iwaky_store, @javierlucena.., @javierrlucena, @jenriquepomedio, @jessicalima.es, @jesustenapt, @jgteam_d, @joel_fitness, @jorgegarciamentor, @josegomez.., @joyasbyelenacarrera, @jrgezz, @juantejedacoach, @juanvxquez, @juliorosalescoach, @karipezzimkt, @katycasilva, @keepmoving_id, @kewomedia, @keyman_mc, @khalid.., @kikomartinezgym, @kitexitofiscal, @kunaqnatural, @labottegadipali, @lady._.moustache, @ladymuscle_, @laherreria_fincarestaurante, @laia_aguilar_comadrona, @laquintadeillescas, @laraibarra_, @lasahijaderas, @learningwithsheila, @leo_opazo, @leonelsaldivarok, @lester.chala, @leticiaramosnutricion, @lifeyourway.coaching, @limonpublicidad, @listraining, @liza.moran.business, @lluquiiiiii, @lodigitalizo, @lonbali_official, @lorenzo.frran, @luanacalo.fit, @lucenathor, @lucia_entrenadorapersonal, @lucianagomesbrowss, @luisrondon.ads, @madridsolarkwp, @maitemaraverfit, @mamenabad, @marca, @marceloandres.oficial, @mariaacostanutricion, @marianatosi_ventasdigitales, @mariolopezmindset, @marioptft, @mark.sonoma, @marketingcon.andrea, @marketingdigitalmurcia, @marta.almendros, @marta_alimenta, @marvi_cocinas, @marynuska.fit, @matronasalud, @maushof.sales, @maxwin77, @maxxmalist, @maytecarvajal.es, @medusabaycompany, @mentoriasinfiltros, @metodo_doctor_sinnema, @metodofukuda, @mgm_fotovoltaica, @mhfcleads, @milamlopez, @minsenzia, @miramiscejas, @miscuida2.miscuida2, @miss_lips_valencia, @mivida_enforma, @mola_ceramica, @momentostudiopilates, @monocomebanana, @moodmarketing_agencia, @motiopilates, @mysocialbreak, @nadiasulimann, @naiara_sv, @nailslash.studio_, @nakaryfit, @natali.nails_madrid, @natursolar_energia_solar, @natxo_gb, @navarrawebmkt, @nelabeach, @nere.nereita, @nerziartnails, @neuronadigital, @nissrin.esber, @nmtrainer16, @noelia_kreasalud, @nombre, @novasol_energiasolar, @nurialuri, @nuriassancheez, @nutricion.juliaga, @o_tuoyo, @odonthia.ai, @olorama_tech, @omibu_com, @onmarc_digital, @oobuka, @oposicionesvalencia, @orbitaclickagencia, @origenkinesis, @otiummovimientoysalud, @ozz_barcelona, @paris64world, @pasaly.shop, @patriciabelex, @patriciagilcastera, @patriciasemirphotography, @patriortega_nutricion, @pau_inspirafit, @paularc.nutri, @pepedry, @personalfitsevilla, @perticas_es, @pielesalaman, @pilar_fernandez_estetica, @pilates_balance_murcia, @pilatescentro_, @pilatesmassimo, @pirandelloformacion, @piscinasdama, @piscinasjegumar, @piscinasmim, @pizcoceramica, @platypool, @plavifom, @pm_oposiciones, @pranapilatesreformer, @rachmontaneroh, @ramosjaumeroig, @raymusgo, @rcoposiciones, @reformarocha, @reformasalvasa, @reformasmb1, @reformaspazel, @reko.oficial, @ricardbusoms_pro, @ricardocabrerovaras, @ril_estudio, @rivendelmadrid, @rocio.studio_, @rociomaganoficial, @rostrinium, @runiclabdubai, @saigucosmetics, @sandramasats, @sandro_melendez, @santamariajoyeros, @sarafitbalance, @sepiia2080, @serabogadohoy, @serenapools.es, @sergiobermu.fit, @servicesenergia, @she_glows_official, @sherpa_com, @shnutricion, @soanari_velas, @solarchain_placas_solares, @solarcosenergia, @solaricsolucionessolares, @solarmat.es, @solaroptimasolutions, @solartexes, @soldetaberno, @soleopilates, @solrenovables_, @somosigcia, @soraya.fitness, @soyalejarestrepo, @soyfranklinads, @soykatiacastelo, @soyleoalvarez_, @soymartintrader, @soymelidasideregts, @soyrachelregina, @soysaidtorres, @staminamkt, @startup, @stooner.es, @studio96_madrid, @suartjewelry, @sumasfit, @surarquia, @swapbonnee, @tallerdejoyeriamalaga, @tandemmarketingdigital, @teducas, @teraicosmetica, @the_remy_app, @thermaccionsolar, @thesaiyankiwi, @tierracocida.ceramica, @tomiecomm, @tonibassols, @totenart, @tumatronaencasa, @tuoposicionencasa, @tuseo360, @udypol_, @unaisamos, @uncommunitymanager.es, @upcars.es, @usuario, @velalacandle, @vempilatesrivas, @versedia, @versedia_, @vickybecci, @vicpode, @video, @villasdepomar, @visualit.mkt, @voira___, @vyrasolar, @wazoo_es, @wemigo_, @womenfulness, @xolaryenergiasolar, @yaizagfit, @yami_riosh, @yeniffervillasmil, @yojosuepena, @yolandamktdigital, @zahira.martinv, @zanfonaproyectos, @zapup.es, @zawimuaad, @zerinthiabattery, @zitytraining
+Antes de apuntar a alguien, comprueba que no esté aquí ni en tus tandas anteriores.
+
+## 11. Prioridad
+- A. Lo siguen 2 semillas o más. O lo sigue 1 semilla y además lo etiqueta, sale en sus reels o comenta en sus publicaciones.
+- B. Lo sigue 1 semilla y vende algo claro (enlace de pago, de llamada o de lista de espera).
+- C. Lo sigue 1 semilla y aún no vende, o tienes dudas.
+Dentro de cada nivel, primero los de 10.000 a 100.000 seguidores.
+
+## 12. El mensaje
+Copia el texto exacto y cambia solo lo que va entre corchetes. Sin dos puntos, sin guiones, sin emojis y sin punto final. Nunca pongas precio ni digas qué ves mal.
+[NOMBRE] es el nombre de pila si lo ves claro. Si no, quita el nombre y deja solo «Hola» o «Buenas».
+Alterna para que no salgan dos seguidos iguales.
+
+Variante 1 (aún no vende)
+Hola [NOMBRE], he estado viendo tu perfil y creo que tienes bastante potencial para lanzar algo tuyo y sacarle mucho más a la cuenta. Tengo un par de ideas, si quieres te grabo un vídeo de 3 min y te las explico. Por si te sirve de contexto he trabajado con David Turu, Lucenator y Adrià Solà
+
+Variante 2 (ya vende)
+Buenas [NOMBRE], me he mirado tu cuenta y lo que vendes y veo un par de cosas que te harían sacar bastante más en tu próximo lanzamiento. Si te apetece te grabo un vídeo de 3 min contándotelo. He trabajado con David Turu, Lucenator y Adrià Solà entre otros
+
+Variante 3 (prioridad A o crece rápido)
+Hola [NOMBRE], he visto que tu cuenta está creciendo un montón estos meses y creo que es buen momento para monetizarla con un lanzamiento. Te grabo un vídeo de 3 min con cómo lo haría yo? He trabajado con David Turu, Lucenator y Adrià Solà
+
+## 13. Qué me entregas (formato exacto, no lo cambies)
+Si puedes, crea un documento con el informe. Si no, ponlo en el chat. Título «Seguidos de los grandes · [fecha]».
+
+Parte 1. Resumen. Filas de seguidos revisadas por semilla, perfiles abiertos, válidos, descartados y minutos totales.
+
+Parte 2. Tabla de los válidos, ordenada por prioridad, con estas columnas en este orden.
+nº · @usuario · enlace al perfil · nombre (o «no aparece») · país · seguidores · qué vende o de qué habla · publicaciones en los últimos 30 días · semilla de la que sale · cuántas semillas lo siguen y cuáles · otra relación con la semilla (etiqueta, sale en reels, comenta) con enlace · chat previo (no hay) · email o WhatsApp público (o «no aparece») · prioridad y motivo · variante · mensaje
+
+Parte 3. Los mensajes otra vez, uno por línea, en este formato exacto, sin nada más.
+@usuario | seguidos | mensaje
+
+Parte 4. Descartados, con @ y motivo en una línea. Aparte, los que tenían chat previo.
+
+Parte 5. Qué semilla dio más válidos y cuál no sirvió.
+
+Repaso antes de entregar. Ninguno tiene chat previo. Ninguno está en el punto 10. Todos han publicado 3 veces en 30 días. Ningún mensaje tiene dos puntos, guiones, emojis, precio ni punto final. La parte 3 coincide con la parte 2.
+
+## 14. Antes de empezar
+Respóndeme en 5 líneas. Con qué cuenta está la sesión, qué vendo, de dónde sacas los leads (seguidos, no seguidores), qué descartas y que no vas a enviar nada. Espera mi OK.
+````
