@@ -80,3 +80,8 @@ Lectura: encaja social funnel con llamada (palabra clave, DM, llamada, mentoría
 - Después, entrar con algún infoproducto pequeño. Está desarrollando apps y algún programa o reto. Quiere montar el embudo con infoproductos gratis arriba que lleven a uno de pago.
 - Pregunta a José cómo lleva el tema de la IA. Está abierto a recomendaciones.
 - Lectura. Coincide con lo que salió del formulario (llamadas, mentoría 1 a 1, testimonios primero). Respuesta propuesta a José: darle la razón, mentoría primero, lead magnet o reto gratis que lleve a la llamada, y proponer llamada. Pendiente que José la envíe.
+
+## Propuesta de lanzamiento (21 dic)
+- José cierra el porcentaje del lanzamiento, 45 % de lo vendido y 0 € de fee. Lanzamiento a finales de enero o principios de febrero.
+- PDF vertical de 7 páginas, mismo estilo que la presentación del 11 dic. Punto de partida, mentoría 1 a 1, calendario, quién hace qué, condiciones (normalmente fee más porcentaje, ahora sin fee para que haga caja) y siguiente paso (llamada). Precio de la mentoría sin fijar, se cierra en la llamada.
+- En /home/user/entregas/jaume/Propuesta_lanzamiento_Jaume.pdf. Pendiente que José se lo mande y ver qué dice.
