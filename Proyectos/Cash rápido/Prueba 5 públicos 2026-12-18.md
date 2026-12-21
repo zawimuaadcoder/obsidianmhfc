@@ -226,4 +226,4 @@ Página de envío https://claude.ai/artifact/WkX8HQJyNnKLN53BjkcEUH. Todo desde 
 
 ## Respuestas
 
-- 21 dic · @neuronadigital (agencias, Valencia) contestó al DM: «Envía tu portfolio a info@neuronadigital.es». Borrador de correo hecho en Gmail con el portfolio de Figma (portfolio_mz) y el caso de @themuslimceo (https://gorgeous-horse-ae4fd3.netlify.app/). Pendiente que José lo revise y lo mande.
+- 21 dic · @neuronadigital (agencias, Valencia) contestó al DM: «Envía tu portfolio a info@neuronadigital.es». Correo enviado el 21 dic desde josemartinez31k, solo con el portfolio de Figma (portfolio_mz), firmado Muaad. Pendiente su respuesta.
