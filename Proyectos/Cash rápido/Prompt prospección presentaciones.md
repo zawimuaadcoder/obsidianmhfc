@@ -569,6 +569,7 @@ Sacada de webs públicas, sin entrar en Instagram (desde aquí no se puede). Los
 ## Tanda 1 entrenadoras (16 dic)
 - Página de envío con los 14 pendientes y los 6 enviados: https://claude.ai/artifact/MTuFAQzaLRGk6N6yUErHvq
 - Si responden, no vender. Seguir la conversación y pasar la respuesta a Claude para el siguiente mensaje.
+- 23 dic. @nuriassancheez (2,8 K) contesta «Holaaa, no entiendo a qué te refieres» al DM del reel de la patada lateral. Respuesta preparada: aclarar sin liar y preguntar si entrena online o presencial. Sin vender.
 
 ---
 
