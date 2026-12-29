@@ -124,3 +124,39 @@ Quedan cuatro cosas por verificar antes de gastar un euro. La lista oficial de s
 
 **Ramadán y mujer 40+**
 - [Gulf News — fechas 2027](https://gulfnews.com/uae/ramadan/when-is-ramadan-2027-the-expected-date-moon-sighting-and-eid-explained-1.500630523) · [TikTok — Ramadán](https://ads.tiktok.com/business/en/campaign/ramadan-meta) · [Ipsos](https://www.ipsos.com/en-ae/ramadan-shines-brighter-tiktok) · [Ipsos 2024](https://www.ipsos.com/sites/default/files/ct/news/documents/2024-03/TikTok%20Ramadan%20Article.pdf) · [Accio](https://www.accio.com/business/best-seller-in-ramadan) · [TikTok Shop — sets de regalo islámicos](https://www.tiktok.com/shop/k/islamic-gift-sets) · [TikTok Shop — MENO](https://shop.tiktok.com/us/pdp/1729398425884922582)
+
+---
+## Prompt para Claude del navegador · TrendTrack (29 dic)
+Para pegar en Claude in Chrome con la sesión de TrendTrack ya abierta por José.
+
+```
+Eres mi analista de producto para Cellia, una marca nueva de complementos alimenticios por suscripción en España. Público: mujer de 40 años o más. Vendo solo con tráfico orgánico (TikTok, Instagram, Pinterest) y NO salgo en cámara: el contenido será de manos, producto, carruseles y voz en off. No tengo capital: el producto lo haré con un fabricante de marca blanca de la UE, sin pedido mínimo.
+
+Tengo TrendTrack abierto con mi sesión. Úsalo para encontrar qué suplementos y productos de bienestar para mujer están creciendo AHORA en Europa y qué funciona mejor.
+
+## Reglas que no se rompen
+1. No compres nada, no cambies el plan, la facturación ni la configuración de la cuenta, y no escribas datos personales ni de pago en ningún sitio.
+2. Si algo pide contraseña, código o pago, para y avísame.
+3. No inventes cifras. Si TrendTrack da una estimación, escribe «estimado». Si no ves un dato, pon «no aparece».
+4. Solo mira y apunta. No contactes con ninguna tienda.
+
+## Qué buscar en TrendTrack
+1. Tiendas (Shopify) de suplementos, vitaminas, bienestar femenino, salud de la mujer, belleza desde dentro (colágeno, cabello, piel) y digestión.
+2. Prioridad a tiendas que venden en España, Francia, Italia, Alemania o Portugal. Apunta también las de EE. UU. o UK que crezcan mucho (el producto puede llegar a Europa después).
+3. Filtra u ordena por crecimiento de tráfico en los últimos 1-3 meses, no por tráfico total. Quiero lo que sube, no lo que ya es enorme.
+4. Entra en cada tienda que destaque y mira: producto estrella (el que más empujan en la home y en los anuncios), precio, si tiene suscripción y con qué descuento, packs, regalos y garantía.
+5. Mira sus anuncios con TrendTrack o con la Biblioteca de Anuncios de Meta (facebook.com/ads/library, país España o UE). Apunta cuántos anuncios activos tienen, desde cuándo y el alcance en la UE si aparece. Fíjate en el formato: si son vídeos de manos, producto, texto en pantalla o voz en off, o si sale una persona hablando.
+6. Para los 5 productos más prometedores, busca su tipo de producto en TikTok (por ejemplo «colágeno en polvo», «gominolas de magnesio») y apunta: vídeos de las últimas 2 semanas con muchas vistas, cuántas cuentas distintas lo suben y si en los comentarios preguntan «dónde lo compro» o «link».
+7. Descarta un producto si solo se vende diciendo que trata, cura o previene algo (por ejemplo «para la menopausia», «quita la ansiedad», «baja el azúcar», «adelgaza X kilos»), si es un medicamento o si lleva ingredientes dudosos en la UE (berberina, CBD, melatonina en dosis altas, hormonas).
+
+## Qué me entregas
+1. Una tabla con 15-20 candidatos. Columnas: producto / tienda y URL / país / tendencia de tráfico (y periodo) / precio y suscripción / nº de anuncios activos y desde cuándo / formato del contenido que usan / ¿se puede hacer sin cara? (sí o no y cómo) / señales en TikTok / riesgos.
+2. Las 3 tendencias más claras que veas (ingrediente, formato o ángulo) y en qué te basas.
+3. Tu top 3 de productos para Cellia, ordenado, con por qué y qué ángulo de contenido sin cara usarías.
+4. Lo que no pudiste ver o comprobar.
+
+## Antes de empezar
+Dime qué secciones y filtros de TrendTrack ves disponibles y qué plan crees que tengo. Luego empieza sin esperar a que te conteste.
+```
+
+Cuando vuelva la tabla: comprobar en el registro de la UE las frases de salud de cada ingrediente del top 3 antes de elegir.
