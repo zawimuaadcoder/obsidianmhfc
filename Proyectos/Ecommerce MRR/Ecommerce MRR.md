@@ -39,6 +39,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 ## Decisiones
 - **Camino elegido (29 dic): Cellia con contenido orgánico sin cara.** José no sale en cámara. Ramadán y afiliado quedan aparcados.
 - Producto sin decidir (29 dic): José no quiere fijar creatina + magnesio. Se buscará con TrendTrack.
+- Resultado de TrendTrack (29 dic, Claude del navegador, doc https://claude.ai/artifact/EdHWYRskLTc66USa4DtMCx): 18 candidatos, datos estimados de sept a nov (incluye Black Friday). Tendencias: magnesio en bebida o gominola, colágeno dentro de una bebida (café, matcha, cacao) y ofertas 2+1 con regalos. Top 3 provisional: 1) magnesio bisglicinato en polvo, 2) colágeno + vitamina C sabor cacao, 3) matcha con colágeno. A vigilar: creatina para mujer. Falta TikTok (pidió puzle y no lo hizo). Competencia en España: Aldous, IVB, Glow25, Matcha & CO.
 - Marca: **Cellia**.
 - Modelo a copiar de Resilia: 1 producto estrella, suscripción preseleccionada, packs 1/2/3, regalos solo para suscriptores, garantía 30 días.
 - Regalos **digitales** (coste 0 €) en lugar de físicos al principio.
@@ -64,6 +65,8 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - José no se graba. Investigación (29 dic) en [[Productos ganadores orgánico sin cámara]]: buscar producto midiendo la velocidad de vídeos recientes en TikTok y los comentarios de compra; contenido sin cara con metraje propio (carruseles, manos, POV, voz en off); nada de vídeos reutilizados; vía afiliados de TikTok Shop para que graben otros. Para Cellia: nada de «menopausia», testimonios ni avatares IA con testimonio. Electrolitos para Ramadán 2027: no hay tiempo para marca propia y no existe ninguna declaración sobre ayuno. Recomendado usar 2027 para aprender (productos no ingeribles, cuenta de suhoor/iftar o afiliado).
 
 ## Próximos pasos
+- [ ] Comprobar en TikTok los 3 candidatos (vídeos de 2 semanas, cuentas distintas, comentarios de compra).
+- [ ] Preguntar a Suplify si tiene magnesio bisglicinato en polvo y colágeno + vitamina C, coste con envío y envíos de suscripción.
 - [ ] José elige nicho (propuesta: mujer 40+; alternativas: **suplemento capilar** con clínicas de [[MHFC]], hinchazón/digestión o colágeno + vitamina C).
 - [ ] Abrir cuenta de TikTok + Instagram del nicho y publicar 2-3 vídeos al día durante 3 semanas.
 - [ ] Lista de espera gratis (Tally o Google Forms + WhatsApp). Meta: 300 apuntados.
