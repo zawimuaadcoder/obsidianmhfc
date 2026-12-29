@@ -160,3 +160,46 @@ Dime qué secciones y filtros de TrendTrack ves disponibles y qué plan crees qu
 ```
 
 Cuando vuelva la tabla: comprobar en el registro de la UE las frases de salud de cada ingrediente del top 3 antes de elegir.
+
+## Prompt para Claude del navegador · comprobación en TikTok (29 dic)
+José abre tiktok.com en Chrome, inicia sesión y resuelve él el puzle si sale. Luego pega esto.
+
+```
+Eres mi analista de producto para Cellia, una marca nueva de complementos alimenticios en España para mujer de 40 años o más. Vendo solo con contenido orgánico y NO salgo en cámara. Ya tengo 3 candidatos de TrendTrack y quiero comprobar en TikTok si hay demanda orgánica de verdad.
+
+Tengo tiktok.com abierto con mi sesión iniciada.
+
+## Reglas
+1. No sigas a nadie, no des like, no comentes, no compartas, no compres y no cambies nada de mi cuenta. Solo mira y apunta.
+2. Si aparece un puzle, un código o una verificación, para y avísame. Lo resuelvo yo.
+3. No inventes cifras. Si TikTok redondea (por ejemplo «1,2M»), apúntalo tal cual. Si no ves un dato, pon «no aparece».
+4. Las fechas: si un vídeo pone «hace 3 días» o una fecha, apúntala. Si no se ve, pon «sin fecha».
+
+## Candidatos y búsquedas (en español; si hay muy poco, prueba también en inglés)
+1. Magnesio bisglicinato en polvo: «magnesio bisglicinato», «magnesio en polvo», «bebida de magnesio», «magnesium drink».
+2. Colágeno con vitamina C sabor cacao: «colágeno en polvo», «colágeno cacao», «chocolate con colágeno», «collagen hot chocolate».
+3. Matcha con colágeno: «matcha colágeno», «matcha con colágeno», «collagen matcha».
+4. Extra, para vigilar: «creatina mujer», «creatina mujeres 40».
+
+## Qué hacer en cada búsqueda
+1. Mira la pestaña de vídeos. Si TikTok deja filtrar por fecha, usa «esta semana» o «este mes».
+2. Apunta los 10 primeros vídeos de los últimos 30 días (o los que haya): cuenta, fecha, vistas, likes, comentarios, guardados si se ven, y si es de una marca, una creadora o una cuenta sin cara.
+3. Formato: persona hablando a cámara, solo manos o producto, carrusel de fotos, texto en pantalla con voz en off, receta.
+4. En los 3 vídeos con más comentarios de cada búsqueda, abre los comentarios y cuenta cuántos de los primeros 50 piden dónde comprarlo, el enlace, el precio o la marca («link», «dónde lo compro», «qué marca es»). Copia 3 ejemplos literales.
+5. Apunta si sale TikTok Shop (la bolsita naranja o «Shop»): qué producto, precio y unidades vendidas si aparecen.
+6. Apunta qué dicen los vídeos que funcionan: el gancho de los 3 primeros segundos y la promesa. Marca si prometen algo que en la UE no se puede decir de un suplemento (dormir, ansiedad, adelgazar, menopausia, curar).
+
+## Qué me entregas
+1. Por cada candidato, una tabla con los vídeos (cuenta / fecha / vistas / comentarios / formato / sin cara sí o no / comentarios de compra de 50 / TikTok Shop sí o no / gancho).
+2. Un resumen por candidato:
+   - nº de vídeos de los últimos 30 días con más de 10.000 vistas
+   - nº de cuentas distintas entre ellos
+   - media de comentarios de compra cada 50
+   - formato que más se repite en lo que funciona
+   - si hay hueco sin cara en español
+3. Tu veredicto ordenado: cuál tiene más demanda orgánica en España y por qué, y cuál descartarías.
+4. Lo que no pudiste ver.
+
+## Antes de empezar
+Dime si ves la sesión iniciada y si TikTok te muestra fechas en los resultados. Luego empieza sin esperar a que te conteste.
+```
