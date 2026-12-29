@@ -2,11 +2,11 @@
 tipo: proyecto
 estado: activo
 creado: 2026-11-29
-actualizado: 2026-12-16
+actualizado: 2026-12-29
 ---
 # Ecommerce MRR
 
-Volver al [[Índice de proyectos]] · Análisis completo: [[Análisis de mercado MRR]] · Colores: [[Sistema de color]]
+Volver al [[Índice de proyectos]] · Análisis completo: [[Análisis de mercado MRR]] · Colores: [[Sistema de color]] · Guías: [[Guías de ecommerce orgánico]]
 
 ## Qué es
 Ecommerce de productos consumibles vendidos **por suscripción** (MRR = ingreso mensual recurrente). Se prioriza la suscripción frente a la compra única. Referente: **Resilia** (resilia.shop, con «i»).
@@ -56,6 +56,9 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Pendiente: que José elija si va dentro de Cellia o como marca aparte.
 - Gastos mínimos (16 dic): planner digital en Payhip = 0 €/mes + 5 % por venta. Caja física en Shopify = 1 $/mes 3 meses y luego ~24-36 €/mes + 2,1 % + 0,30 € por tarjeta. Autónomo: 88,64 €/mes (tarifa plana 2026). Detalle en el Diario del 16 dic.
 - Electrolitos con Suplify (16 dic): ~130 €/mes los 3 primeros meses (Shopify 1 $ + Suplify 39,99 $ + autónomo 88,64 €) y ~155-165 €/mes después. Aparte: tasa de notificación, muestra, producto y envío por pedido. Falta confirmar que Suplify tenga electrolitos y pedirle los precios.
+
+## Contenido orgánico (29 dic)
+- José quiere trabajar el ecom orgánico y nunca lo ha hecho. Pasó 3 guías, resumidas en [[Guías de ecommerce orgánico]]. Método base: cuenta solo del nicho, 1 vídeo al día con 5 ángulos, medir a las 48 h y repetir lo que funcione.
 
 ## Próximos pasos
 - [ ] José elige nicho (propuesta: mujer 40+; alternativas: **suplemento capilar** con clínicas de [[MHFC]], hinchazón/digestión o colágeno + vitamina C).
