@@ -6,7 +6,7 @@ actualizado: 2026-12-29
 ---
 # Ecommerce MRR
 
-Volver al [[Índice de proyectos]] · Análisis completo: [[Análisis de mercado MRR]] · Colores: [[Sistema de color]] · Guías: [[Guías de ecommerce orgánico]]
+Volver al [[Índice de proyectos]] · Análisis completo: [[Análisis de mercado MRR]] · Colores: [[Sistema de color]] · Guías: [[Guías de ecommerce orgánico]] · Investigación: [[Productos ganadores orgánico sin cámara]]
 
 ## Qué es
 Ecommerce de productos consumibles vendidos **por suscripción** (MRR = ingreso mensual recurrente). Se prioriza la suscripción frente a la compra única. Referente: **Resilia** (resilia.shop, con «i»).
@@ -59,6 +59,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 
 ## Contenido orgánico (29 dic)
 - José quiere trabajar el ecom orgánico y nunca lo ha hecho. Pasó 3 guías, resumidas en [[Guías de ecommerce orgánico]]. Método base: cuenta solo del nicho, 1 vídeo al día con 5 ángulos, medir a las 48 h y repetir lo que funcione.
+- José no se graba. Investigación (29 dic) en [[Productos ganadores orgánico sin cámara]]: buscar producto midiendo la velocidad de vídeos recientes en TikTok y los comentarios de compra; contenido sin cara con metraje propio (carruseles, manos, POV, voz en off); nada de vídeos reutilizados; vía afiliados de TikTok Shop para que graben otros. Para Cellia: nada de «menopausia», testimonios ni avatares IA con testimonio. Electrolitos para Ramadán 2027: no hay tiempo para marca propia y no existe ninguna declaración sobre ayuno. Recomendado usar 2027 para aprender (productos no ingeribles, cuenta de suhoor/iftar o afiliado).
 
 ## Próximos pasos
 - [ ] José elige nicho (propuesta: mujer 40+; alternativas: **suplemento capilar** con clínicas de [[MHFC]], hinchazón/digestión o colágeno + vitamina C).
