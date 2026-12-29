@@ -30,3 +30,5 @@ Volver a [[Leads]] · Origen: [[Clínicas frías 2026-12-02]] (fila 12)
 - 9 dic: Estela no respondió ni al email del 7 ni a la llamada del martes. Seguimiento enviado en el hilo principal pidiendo día y hora para la llamada. Si no contesta en 1 o 2 días, WhatsApp a la clínica.
 - 14 dic: sigue sin respuesta. Seguimiento programado para el 15 dic a las 10:00 en el hilo principal.
 - 15 dic: sin respuesta. Seguimiento enviado a las 10:00 en el hilo principal (llamada corta esta semana, que diga día y hora). Si no contesta, WhatsApp a la clínica.
+- 18 dic: Estela responde que sí, que la llamen a partir de las 12, y deja su móvil. No se llamó.
+- 29 dic: email en el hilo principal pidiendo perdón por no llamar (fiestas y líos) y preguntando qué día le viene bien para agendar la llamada, a partir de las 12. Pendiente respuesta.
