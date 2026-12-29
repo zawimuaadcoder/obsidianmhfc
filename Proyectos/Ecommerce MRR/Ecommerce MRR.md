@@ -37,6 +37,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Siguiente: José cambia el diseño → Claude lo implementa.
 
 ## Decisiones
+- **Camino elegido (29 dic): Cellia con contenido orgánico sin cara.** José no sale en cámara. Ramadán y afiliado quedan aparcados.
 - Marca: **Cellia**.
 - Modelo a copiar de Resilia: 1 producto estrella, suscripción preseleccionada, packs 1/2/3, regalos solo para suscriptores, garantía 30 días.
 - Regalos **digitales** (coste 0 €) en lugar de físicos al principio.
