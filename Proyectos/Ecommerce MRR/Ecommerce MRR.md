@@ -6,7 +6,7 @@ actualizado: 2026-12-29
 ---
 # Ecommerce MRR
 
-Volver al [[Índice de proyectos]] · Análisis completo: [[Análisis de mercado MRR]] · Colores: [[Sistema de color]] · Guías: [[Guías de ecommerce orgánico]] · Investigación: [[Productos ganadores orgánico sin cámara]]
+Volver al [[Índice de proyectos]] · Análisis completo: [[Análisis de mercado MRR]] · Colores: [[Sistema de color]] · Guías: [[Guías de ecommerce orgánico]] · Investigación: [[Productos ganadores orgánico sin cámara]] · Avatares: [[Avatares calabaza]]
 
 ## Qué es
 Ecommerce de productos consumibles vendidos **por suscripción** (MRR = ingreso mensual recurrente). Se prioriza la suscripción frente a la compra única. Referente: **Resilia** (resilia.shop, con «i»).
@@ -38,6 +38,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 
 ## Decisiones
 - **Producto (1 ene 2027): José sigue con la calabaza** (perlas de aceite de semilla de calabaza con saw palmetto) para latinas de EE. UU., aunque no haya proveedor sin mínimo. Plan propuesto: cuenta sin cara en español y lista de espera ya, pedir presupuestos a 3-4 fabricantes de EE. UU. y comprar el mínimo solo cuando la preventa lo cubra.
+- **Orden de trabajo (1 ene): avatares → web → contenido.** Propuesta en [[Avatares calabaza]]: A «Marisol» (latina 40-55, pelo más fino) como principal, B «Rosa» (latina 45-65, vejiga) como segundo ángulo, C (hombre 50+, próstata) fuera por ahora.
 - **Mercado (1 ene 2027): José venderá al público hispano de EE. UU.**, no en España. Cambian las reglas (FDA y FTC en vez de UE), el proveedor (Suplify solo envía a la UE) y la logística. Lo de AESAN y la notificación en España deja de aplicar a este producto.
 - Calabaza para hispanos de EE. UU. (1 ene 2027): demanda real en inglés (sube fuerte en Google Trends) y casi nula en español. El uso que más tira es el pelo en mujer 30-40+. Competencia en español pequeña (Allevora, Nativo, Mariposa Labs) pero botes baratos en Amazon a $15-25. Hueco sin cara en español. Casi todos venden con caída del pelo, próstata o vejiga: revisar con reglas de FDA y FTC. Resumen en [[Productos ganadores orgánico sin cámara]]. Lanzado el prompt 2 para rellenar huecos.
 - Parte 2 (1 ene): en español casi nadie anuncia calabaza; Glov ya vende en español con suscripción a $34; Walmart a $18 por 300 perlas; queja n.º 1 «no noto nada»; en español se busca más «vejiga». Proveedores de perla de calabaza piden mínimo 1.000 unidades: es el bloqueo con capital cero. Referente sin cara: @glowcurioso77. Prompt 3 lanzado (proveedor sin mínimo, otros productos para latinas 40+, referentes sin cara, Glov en español, vejiga en mujeres).
