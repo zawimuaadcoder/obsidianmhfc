@@ -333,3 +333,69 @@ En EE. UU. no se ve el alcance, así que usamos el tiempo activo: un anuncio que
 ## Antes de empezar
 Dime qué sesiones ves abiertas y empieza sin esperar a que te conteste.
 ```
+
+## Resultado de la Parte 2 · calabaza para hispanos de EE. UU. (1 ene 2027)
+Mismo doc: https://claude.ai/artifact/LbSQDQYtHisXLs5huGb9HZ
+- **Anuncios en español de más de 30 días:** casi nadie con aceite de calabaza. Solo Pronat686 (Mexicali, 121 días, por WhatsApp). El resto son mezclas de próstata (Flussorin) o depurativos (Selvia, con 9 páginas distintas). En inglés duran fotos fijas con historia larga y Glov (62 anuncios).
+- **Ojo:** «mucho tiempo activo» no siempre es ganador: algunos tienen menos de 100 impresiones.
+- **TikTok:** 7 de los 10 vídeos con más me gusta salen de cuentas en serie (probable IA o granjas). Referente real sin cara en español: @glowcurioso77 (personaje ilustrado, 24,9 mil seguidores, 352 mil vistas y 19,3 mil guardados en su vídeo de calabaza y pelo).
+- **Walmart (Amazon bloqueado):** 300 perlas por ~$18. Queja n.º 1 de las reseñas: «no noto nada». Después, molestias, envíos tarde y dudas de calidad. Casi no hay reseñas en español.
+- **Google Trends:** «semillas de calabaza» en español tiene datos (unas 20 veces menos que «pumpkin seed oil»), con más peso en Texas, Nevada, Florida y California. En español se busca más «vejiga» que «caída del cabello».
+- **Proveedores:** ninguno publica precio. Aceite de calabaza en perla: mínimo de 1.000 unidades (Stock Softgels, VitasSup). Sin mínimo solo hay fórmulas de próstata con algo de calabaza (Supliful, Jetpack).
+- **Competencia directa:** Glov Beauty ya tiene la ficha de calabaza en español para EE. UU., con suscripción al −20 % y precio de $34.
+- **Su resumen (estimado):** venderlo a ~$34 y margen de $17-23 por bote, con el coste del producto supuesto. Recomienda solo una prueba pequeña con el ángulo del pelo («qué funciona y qué es cuento»).
+- **Bloqueo para José (capital cero):** el mínimo de 1.000 unidades.
+
+## Prompt 3 para Claude del navegador · proveedor sin mínimo, alternativas y referentes sin cara (1 ene 2027)
+```
+Sigues siendo mi analista de producto para Cellia (suplementos por suscripción para el público hispano de EE. UU., contenido orgánico, sin salir en cámara, modelo Resilia, capital cero). Ya tienes en tu documento el estudio de la calabaza (Parte 1 y Parte 2). Añade lo nuevo como «Parte 3» y no repitas lo que ya está.
+
+El gran bloqueo es que no tengo capital: necesito un proveedor sin pedido mínimo o con mínimo muy bajo. Y como en español se busca poco la calabaza, quiero comparar con otros productos para la mujer latina de 40 años o más.
+
+Tengo abiertos con mi sesión TrendTrack, TikTok, Instagram y la Biblioteca de Anuncios de Meta.
+
+## Reglas
+1. No compres nada, no sigas a nadie, no des like ni comentes, y no cambies nada de mis cuentas.
+2. Si algo pide contraseña, código, pago, un puzle o crear cuenta, para y avísame. Lo hago yo.
+3. No inventes cifras. Estimaciones con «estimado». Si no ves un dato, pon «no aparece».
+4. No contactes con nadie ni rellenes formularios de presupuesto.
+5. Si una web te pide confirmar que eres humano, para en esa web y sigue con otra.
+
+## 1. Proveedor sin mínimo para perlas de aceite de semilla de calabaza
+1. Busca fabricantes de suplementos «print on demand» o «dropshipping» en EE. UU. que tengan aceite de semilla de calabaza en perla, con o sin saw palmetto. Prueba, entre otros, Supliful, Jetpack, SMP Nutra, Nutra Bulk, Blanka y lo que salga al buscar «pumpkin seed oil softgels private label no minimum» y «print on demand supplements pumpkin seed».
+2. Si un catálogo enseña el precio al pulsar «ver precio» sin pedir cuenta, púlsalo. Si pide cuenta, apúntalo y sigue.
+3. Apunta: proveedor, producto exacto, dosis, nº de perlas, precio por bote, pedido mínimo, cuota mensual, si envía directo a mi cliente, coste de envío, plazo, si deja poner mi marca y si la etiqueta puede ir en español.
+4. Como referencia de coste, busca en Alibaba «pumpkin seed oil softgel» y apunta el precio por 1.000 perlas y el mínimo de 3-5 fabricantes. Solo para saber cuánto cuesta el producto en sí.
+
+## 2. Otros productos para la latina de 40+ en EE. UU.
+1. En TrendTrack y en Google, busca marcas de suplementos que vendan en español a EE. UU. (ejemplos ya vistos: Nativo, Selvia, Allevora, Pluma, Pronat). Encuentra 10-15 más.
+2. De cada una apunta: web, producto estrella, para qué lo vende, precio, si tiene suscripción, packs y regalos, tráfico (estimado) y tendencia, nº de anuncios activos en EE. UU. y formato (sin cara o con cara).
+3. Dime qué 5 problemas o ingredientes se repiten más en lo que venden a latinas de 40+ (por ejemplo pelo, vejiga, energía, digestión, menopausia, articulaciones, azúcar).
+4. Para esos 5, compara en Google Trends EE. UU. (12 meses) el término en español (por ejemplo «colágeno», «magnesio», «biotina», «cola de caballo», «vejiga», «inflamación») y apunta la media.
+
+## 3. Referentes sin cara en español
+1. Analiza a fondo @glowcurioso77 en TikTok: cuántos vídeos sube a la semana, los 10 con más vistas (tema, duración, vistas, guardados), cómo es su personaje, si vende algo o tiene enlace, y qué temas repite.
+2. Busca 10-15 cuentas más en español, sin cara (personaje ilustrado, animación, manos, texto con voz en off), de salud, pelo o bienestar para mujer, con más de 10 mil seguidores. Apunta usuario, seguidores, formato, frecuencia, su vídeo con más vistas y si vende producto propio o de afiliado.
+3. Excluye las cuentas que parezcan hechas en serie (una sola publicación, caras distintas con el mismo texto).
+
+## 4. Glov Beauty en español
+1. Abre su ficha de calabaza en español para EE. UU. y apunta: estructura de la página de arriba a abajo, oferta, regalos, garantía, cómo presenta la suscripción y qué promesas usa.
+2. Busca en la Biblioteca de Meta (EE. UU.) si Glov tiene anuncios en español y cuántos.
+3. Mira si tiene cuenta en TikTok o Instagram en español.
+
+## 5. Ángulo vejiga en mujeres, en español
+1. En TikTok e Instagram busca «vejiga caída», «ganas de orinar mujer», «incontinencia mujer» y «levantarse a orinar». Apunta los 5 vídeos con más vistas de los últimos 60 días: cuenta, formato, sin cara o no, y si venden un producto.
+2. Apunta qué productos venden a mujeres para la vejiga en español y con qué promesa, copiada literal.
+
+## Qué me entregas (Parte 3)
+1. Tabla de proveedores con precio, mínimo y envío, y la referencia de Alibaba.
+2. Tabla de marcas que venden en español a EE. UU. y el top 5 de problemas con su dato de Trends.
+3. Ficha de @glowcurioso77 y tabla de cuentas sin cara en español.
+4. Lo de Glov en español.
+5. Lo de vejiga en mujeres.
+6. Tu recomendación en 5 líneas: ¿calabaza u otro producto para empezar con capital cero?, ¿con qué proveedor?, ¿y qué formato sin cara copiarías de los referentes?
+7. Lo que no pudiste ver.
+
+## Antes de empezar
+Dime qué sesiones ves abiertas y empieza sin esperar a que te conteste.
+```
