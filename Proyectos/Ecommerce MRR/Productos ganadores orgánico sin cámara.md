@@ -262,3 +262,74 @@ Dime qué sesiones ves abiertas y qué filtros tiene TrendTrack. Luego empieza s
 ```
 
 Cuando vuelva el resultado: revisar las promesas con las reglas de EE. UU. (FDA y FTC), no con las de la UE. Falta proveedor en EE. UU.: Suplify solo envía a la UE.
+
+## Resultado del estudio de la calabaza · hispanos de EE. UU. (1 ene 2027)
+Doc de Claude del navegador: https://claude.ai/artifact/LbSQDQYtHisXLs5huGb9HZ
+- **Producto de moda:** perlas blandas de aceite de semilla de calabaza con saw palmetto, 60 unidades, 1.000-3.000 mg. Uso que más tira: pelo en mujer de 30-40 años o más (posparto y menopausia). Después, vejiga (mujer 45+) y próstata (hombre 50+, el más común en español).
+- **Demanda:** en Google Trends EE. UU., «pumpkin seed oil» sube de ~10 (2022-2024) a 100 a finales de dic 2026. En español casi no se busca: hay que crear la demanda con contenido.
+- **Tiendas de suscripción en inglés** (estimado, a nov 2026): Glov Beauty (1,4 M visitas/mes), Everly (+109 % en un mes), Bloom & Bond (la más parecida a Resilia). Precio $29-46 por 60 perlas, packs 2+1 y 3+2, garantías de 30-90 días.
+- **En español:** Allevora (modelo Resilia, tráfico muy bajo, sin aviso de la FDA en la ficha), Nativo (México en pesos, misma gama que Resilia: posible rival), Mariposa Labs (México).
+- **Precio a batir:** botes de Amazon, Walmart y TikTok Shop de 180-300 perlas a $15-25.
+- **Contenido:** en español es casi todo gente a cámara pagada por TikTok Shop. Lo sin cara que funciona está en inglés (calendario de progreso del pelo, animación 3D). En Instagram en español arrasan personajes de IA y recetas con «Comenta CALABAZA». La intención de compra solo sale cuando el vídeo enseña un producto.
+- **Avisos:** varios testimonios de «12 meses» en TikTok parecen hechos en serie (posible IA). Casi todos venden con caída del pelo, próstata o vejiga.
+- **Sin ver:** Amazon.com (bloqueado), TikTok Shop EE. UU. (no abre), vistas de TikTok, filtro de EE. UU. en TrendTrack, proveedor y costes.
+
+## Prompt 2 para Claude del navegador · huecos del estudio de la calabaza (1 ene 2027)
+```
+Sigues siendo mi analista de producto para Cellia (suplementos por suscripción para el público hispano de EE. UU., contenido orgánico, sin salir en cámara, modelo Resilia). Ya hiciste el estudio de la semilla de calabaza (perlas de aceite de semilla de calabaza con saw palmetto). Ahora quiero que rellenes lo que faltó. Añade lo nuevo a tu documento anterior en una sección «Parte 2» y no repitas lo que ya está.
+
+Tengo abiertos con mi sesión TrendTrack, TikTok, Instagram y la Biblioteca de Anuncios de Meta.
+
+## Reglas
+1. No compres nada, no sigas a nadie, no des like ni comentes, y no cambies nada de mis cuentas. Solo mira y apunta.
+2. Si algo pide contraseña, código, pago o un puzle, para y avísame. Lo resuelvo yo.
+3. No inventes cifras. Estimaciones con «estimado». Si no ves un dato, pon «no aparece».
+4. No contactes con ninguna tienda, proveedor ni creadora. No rellenes formularios de presupuesto.
+5. Si una web está bloqueada, prueba otra vía (otro buscador, la versión móvil o una caché) y si no, apúntalo y sigue.
+
+## 1. Anuncios que llevan tiempo funcionando (Biblioteca de Meta, país EE. UU.)
+En EE. UU. no se ve el alcance, así que usamos el tiempo activo: un anuncio que lleva más de 30 días activo casi siempre es rentable.
+1. Busca «semilla de calabaza», «aceite de semilla de calabaza», «calabaza cabello», «calabaza vejiga» y «calabaza próstata», solo activos.
+2. Quédate con los que vendan un producto de calabaza y lleven más de 30 días activos. Apunta 10-15: anunciante, fecha de inicio, días activo, nº de versiones del mismo anuncio, formato (persona a cámara, sin cara, IA, animación, producto), gancho del texto y a qué web lleva.
+3. Haz lo mismo con «pumpkin seed oil» pero solo con los 10 que lleven más tiempo activos, para ver qué formato sin cara usan en inglés.
+4. Abre la página de Allevora y la de Nativo en la biblioteca: cuántos anuncios tienen en EE. UU., desde cuándo, en qué idioma y formato.
+
+## 2. TikTok con vistas reales
+1. Para los 10 vídeos de tu tabla con más me gusta, entra en el perfil de la cuenta y apunta las vistas de ese vídeo.
+2. Dime cuáles de esas cuentas parecen reales y cuáles parecen hechas en serie (cuenta nueva, pocas publicaciones, textos casi iguales, mismo producto). Explica por qué.
+3. Busca en TikTok «pumpkin seed oil» con el filtro de tienda o la pestaña Shop si aparece, y si no, busca en Google «site:tiktok.com/shop pumpkin seed oil». Apunta los productos que salgan, precio y unidades vendidas si se ven.
+
+## 3. Amazon
+1. Intenta abrir amazon.com con búsquedas «pumpkin seed oil softgels» y «aceite de semilla de calabaza». Si Amazon está bloqueado, usa Walmart.com y Google Shopping.
+2. De los 5 productos más vendidos apunta: precio, nº de perlas, precio por día, nº de reseñas, nota, y si es «Best Seller» o su posición en la categoría.
+3. Lee las reseñas de 1 a 3 estrellas de los 3 primeros y resume en una lista las 5 quejas que más se repiten, con 2 frases literales de cada una. Haz lo mismo con las de 5 estrellas: qué valoran.
+4. Busca reseñas escritas en español y copia 5 literales.
+
+## 4. Demanda en español por zonas
+1. En Google Trends (EE. UU., últimos 12 meses) compara «semillas de calabaza», «aceite de semilla de calabaza», «pumpkin seed oil» y «semilla de calabaza para el cabello». Apunta si alguna en español tiene datos.
+2. Mira «pumpkin seed oil» por estados y dime si sale más en estados con mucha población hispana (Texas, California, Florida, Nuevo México, Arizona).
+3. Prueba también en Google Trends «caída del cabello», «cabello mujer» y «vejiga» en EE. UU. para ver qué problema se busca más en español.
+
+## 5. Proveedor en EE. UU. (solo mirar precios públicos)
+1. Busca fabricantes de marca blanca y «print on demand» de suplementos en EE. UU. con perlas de aceite de semilla de calabaza o con saw palmetto (por ejemplo Supliful y otros que encuentres).
+2. Apunta: si lo tienen, dosis, nº de perlas, precio por bote, pedido mínimo, si envían directo al cliente en EE. UU., coste de envío y si tienen etiqueta en español. Solo lo que esté publicado en la web.
+
+## 6. Pendientes sueltos
+1. Abre pluma.health y mira qué vende, en qué idioma y con qué suscripción.
+2. Mira si la versión en español de Resilia existe de verdad (por ejemplo resilia.shop/es o el selector de idioma).
+3. Mira si Glov Beauty tiene la web en español y cómo es.
+4. Transcribe el audio (lo que dicen) de los 3 vídeos en español con más comentarios de tu tabla, si TikTok muestra subtítulos o la transcripción.
+
+## Qué me entregas (en la Parte 2 del documento)
+1. Tabla de anuncios en español con más de 30 días activos, y los 10 de inglés.
+2. Tabla de TikTok con vistas reales y tu lista de cuentas que parecen hechas en serie.
+3. Tabla de Amazon (o Walmart) y las quejas y elogios de las reseñas.
+4. Lo que dice Google Trends en español y por estados.
+5. Tabla de proveedores con precio y pedido mínimo.
+6. Lo de Pluma, Resilia en español y Glov en español.
+7. Un resumen final de 5 líneas: ¿vale la pena la calabaza para latinos en EE. UU. sin salir en cámara?, ¿qué precio y margen saldría?, y qué ángulo de contenido usarías.
+8. Lo que no pudiste ver.
+
+## Antes de empezar
+Dime qué sesiones ves abiertas y empieza sin esperar a que te conteste.
+```
