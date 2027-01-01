@@ -36,6 +36,13 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Comentario de José en Figma aplicado: miniaturas de la galería móvil con flechas a los lados (como Resilia), 5 visibles y la primera marcada.
 - Siguiente: José cambia el diseño → Claude lo implementa.
 
+## Landing calabaza (1 ene 2027)
+- Figma: https://www.figma.com/design/OSjZywENPwrMJgJloJxaA1?node-id=30-277 · «Landing · Cellia Calabaza (móvil, EE. UU.) · borrador». Duplicado de la landing móvil de canela, con todos los textos para Marisol en español para EE. UU.
+- Precios en «$XX.XX», dosis «por confirmar» y fecha de envío «por confirmar» hasta tener proveedor.
+- Quitadas las estrellas y los avatares de valoración (no hay reseñas). Aviso de la FDA en el pie.
+- Sin imágenes generadas (no se gastaron créditos de IA de Figma). Las fotos siguen como huecos.
+- «Sin gluten», «Sin OGM» y «Analizado en laboratorio» dependen del proveedor: confirmar antes de publicar.
+
 ## Decisiones
 - **Producto (1 ene 2027): José sigue con la calabaza** (perlas de aceite de semilla de calabaza con saw palmetto) para latinas de EE. UU., aunque no haya proveedor sin mínimo. Plan propuesto: cuenta sin cara en español y lista de espera ya, pedir presupuestos a 3-4 fabricantes de EE. UU. y comprar el mínimo solo cuando la preventa lo cubra.
 - **Orden de trabajo (1 ene): avatares → web → contenido.** Propuesta en [[Avatares calabaza]]: A «Marisol» (latina 40-55, pelo más fino) como principal, B «Rosa» (latina 45-65, vejiga) como segundo ángulo, C (hombre 50+, próstata) fuera por ahora.
