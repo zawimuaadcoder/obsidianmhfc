@@ -204,11 +204,11 @@ Tengo tiktok.com abierto con mi sesión iniciada.
 Dime si ves la sesión iniciada y si TikTok te muestra fechas en los resultados. Luego empieza sin esperar a que te conteste.
 ```
 
-## Prompt para Claude del navegador · suplemento de calabaza (1 ene 2027)
-José quiere estudiar el suplemento de «pumpkin» (semilla de calabaza) estilo Resilia: tiendas en tendencia con suscripción, competencia y cuentas de contenido orgánico. Con TrendTrack y TikTok abiertos con su sesión.
+## Prompt para Claude del navegador · suplemento de calabaza, mercado hispano de EE. UU. (1 ene 2027)
+José cambia de mercado: venderá al público hispano de EE. UU. Estudiar el suplemento de «pumpkin» (semilla de calabaza) estilo Resilia: tiendas en tendencia con suscripción, competencia y cuentas de contenido orgánico en español. Con TrendTrack, TikTok e Instagram abiertos con su sesión.
 
 ```
-Eres mi analista de producto para Cellia, una marca nueva de complementos alimenticios por suscripción en España. Vendo solo con contenido orgánico y NO salgo en cámara. Mi referente es Resilia (resilia.shop): un producto estrella, suscripción marcada por defecto, packs de 1/2/3 botes, regalos solo para suscriptores y garantía.
+Eres mi analista de producto para Cellia, una marca nueva de suplementos por suscripción para el PÚBLICO HISPANO DE ESTADOS UNIDOS (latinos que viven en EE. UU. y consumen contenido en español o spanglish). Vendo solo con contenido orgánico y NO salgo en cámara. Mi referente es Resilia (resilia.shop): un producto estrella, suscripción marcada por defecto, packs de 1/2/3 botes, regalos solo para suscriptores y garantía.
 
 Quiero estudiar el suplemento de CALABAZA («pumpkin»): semilla de calabaza, aceite de semilla de calabaza, extracto o mezclas que lo lleven. Tengo abiertos con mi sesión TrendTrack, TikTok e Instagram.
 
@@ -219,46 +219,46 @@ Quiero estudiar el suplemento de CALABAZA («pumpkin»): semilla de calabaza, ac
 4. No contactes con ninguna tienda ni creadora.
 
 ## Paso 0 · Qué es exactamente
-Antes de nada, dime qué producto de calabaza es el que está de moda: para qué lo venden (pelo, vejiga, próstata, hormonas, sueño…), a quién (mujer, hombre, edad), en qué formato (cápsulas, aceite, gominolas, polvo) y con qué otros ingredientes lo mezclan. Dame 3-5 ejemplos con enlace.
+Dime qué producto de calabaza es el que está de moda en EE. UU.: para qué lo venden (pelo, vejiga, próstata, hormonas, sueño…), a quién (mujer, hombre, edad), en qué formato (cápsulas, aceite, gominolas, polvo) y con qué otros ingredientes lo mezclan. Dame 3-5 ejemplos con enlace.
 
 ## Paso 1 · Tiendas en tendencia (TrendTrack)
-1. Busca tiendas y productos con «pumpkin seed», «pumpkin seed oil», «semilla de calabaza», «aceite de semilla de calabaza», «graines de courge», «Kürbiskern» y «zucca».
-2. Ordena por crecimiento de tráfico en los últimos 1-3 meses, no por tráfico total.
-3. Prioridad: tiendas que venden en España y en la UE. Apunta también las de EE. UU. y UK que crezcan mucho.
-4. En cada tienda que destaque mira: producto estrella, precio, si la suscripción viene marcada por defecto y con qué descuento, packs, regalos (y si son solo para suscriptores), garantía y envío.
-5. Mira sus anuncios (TrendTrack o la Biblioteca de Anuncios de Meta en facebook.com/ads/library, país España o UE): cuántos activos, desde cuándo, alcance en la UE si aparece, y formato (persona hablando, manos, producto, texto en pantalla, voz en off, animación).
-6. Apunta la promesa principal de la portada y de los anuncios, copiada literal.
+1. Busca tiendas y productos con «pumpkin seed», «pumpkin seed oil», «pumpkin seed supplement», «semilla de calabaza» y «aceite de semilla de calabaza».
+2. Filtra por EE. UU. y ordena por crecimiento de tráfico en los últimos 1-3 meses, no por tráfico total.
+3. Marca aparte las tiendas que ya venden en español o tienen versión en español para EE. UU.
+4. En cada tienda que destaque mira: producto estrella, precio en $, si la suscripción viene marcada por defecto y con qué descuento, packs, regalos (y si son solo para suscriptores), garantía, envío y si la web tiene versión en español.
+5. Mira sus anuncios (TrendTrack o la Biblioteca de Anuncios de Meta): cuántos activos, desde cuándo, si alguno está en español, y formato (persona hablando, manos, producto, texto en pantalla, voz en off, animación).
+6. Apunta la promesa principal de la portada y de los anuncios, copiada literal, y si llevan el aviso de la FDA («These statements have not been evaluated by the Food and Drug Administration…»).
 
-## Paso 2 · Competencia en España
-1. Busca en Google, Amazon.es y farmacias online españolas (por ejemplo Atida/Mifarma, Farmaciasdirect, Promofarma) productos de semilla o aceite de calabaza.
-2. Apunta marca, precio, formato, dosis por toma, nº de reseñas y nota, y para qué lo venden.
-3. Dime si alguna marca española ya hace el modelo Resilia (suscripción, packs, regalos).
+## Paso 2 · Competencia para el público hispano
+1. Busca en Amazon.com (también con búsquedas en español), en TikTok Shop EE. UU. y en Google EE. UU. productos de semilla o aceite de calabaza.
+2. Apunta marca, precio, formato, dosis por toma, nº de reseñas y nota, para qué lo venden y si tiene ficha o etiqueta en español.
+3. Dime si alguna marca dirigida a latinos ya hace el modelo Resilia (suscripción, packs, regalos).
 
-## Paso 3 · Contenido orgánico (TikTok e Instagram)
-1. En TikTok busca: «semilla de calabaza», «aceite de semilla de calabaza», «pumpkin seed oil», «pumpkin seed supplement», «calabaza pelo», «pumpkin seed oil hair». En Instagram, los mismos en Reels.
-2. Apunta los 10 primeros vídeos de los últimos 30 días por búsqueda: cuenta, fecha, vistas, comentarios, si es marca, creadora o cuenta sin cara, y formato.
+## Paso 3 · Contenido orgánico en español (TikTok e Instagram)
+1. En TikTok busca: «semilla de calabaza», «aceite de semilla de calabaza», «calabaza para el cabello», «calabaza próstata», «pumpkin seed oil», «pumpkin seed oil hair». En Instagram, los mismos en Reels.
+2. Apunta los 10 primeros vídeos de los últimos 30 días por búsqueda: cuenta, fecha, vistas, comentarios, idioma, si es marca, creadora o cuenta sin cara, formato y, si se nota, el país de la creadora (EE. UU., México, otro).
 3. En los 3 vídeos con más comentarios de cada búsqueda, cuenta cuántos de los primeros 50 piden dónde comprarlo, el enlace, el precio o la marca. Copia 3 ejemplos literales.
 4. Apunta si sale TikTok Shop: producto, precio y unidades vendidas si aparecen.
-5. Haz una lista de 10-15 cuentas que hacen contenido orgánico de este producto (marcas o creadoras), con usuario, seguidores, idioma, si sale la cara o no, y su vídeo con más vistas.
+5. Haz una lista de 10-15 cuentas que hacen contenido orgánico de este producto en español para latinos en EE. UU. (marcas o creadoras), con usuario, seguidores, si sale la cara o no, y su vídeo con más vistas.
 6. Apunta el gancho de los 3 primeros segundos de los vídeos que funcionan.
 
 ## Paso 4 · Lo que se dice
 De las tiendas y los vídeos, marca cada promesa que veas en uno de estos grupos:
-- Tratar o prevenir algo (caída del pelo, próstata, vejiga, incontinencia, menopausia, hormonas, dormir, ansiedad).
-- Promesas generales de bienestar.
-- Frases que citan un nutriente concreto (por ejemplo zinc o vitamina E).
+- Tratar, curar o prevenir una enfermedad (caída del pelo, próstata, vejiga, incontinencia, menopausia, diabetes, ansiedad…).
+- Apoyo a una función del cuerpo («supports», «ayuda a mantener»).
+- Frases que citan un nutriente concreto (por ejemplo zinc).
 No decidas tú qué es legal. Solo copia la frase y di de qué tipo es.
 
 ## Qué me entregas
 1. Paso 0: qué es el producto de moda y para quién.
-2. Tabla de tiendas en tendencia: tienda y URL / país / tráfico y periodo / producto / precio / suscripción y descuento / packs y regalos / garantía / nº de anuncios y desde cuándo / formato / promesa principal literal.
-3. Tabla de competencia en España.
-4. Tabla de vídeos y lista de cuentas de contenido orgánico.
-5. Resumen: ¿está creciendo de verdad o es un pico?, ¿hay alguien en España haciéndolo estilo Resilia?, ¿hay hueco sin cara en español?, y qué formato y gancho se repiten en lo que funciona.
+2. Tabla de tiendas en tendencia: tienda y URL / tráfico y periodo / producto / precio / suscripción y descuento / packs y regalos / garantía / ¿en español? / nº de anuncios y desde cuándo / formato / promesa principal literal / ¿aviso FDA?
+3. Tabla de competencia para el público hispano.
+4. Tabla de vídeos y lista de cuentas de contenido orgánico en español.
+5. Resumen: ¿está creciendo de verdad o es un pico?, ¿hay alguien haciéndolo estilo Resilia para latinos?, ¿hay hueco sin cara en español?, y qué formato y gancho se repiten en lo que funciona.
 6. Lo que no pudiste ver.
 
 ## Antes de empezar
 Dime qué sesiones ves abiertas y qué filtros tiene TrendTrack. Luego empieza sin esperar a que te conteste.
 ```
 
-Cuando vuelva el resultado: comprobar en el registro de la UE qué frases se pueden usar. La semilla de calabaza es un botánico y no tiene frases autorizadas propias; el zinc sí.
+Cuando vuelva el resultado: revisar las promesas con las reglas de EE. UU. (FDA y FTC), no con las de la UE. Falta proveedor en EE. UU.: Suplify solo envía a la UE.

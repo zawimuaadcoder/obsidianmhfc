@@ -37,6 +37,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Siguiente: José cambia el diseño → Claude lo implementa.
 
 ## Decisiones
+- **Mercado (1 ene 2027): José venderá al público hispano de EE. UU.**, no en España. Cambian las reglas (FDA y FTC en vez de UE), el proveedor (Suplify solo envía a la UE) y la logística. Lo de AESAN y la notificación en España deja de aplicar a este producto.
 - **Camino elegido (29 dic): Cellia con contenido orgánico sin cara.** José no sale en cámara. Ramadán y afiliado quedan aparcados.
 - Producto sin decidir (29 dic): José no quiere fijar creatina + magnesio. Se buscará con TrendTrack.
 - Resultado de TrendTrack (29 dic, Claude del navegador, doc https://claude.ai/artifact/EdHWYRskLTc66USa4DtMCx): 18 candidatos, datos estimados de sept a nov (incluye Black Friday). Tendencias: magnesio en bebida o gominola, colágeno dentro de una bebida (café, matcha, cacao) y ofertas 2+1 con regalos. Top 3 provisional: 1) magnesio bisglicinato en polvo, 2) colágeno + vitamina C sabor cacao, 3) matcha con colágeno. A vigilar: creatina para mujer. Falta TikTok (pidió puzle y no lo hizo). Competencia en España: Aldous, IVB, Glow25, Matcha & CO.
