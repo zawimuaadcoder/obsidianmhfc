@@ -43,6 +43,7 @@ Lanzar una marca propia de suplementos por suscripción en España **sin capital
 - Sin imágenes generadas (no se gastaron créditos de IA de Figma). Las fotos siguen como huecos.
 - «Sin gluten», «Sin OGM» y «Analizado en laboratorio» dependen del proveedor: confirmar antes de publicar.
 - José da la web por buena (2 ene). Tres variaciones de color a la derecha de la original, con la misma landing: **Pepita** (verde oliva #3F5A2A + naranja #E07A1F), **Calabaza** (naranja #C4561A + crema) y **Salvia** (verde salvia #5C7A64 + dorado #C9A227). La original terracota sigue igual. Pendiente que José elija.
+- 4.ª paleta **Chocolate** (2 ene), a partir de una referencia de José (marca de ropa «Wearo»): marrón chocolate #2B140C en la barra, la tarjeta de garantía y el pie, naranja vivo #F06A1C en botones y titulares, y fondos crema.
 
 ## Decisiones
 - **Producto (1 ene 2027): José sigue con la calabaza** (perlas de aceite de semilla de calabaza con saw palmetto) para latinas de EE. UU., aunque no haya proveedor sin mínimo. Plan propuesto: cuenta sin cara en español y lista de espera ya, pedir presupuestos a 3-4 fabricantes de EE. UU. y comprar el mínimo solo cuando la preventa lo cubra.
